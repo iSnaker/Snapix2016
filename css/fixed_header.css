@@ -1,0 +1,8 @@
+html #header.header-semi-transparent, html #header.header-semi-transparent-light {
+    min-height: 85px !important;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.89);
+    position: absolute;
+    top: 0;
+}
+div.main { margin-top: 85px}

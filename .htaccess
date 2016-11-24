@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+Options +FollowSymLinks
+RewriteEngine on
+
+RewriteBase /
+RewriteRule ^([А-Яа-яA-Za-z0-9-_]+)$ index.php?path=$1
+RewriteRule ^services/([А-Яа-яA-Za-z0-9-_]+)$ index.php?path=$1
+RewriteRule ^store/product/([0-9-_]+)$ index.php?path=store&product=$1
+RewriteRule ^works/([0-9-_]+)$ index.php?path=project&id=$1
+
+RewriteCond %{HTTP_HOST} ^www\.snapix\.ru$ [NC]
+RewriteRule ^(.*)$ http://snapix.ru/$1 [R=301,L]
+</IfModule>
+
+
+#RewriteCond %{HTTP_HOST} ^snapix.ru$ [NC]
+#    RewriteRule (.*) http://snapix.ru/$1 [R=301,L]
+#    RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.php\ HTTP/
+#    RewriteRule ^index\.php$ http://snapix.ru/ [R=301,L]
+
+#<FilesMatch "\.(js|css|txt|png|jpg|woff)$">
+#	Header set Cache-Control "max-age=604800"
+#</FilesMatch>

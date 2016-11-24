@@ -1,0 +1,2 @@
+ErrorDocument 403 "http://snapix.ru/work/raketa/404.php"
+ErrorDocument 404 "http://snapix.ru/work/raketa/404.php"

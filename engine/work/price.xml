@@ -1,0 +1,3797 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <PriceList>
+    <ID>0</ID>
+    <Article>Sp 450</Article>
+    <Name>elfa Spacer 450</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>1</ID>
+    <Article>Sp 550</Article>
+    <Name>elfa Spacer 550</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>2</ID>
+    <Article>Sp 605</Article>
+    <Name>elfa Spacer 605</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>3</ID>
+    <Article>Sp 900</Article>
+    <Name>elfa Spacer 900</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>4</ID>
+    <Article>Sp 500</Article>
+    <Name>elfa Spacer Штанга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>402</ID>
+    <Article>476010</Article>
+    <Name>Рельс 57 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>534</Price>
+  </PriceList>
+  <PriceList>
+    <ID>5</ID>
+    <Article>420818</Article>
+    <Name>Рельс верхний несущий 81 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>525</Price>
+  </PriceList>
+  <PriceList>
+    <ID>6</ID>
+    <Article>420110</Article>
+    <Name>Рельс верхний несущий 102 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>498</Price>
+  </PriceList>
+  <PriceList>
+    <ID>421310</ID>
+    <Article>421310</Article>
+    <Name>Рельс верхний несущий 135 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>693</Price>
+  </PriceList>
+  <PriceList>
+    <ID>7</ID>
+    <Article>421418</Article>
+    <Name>Рельс верхний несущий 142 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>694</Price>
+  </PriceList>
+  <PriceList>
+    <ID>421910</ID>
+    <Article>421910</Article>
+    <Name>Рельс верхний несущий 195 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>707</Price>
+  </PriceList>
+  <PriceList>
+    <ID>8</ID>
+    <Article>422010</Article>
+    <Name>Рельс верхний несущий 200 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>765</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9</ID>
+    <Article>426018</Article>
+    <Name>Направляющая навесная 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>444</Price>
+  </PriceList>
+  <PriceList>
+    <ID>10</ID>
+    <Article>426310</Article>
+    <Name>Направляющая навесная 120 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>503</Price>
+  </PriceList>
+  <PriceList>
+    <ID>11</ID>
+    <Article>426618</Article>
+    <Name>Направляющая навесная 153 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>756</Price>
+  </PriceList>
+  <PriceList>
+    <ID>12</ID>
+    <Article>426410</Article>
+    <Name>Направляющая навесная 200 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>950</Price>
+  </PriceList>
+  <PriceList>
+    <ID>13</ID>
+    <Article>426510</Article>
+    <Name>Направляющая навесная 230 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>929</Price>
+  </PriceList>
+  <PriceList>
+    <ID>14</ID>
+    <Article>470718</Article>
+    <Name>Клипса крепления навесной направляющей к стене</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>429</Price>
+  </PriceList>
+  <PriceList>
+    <ID>403</ID>
+    <Article>476080</Article>
+    <Name>Рельс 57 см, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>554</Price>
+  </PriceList>
+  <PriceList>
+    <ID>15</ID>
+    <Article>420848</Article>
+    <Name>Рельс верхний несущий 81 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>578</Price>
+  </PriceList>
+  <PriceList>
+    <ID>16</ID>
+    <Article>420180</Article>
+    <Name>Рельс верхний несущий 102 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>548</Price>
+  </PriceList>
+  <PriceList>
+    <ID>421380</ID>
+    <Article>421380</Article>
+    <Name>Рельс верхний несущий 135 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>762</Price>
+  </PriceList>
+  <PriceList>
+    <ID>17</ID>
+    <Article>421448</Article>
+    <Name>Рельс верхний несущий 142 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>765</Price>
+  </PriceList>
+  <PriceList>
+    <ID>421980</ID>
+    <Article>421980</Article>
+    <Name>Рельс верхний несущий 195 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>779</Price>
+  </PriceList>
+  <PriceList>
+    <ID>18</ID>
+    <Article>422080</Article>
+    <Name>Рельс верхний несущий 200 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>840</Price>
+  </PriceList>
+  <PriceList>
+    <ID>19</ID>
+    <Article>426048</Article>
+    <Name>Направляющая навесная 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>488</Price>
+  </PriceList>
+  <PriceList>
+    <ID>20</ID>
+    <Article>426380</Article>
+    <Name>Направляющая навесная 120 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>553</Price>
+  </PriceList>
+  <PriceList>
+    <ID>21</ID>
+    <Article>426648</Article>
+    <Name>Направляющая навесная 153 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>831</Price>
+  </PriceList>
+  <PriceList>
+    <ID>22</ID>
+    <Article>426480</Article>
+    <Name>Направляющая навесная 200 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1046</Price>
+  </PriceList>
+  <PriceList>
+    <ID>23</ID>
+    <Article>426580</Article>
+    <Name>Направляющая навесная 230 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1023</Price>
+  </PriceList>
+  <PriceList>
+    <ID>24</ID>
+    <Article>470768</Article>
+    <Name>Клипса крепления навесной направляющей к стене</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>473</Price>
+  </PriceList>
+  <PriceList>
+    <ID>25</ID>
+    <Article>410310</Article>
+    <Name>Кронштейн для проволочной полки 32 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>137</Price>
+  </PriceList>
+  <PriceList>
+    <ID>26</ID>
+    <Article>410410</Article>
+    <Name>Кронштейн для проволочной полки 42 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>196</Price>
+  </PriceList>
+  <PriceList>
+    <ID>27</ID>
+    <Article>410510</Article>
+    <Name>Кронштейн для проволочной полки 51 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>270</Price>
+  </PriceList>
+  <PriceList>
+    <ID>28</ID>
+    <Article>410380</Article>
+    <Name>Кронштейн для проволочной полки 32 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>150</Price>
+  </PriceList>
+  <PriceList>
+    <ID>29</ID>
+    <Article>410480</Article>
+    <Name>Кронштейн для проволочной полки 42 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>217</Price>
+  </PriceList>
+  <PriceList>
+    <ID>30</ID>
+    <Article>410580</Article>
+    <Name>Кронштейн для проволочной полки 51 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>298</Price>
+  </PriceList>
+  <PriceList>
+    <ID>31</ID>
+    <Article>457018</Article>
+    <Name>Полка - корзина 30 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1031</Price>
+  </PriceList>
+  <PriceList>
+    <ID>32</ID>
+    <Article>457110</Article>
+    <Name>Полка - корзина 30 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1146</Price>
+  </PriceList>
+  <PriceList>
+    <ID>33</ID>
+    <Article>457218</Article>
+    <Name>Полка - корзина 40 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1175</Price>
+  </PriceList>
+  <PriceList>
+    <ID>457318</ID>
+    <Article>457318</Article>
+    <Name>Полка - корзина 40 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1535</Price>
+  </PriceList>
+  <PriceList>
+    <ID>34</ID>
+    <Article>450210</Article>
+    <Name>Полка проволочная 30,5 х 60 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>580</Price>
+  </PriceList>
+  <PriceList>
+    <ID>35</ID>
+    <Article>450410</Article>
+    <Name>Полка проволочная 30,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>795</Price>
+  </PriceList>
+  <PriceList>
+    <ID>36</ID>
+    <Article>451210</Article>
+    <Name>Полка проволочная 30,5 х 121 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1026</Price>
+  </PriceList>
+  <PriceList>
+    <ID>37</ID>
+    <Article>450610</Article>
+    <Name>Полка проволочная 30,5 х 183 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1191</Price>
+  </PriceList>
+  <PriceList>
+    <ID>38</ID>
+    <Article>450310</Article>
+    <Name>Полка проволочная 40,5 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>549</Price>
+  </PriceList>
+  <PriceList>
+    <ID>39</ID>
+    <Article>450510</Article>
+    <Name>Полка проволочная 40,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>872</Price>
+  </PriceList>
+  <PriceList>
+    <ID>40</ID>
+    <Article>451610</Article>
+    <Name>Полка проволочная 40,5 х 121 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1130</Price>
+  </PriceList>
+  <PriceList>
+    <ID>41</ID>
+    <Article>450710</Article>
+    <Name>Полка проволочная 40,5 х 183 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1291</Price>
+  </PriceList>
+  <PriceList>
+    <ID>451818</ID>
+    <Article>451818</Article>
+    <Name>Полка проволочная 49,5 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>887</Price>
+  </PriceList>
+  <PriceList>
+    <ID>42</ID>
+    <Article>451910</Article>
+    <Name>Полка проволочная 49,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1129</Price>
+  </PriceList>
+  <PriceList>
+    <ID>43</ID>
+    <Article>450810</Article>
+    <Name>Полка проволочная 49,5 х 183 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1924</Price>
+  </PriceList>
+  <PriceList>
+    <ID>44</ID>
+    <Article>457068</Article>
+    <Name>Полка - корзина 30 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1135</Price>
+  </PriceList>
+  <PriceList>
+    <ID>45</ID>
+    <Article>457180</Article>
+    <Name>Полка - корзина 30 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1261</Price>
+  </PriceList>
+  <PriceList>
+    <ID>46</ID>
+    <Article>457248</Article>
+    <Name>Полка - корзина 40 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1292</Price>
+  </PriceList>
+  <PriceList>
+    <ID>457348</ID>
+    <Article>457348</Article>
+    <Name>Полка - корзина 40 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1689</Price>
+  </PriceList>
+  <PriceList>
+    <ID>47</ID>
+    <Article>450280</Article>
+    <Name>Полка проволочная 30,5 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>639</Price>
+  </PriceList>
+  <PriceList>
+    <ID>48</ID>
+    <Article>450480</Article>
+    <Name>Полка проволочная 30,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>875</Price>
+  </PriceList>
+  <PriceList>
+    <ID>49</ID>
+    <Article>451280</Article>
+    <Name>Полка проволочная 30,5 х 121 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1130</Price>
+  </PriceList>
+  <PriceList>
+    <ID>50</ID>
+    <Article>450680</Article>
+    <Name>Полка проволочная 30,5 х 183 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1312</Price>
+  </PriceList>
+  <PriceList>
+    <ID>51</ID>
+    <Article>450380</Article>
+    <Name>Полка проволочная 40,5 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>605</Price>
+  </PriceList>
+  <PriceList>
+    <ID>52</ID>
+    <Article>450580</Article>
+    <Name>Полка проволочная 40,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>960</Price>
+  </PriceList>
+  <PriceList>
+    <ID>53</ID>
+    <Article>451680</Article>
+    <Name>Полка проволочная 40,5 х 121 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1243</Price>
+  </PriceList>
+  <PriceList>
+    <ID>54</ID>
+    <Article>450780</Article>
+    <Name>Полка проволочная 40,5 х 183 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1420</Price>
+  </PriceList>
+  <PriceList>
+    <ID>451848</ID>
+    <Article>451848</Article>
+    <Name>Полка проволочная 49,5 х 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>975</Price>
+  </PriceList>
+  <PriceList>
+    <ID>55</ID>
+    <Article>451980</Article>
+    <Name>Полка проволочная 49,5 х 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1241</Price>
+  </PriceList>
+  <PriceList>
+    <ID>56</ID>
+    <Article>450880</Article>
+    <Name>Полка проволочная 49,5 х 183 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2114</Price>
+  </PriceList>
+  <PriceList>
+    <ID>57</ID>
+    <Article>473018</Article>
+    <Name>Разделитель полки корзины 30 см. б/ц</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>426</Price>
+  </PriceList>
+  <PriceList>
+    <ID>58</ID>
+    <Article>601508</Article>
+    <Name>Разделитель полки-корзины 40 см. б/ц</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>644</Price>
+  </PriceList>
+  <PriceList>
+    <ID>59</ID>
+    <Article>100162</Article>
+    <Name>Разделитель проволочной полки 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>321</Price>
+  </PriceList>
+  <PriceList>
+    <ID>60</ID>
+    <Article>100163</Article>
+    <Name>Разделитель проволочной полки 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>334</Price>
+  </PriceList>
+  <PriceList>
+    <ID>61</ID>
+    <Article>470910</Article>
+    <Name>Подвеска для штанги</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>87</Price>
+  </PriceList>
+  <PriceList>
+    <ID>62</ID>
+    <Article>470980</Article>
+    <Name>Подвеска для штанги</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>95</Price>
+  </PriceList>
+  <PriceList>
+    <ID>63</ID>
+    <Article>623903</Article>
+    <Name>Пробка торцевая для штанги, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>106</Price>
+  </PriceList>
+  <PriceList>
+    <ID>64</ID>
+    <Article>623500</Article>
+    <Name>Гнездо настенное для штанги, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>120</Price>
+  </PriceList>
+  <PriceList>
+    <ID>65</ID>
+    <Article>623700</Article>
+    <Name>Зажим шаровой для штанг, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>161</Price>
+  </PriceList>
+  <PriceList>
+    <ID>66</ID>
+    <Article>254510</Article>
+    <Name>Рамка выдвижная для корзин, 45 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1331</Price>
+  </PriceList>
+  <PriceList>
+    <ID>67</ID>
+    <Article>255510</Article>
+    <Name>Рамка выдвижная для корзин, 55 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1447</Price>
+  </PriceList>
+  <PriceList>
+    <ID>68</ID>
+    <Article>264510</Article>
+    <Name>Брючница выдвижная, 45 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2527</Price>
+  </PriceList>
+  <PriceList>
+    <ID>69</ID>
+    <Article>265510</Article>
+    <Name>Брючница выдвижная, 55 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>2615</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266110</ID>
+    <Article>266110</Article>
+    <Name>Брючница выдвижная, 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2686</Price>
+  </PriceList>
+  <PriceList>
+    <ID>70</ID>
+    <Article>482010</Article>
+    <Name>Полка д/обуви одинарная 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>411</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266710</ID>
+    <Article>266710</Article>
+    <Name>Обувница выдвижная двухъярусная 60 см, белая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2162</Price>
+  </PriceList>
+  <PriceList>
+    <ID>71</ID>
+    <Article>482618</Article>
+    <Name>Обувница выдвижная трехъярусная 60 см, белая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1940</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264110</ID>
+    <Article>264110</Article>
+    <Name>Корзина 45 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2272</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264210</ID>
+    <Article>264210</Article>
+    <Name>Корзина 45 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2351</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264310</ID>
+    <Article>264310</Article>
+    <Name>Корзина 45 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2475</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266410</ID>
+    <Article>266410</Article>
+    <Name>Корзина 60 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2346</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266210</ID>
+    <Article>266210</Article>
+    <Name>Корзина 60 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2560</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266310</ID>
+    <Article>266310</Article>
+    <Name>Корзина 60 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2817</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264190</ID>
+    <Article>264190</Article>
+    <Name>Корзина Mesh 45 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2819</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264290</ID>
+    <Article>264290</Article>
+    <Name>Корзина Mesh 45 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3148</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264390</ID>
+    <Article>264390</Article>
+    <Name>Корзина Mesh 45 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3517</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266490</ID>
+    <Article>266490</Article>
+    <Name>Корзина Mesh 60 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3104</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266290</ID>
+    <Article>266290</Article>
+    <Name>Корзина Mesh 60 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3318</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266390</ID>
+    <Article>266390</Article>
+    <Name>Корзина Mesh 60 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3780</Price>
+  </PriceList>
+  <PriceList>
+    <ID>72</ID>
+    <Article>254580</Article>
+    <Name>Рамка выдвижная для корзин, 45 см.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1331</Price>
+  </PriceList>
+  <PriceList>
+    <ID>73</ID>
+    <Article>255580</Article>
+    <Name>Рамка выдвижная для корзин, 55 см.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1447</Price>
+  </PriceList>
+  <PriceList>
+    <ID>74</ID>
+    <Article>264580</Article>
+    <Name>Брючница выдвижная, 45 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2527</Price>
+  </PriceList>
+  <PriceList>
+    <ID>75</ID>
+    <Article>265580</Article>
+    <Name>Брючница выдвижная, 55 см.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>2615</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266180</ID>
+    <Article>266180</Article>
+    <Name>Брючница выдвижная, 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2701</Price>
+  </PriceList>
+  <PriceList>
+    <ID>76</ID>
+    <Article>482080</Article>
+    <Name>Полка д/обуви одинарная 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>452</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266780</ID>
+    <Article>266780</Article>
+    <Name>Обувница выдвижная двухъярусная 60 см, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2187</Price>
+  </PriceList>
+  <PriceList>
+    <ID>77</ID>
+    <Article>482648</Article>
+    <Name>Обувница выдвижная трехъярусная 60 см, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2016</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264180</ID>
+    <Article>264180</Article>
+    <Name>Корзина 45 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2284</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264280</ID>
+    <Article>264280</Article>
+    <Name>Корзина 45 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2363</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264380</ID>
+    <Article>264380</Article>
+    <Name>Корзина 45 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2488</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266480</ID>
+    <Article>266480</Article>
+    <Name>Корзина 60 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2400</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266280</ID>
+    <Article>266280</Article>
+    <Name>Корзина 60 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2614</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266380</ID>
+    <Article>266380</Article>
+    <Name>Корзина 60 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2901</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264188</ID>
+    <Article>264188</Article>
+    <Name>Корзина Mesh 45 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2827</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264288</ID>
+    <Article>264288</Article>
+    <Name>Корзина Mesh 45 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3158</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264388</ID>
+    <Article>264388</Article>
+    <Name>Корзина Mesh 45 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3542</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266488</ID>
+    <Article>266488</Article>
+    <Name>Корзина Mesh 60 см, 1 рельс, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3115</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266288</ID>
+    <Article>266288</Article>
+    <Name>Корзина Mesh 60 см, 2 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3329</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266388</ID>
+    <Article>266388</Article>
+    <Name>Корзина Mesh 60 см, 3 рельса, в сборе с рамой</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3792</Price>
+  </PriceList>
+  <PriceList>
+    <ID>493510</ID>
+    <Article>493510</Article>
+    <Name>Сушилка, 60 см, для навесных направляющих</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1483</Price>
+  </PriceList>
+  <PriceList>
+    <ID>493610</ID>
+    <Article>493610</Article>
+    <Name>Сушилка, 90 см, для навесных направляющих</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1781</Price>
+  </PriceList>
+  <PriceList>
+    <ID>78</ID>
+    <Article>125010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 25 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>414</Price>
+  </PriceList>
+  <PriceList>
+    <ID>79</ID>
+    <Article>125110</Article>
+    <Name>Корзина на 1 рельс, шир. 25 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>455</Price>
+  </PriceList>
+  <PriceList>
+    <ID>80</ID>
+    <Article>125210</Article>
+    <Name>Корзина на 2 рельса, шир. 25 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>549</Price>
+  </PriceList>
+  <PriceList>
+    <ID>81</ID>
+    <Article>125310</Article>
+    <Name>Корзина на 3 рельса, шир. 25 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>756</Price>
+  </PriceList>
+  <PriceList>
+    <ID>82</ID>
+    <Article>125510</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 25 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>756</Price>
+  </PriceList>
+  <PriceList>
+    <ID>83</ID>
+    <Article>134010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 35 см (Мини)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>454</Price>
+  </PriceList>
+  <PriceList>
+    <ID>84</ID>
+    <Article>134110</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>85</ID>
+    <Article>134210</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>598</Price>
+  </PriceList>
+  <PriceList>
+    <ID>86</ID>
+    <Article>134310</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>828</Price>
+  </PriceList>
+  <PriceList>
+    <ID>87</ID>
+    <Article>135010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 35 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>454</Price>
+  </PriceList>
+  <PriceList>
+    <ID>88</ID>
+    <Article>135110</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>89</ID>
+    <Article>135210</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>598</Price>
+  </PriceList>
+  <PriceList>
+    <ID>90</ID>
+    <Article>135310</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см.,</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>828</Price>
+  </PriceList>
+  <PriceList>
+    <ID>91</ID>
+    <Article>135510</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 35 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>829</Price>
+  </PriceList>
+  <PriceList>
+    <ID>92</ID>
+    <Article>144010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 45 см (Мини)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>501</Price>
+  </PriceList>
+  <PriceList>
+    <ID>93</ID>
+    <Article>144110</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>550</Price>
+  </PriceList>
+  <PriceList>
+    <ID>94</ID>
+    <Article>144210</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>658</Price>
+  </PriceList>
+  <PriceList>
+    <ID>95</ID>
+    <Article>144310</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>912</Price>
+  </PriceList>
+  <PriceList>
+    <ID>96</ID>
+    <Article>145010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 45 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>523</Price>
+  </PriceList>
+  <PriceList>
+    <ID>97</ID>
+    <Article>145110</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>574</Price>
+  </PriceList>
+  <PriceList>
+    <ID>98</ID>
+    <Article>145210</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>691</Price>
+  </PriceList>
+  <PriceList>
+    <ID>99</ID>
+    <Article>145310</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>953</Price>
+  </PriceList>
+  <PriceList>
+    <ID>100</ID>
+    <Article>145510</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 45 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>953</Price>
+  </PriceList>
+  <PriceList>
+    <ID>101</ID>
+    <Article>155010</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 55 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>589</Price>
+  </PriceList>
+  <PriceList>
+    <ID>102</ID>
+    <Article>155110</Article>
+    <Name>Корзина на 1 рельс, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>648</Price>
+  </PriceList>
+  <PriceList>
+    <ID>103</ID>
+    <Article>155210</Article>
+    <Name>Корзина на 2 рельса, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>767</Price>
+  </PriceList>
+  <PriceList>
+    <ID>104</ID>
+    <Article>155310</Article>
+    <Name>Корзина на 3 рельса, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1057</Price>
+  </PriceList>
+  <PriceList>
+    <ID>105</ID>
+    <Article>155510</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 55 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1057</Price>
+  </PriceList>
+  <PriceList>
+    <ID>106</ID>
+    <Article>134080</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 35 см (Мини)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>107</ID>
+    <Article>134180</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>550</Price>
+  </PriceList>
+  <PriceList>
+    <ID>108</ID>
+    <Article>134280</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>658</Price>
+  </PriceList>
+  <PriceList>
+    <ID>109</ID>
+    <Article>134380</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>912</Price>
+  </PriceList>
+  <PriceList>
+    <ID>110</ID>
+    <Article>135080</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 35 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>111</ID>
+    <Article>135180</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>550</Price>
+  </PriceList>
+  <PriceList>
+    <ID>112</ID>
+    <Article>135280</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>658</Price>
+  </PriceList>
+  <PriceList>
+    <ID>113</ID>
+    <Article>135380</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>912</Price>
+  </PriceList>
+  <PriceList>
+    <ID>114</ID>
+    <Article>135580</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 35 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>915</Price>
+  </PriceList>
+  <PriceList>
+    <ID>115</ID>
+    <Article>144080</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 45 см (Мини)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>549</Price>
+  </PriceList>
+  <PriceList>
+    <ID>116</ID>
+    <Article>144180</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>606</Price>
+  </PriceList>
+  <PriceList>
+    <ID>117</ID>
+    <Article>144280</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>724</Price>
+  </PriceList>
+  <PriceList>
+    <ID>118</ID>
+    <Article>144380</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см. (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1002</Price>
+  </PriceList>
+  <PriceList>
+    <ID>119</ID>
+    <Article>145080</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 45 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>574</Price>
+  </PriceList>
+  <PriceList>
+    <ID>120</ID>
+    <Article>145180</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>633</Price>
+  </PriceList>
+  <PriceList>
+    <ID>121</ID>
+    <Article>145280</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>758</Price>
+  </PriceList>
+  <PriceList>
+    <ID>122</ID>
+    <Article>145380</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см. (55 Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1047</Price>
+  </PriceList>
+  <PriceList>
+    <ID>123</ID>
+    <Article>145580</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 45 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1047</Price>
+  </PriceList>
+  <PriceList>
+    <ID>124</ID>
+    <Article>155080</Article>
+    <Name>Уровень решетчатый на 1 р. шир. 55 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>647</Price>
+  </PriceList>
+  <PriceList>
+    <ID>125</ID>
+    <Article>155180</Article>
+    <Name>Корзина на 1 рельс, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>714</Price>
+  </PriceList>
+  <PriceList>
+    <ID>126</ID>
+    <Article>155280</Article>
+    <Name>Корзина на 2 рельса, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>845</Price>
+  </PriceList>
+  <PriceList>
+    <ID>127</ID>
+    <Article>155380</Article>
+    <Name>Корзина на 3 рельса, шир. 55 см.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1164</Price>
+  </PriceList>
+  <PriceList>
+    <ID>128</ID>
+    <Article>155580</Article>
+    <Name>Полка решетчатая для бутылок/обуви, шир. 55 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1164</Price>
+  </PriceList>
+  <PriceList>
+    <ID>129</ID>
+    <Article>400310</Article>
+    <Name>Направляющая настенная 31,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>128</Price>
+  </PriceList>
+  <PriceList>
+    <ID>130</ID>
+    <Article>400610</Article>
+    <Name>Направляющая настенная 63,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>188</Price>
+  </PriceList>
+  <PriceList>
+    <ID>650</ID>
+    <Article>400910</Article>
+    <Name>Направляющая настенная 95,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>257</Price>
+  </PriceList>
+  <PriceList>
+    <ID>131</ID>
+    <Article>401210</Article>
+    <Name>Направляющая настенная 127,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>341</Price>
+  </PriceList>
+  <PriceList>
+    <ID>132</ID>
+    <Article>401610</Article>
+    <Name>Направляющая настенная 159,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>399</Price>
+  </PriceList>
+  <PriceList>
+    <ID>133</ID>
+    <Article>401910</Article>
+    <Name>Направляющая настенная 191,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>479</Price>
+  </PriceList>
+  <PriceList>
+    <ID>651</ID>
+    <Article>402210</Article>
+    <Name>Направляющая настенная 223,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>573</Price>
+  </PriceList>
+  <PriceList>
+    <ID>134</ID>
+    <Article>402410</Article>
+    <Name>Направляющая настенная 240 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>505</Price>
+  </PriceList>
+  <PriceList>
+    <ID>135</ID>
+    <Article>400380</Article>
+    <Name>Направляющая настенная 31,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>142</Price>
+  </PriceList>
+  <PriceList>
+    <ID>136</ID>
+    <Article>400680</Article>
+    <Name>Направляющая настенная 63,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>206</Price>
+  </PriceList>
+  <PriceList>
+    <ID>652</ID>
+    <Article>400980</Article>
+    <Name>Направляющая настенная 95,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>283</Price>
+  </PriceList>
+  <PriceList>
+    <ID>137</ID>
+    <Article>401280</Article>
+    <Name>Направляющая настенная 127,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>375</Price>
+  </PriceList>
+  <PriceList>
+    <ID>138</ID>
+    <Article>401680</Article>
+    <Name>Направляющая настенная 159,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>439</Price>
+  </PriceList>
+  <PriceList>
+    <ID>139</ID>
+    <Article>401980</Article>
+    <Name>Направляющая настенная 191,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>528</Price>
+  </PriceList>
+  <PriceList>
+    <ID>653</ID>
+    <Article>402280</Article>
+    <Name>Направляющая настенная 223,6 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>630</Price>
+  </PriceList>
+  <PriceList>
+    <ID>140</ID>
+    <Article>402480</Article>
+    <Name>Направляющая настенная 240 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>555</Price>
+  </PriceList>
+  <PriceList>
+    <ID>141</ID>
+    <Article>620903</Article>
+    <Name>Штанга для вешалок 1,0 м, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>209</Price>
+  </PriceList>
+  <PriceList>
+    <ID>142</ID>
+    <Article>621503</Article>
+    <Name>Штанга для вешалок 1,5 м, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>306</Price>
+  </PriceList>
+  <PriceList>
+    <ID>143</ID>
+    <Article>621803</Article>
+    <Name>Штанга для вешалок 2,0 м, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>397</Price>
+  </PriceList>
+  <PriceList>
+    <ID>144</ID>
+    <Article>621003</Article>
+    <Name>Штанга для вешалок 3,0 м, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>581</Price>
+  </PriceList>
+  <PriceList>
+    <ID>145</ID>
+    <Article>621100</Article>
+    <Name>Штанга угловая R=27 см., с креплением</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>576</Price>
+  </PriceList>
+  <PriceList>
+    <ID>146</ID>
+    <Article>135190</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1106</Price>
+  </PriceList>
+  <PriceList>
+    <ID>147</ID>
+    <Article>135290</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1405</Price>
+  </PriceList>
+  <PriceList>
+    <ID>148</ID>
+    <Article>135390</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1781</Price>
+  </PriceList>
+  <PriceList>
+    <ID>149</ID>
+    <Article>145190</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1068</Price>
+  </PriceList>
+  <PriceList>
+    <ID>150</ID>
+    <Article>145290</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1305</Price>
+  </PriceList>
+  <PriceList>
+    <ID>151</ID>
+    <Article>145390</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1550</Price>
+  </PriceList>
+  <PriceList>
+    <ID>152</ID>
+    <Article>155190</Article>
+    <Name>Корзина на 1 рельс, шир. 55 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>153</ID>
+    <Article>155290</Article>
+    <Name>Корзина на 2 рельса, шир. 55 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1702</Price>
+  </PriceList>
+  <PriceList>
+    <ID>154</ID>
+    <Article>155390</Article>
+    <Name>Корзина на 3 рельса, шир. 55 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1940</Price>
+  </PriceList>
+  <PriceList>
+    <ID>155</ID>
+    <Article>135188</Article>
+    <Name>Корзина на 1 рельс, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1216</Price>
+  </PriceList>
+  <PriceList>
+    <ID>156</ID>
+    <Article>135288</Article>
+    <Name>Корзина на 2 рельса, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1544</Price>
+  </PriceList>
+  <PriceList>
+    <ID>157</ID>
+    <Article>135388</Article>
+    <Name>Корзина на 3 рельса, шир. 35 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1959</Price>
+  </PriceList>
+  <PriceList>
+    <ID>158</ID>
+    <Article>145188</Article>
+    <Name>Корзина на 1 рельс, шир. 45 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1175</Price>
+  </PriceList>
+  <PriceList>
+    <ID>159</ID>
+    <Article>145288</Article>
+    <Name>Корзина на 2 рельса, шир. 45 см, Mesh пл.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1437</Price>
+  </PriceList>
+  <PriceList>
+    <ID>160</ID>
+    <Article>145388</Article>
+    <Name>Корзина на 3 рельса, шир. 45 см. Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1703</Price>
+  </PriceList>
+  <PriceList>
+    <ID>161</ID>
+    <Article>155188</Article>
+    <Name>Корзина на 1 рельс, шир. 55 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1652</Price>
+  </PriceList>
+  <PriceList>
+    <ID>162</ID>
+    <Article>155288</Article>
+    <Name>Корзина на 2 рельса, шир. 55 см, Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1872</Price>
+  </PriceList>
+  <PriceList>
+    <ID>163</ID>
+    <Article>155388</Article>
+    <Name>Корзина на 3 рельса, шир. 55 см. Mesh</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2134</Price>
+  </PriceList>
+  <PriceList>
+    <ID>164</ID>
+    <Article>Шкаф</Article>
+    <Name>Рубашка мужская коричневая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>165</ID>
+    <Article>Шкаф</Article>
+    <Name>Рубашка мужская белая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>166</ID>
+    <Article>Шкаф</Article>
+    <Name>Кофта женская </Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>167</ID>
+    <Article>Шкаф</Article>
+    <Name>Мужское пальто</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>168</ID>
+    <Article>Шкаф</Article>
+    <Name>Женское пальто</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>169</ID>
+    <Article>Шкаф</Article>
+    <Name>Стопка одежды вариант 1</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>170</ID>
+    <Article>Шкаф</Article>
+    <Name>Стопка одежды вариант 2</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9957</ID>
+    <Article>Шкаф</Article>
+    <Name>Стопка джинс вариант 1</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9958</ID>
+    <Article>Шкаф</Article>
+    <Name>Стопка джинс вариант 2</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>171</ID>
+    <Article>Шкаф</Article>
+    <Name>Брюки</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>172</ID>
+    <Article>Шкаф</Article>
+    <Name>Ботинки</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>173</ID>
+    <Article>Шкаф</Article>
+    <Name>Женские туфли</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9952</ID>
+    <Article>Шкаф</Article>
+    <Name>Женские сапоги</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>174</ID>
+    <Article>Шкаф</Article>
+    <Name>Галстук</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9953</ID>
+    <Article>Шкаф</Article>
+    <Name>Галстук вариант 2</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9951</ID>
+    <Article>Прочее</Article>
+    <Name>Сумка женская</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>175</ID>
+    <Article>Прочее</Article>
+    <Name>Чемодан</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>176</ID>
+    <Article>Прочее</Article>
+    <Name>Бутылка Бейлис</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>177</ID>
+    <Article>Прочее</Article>
+    <Name>Банка 3-х литровая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>178</ID>
+    <Article>Прочее</Article>
+    <Name>Кружка</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>179</ID>
+    <Article>Прочее</Article>
+    <Name>Бокал</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>180</ID>
+    <Article>Прочее</Article>
+    <Name>Банка литровая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>181</ID>
+    <Article>Прочее</Article>
+    <Name>Книга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>182</ID>
+    <Article>Прочее</Article>
+    <Name>Книга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>183</ID>
+    <Article>Прочее</Article>
+    <Name>Книга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>184</ID>
+    <Article>Прочее</Article>
+    <Name>Книга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>185</ID>
+    <Article>Прочее</Article>
+    <Name>Книга</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>186</ID>
+    <Article>Прочее</Article>
+    <Name>CD в корзинку для CD</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>187</ID>
+    <Article>Прочее</Article>
+    <Name>CD в корзинку для CD</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>188</ID>
+    <Article>Прочее</Article>
+    <Name>DVD в корзинку для DVD</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>189</ID>
+    <Article>Прочее</Article>
+    <Name>DVD в корзинку для DVD</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>190</ID>
+    <Article>Прочее</Article>
+    <Name>Коробка на полку маленькая вариант 1</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>191</ID>
+    <Article>Прочее</Article>
+    <Name>Коробка на полку маленькая вариант 2</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>192</ID>
+    <Article>Прочее</Article>
+    <Name>Коробка на полку средняя темная</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>193</ID>
+    <Article>Прочее</Article>
+    <Name>Коробка на полку средняя белая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9955</ID>
+    <Article>Прочее</Article>
+    <Name>Коробка на полку большая круглая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9956</ID>
+    <Article>Прочее</Article>
+    <Name>Подушка</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>194</ID>
+    <Article>Прочее</Article>
+    <Name>Стиральная машина</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>195</ID>
+    <Article>Прочее</Article>
+    <Name>Пылесос</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>196</ID>
+    <Article>Прочее</Article>
+    <Name>Гладильная доска</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>197</ID>
+    <Article>411210</Article>
+    <Name>Кронштейн для меламиновой полки 12 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>113</Price>
+  </PriceList>
+  <PriceList>
+    <ID>198</ID>
+    <Article>411710</Article>
+    <Name>Кронштейн для меламиновой полки 17 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>113</Price>
+  </PriceList>
+  <PriceList>
+    <ID>199</ID>
+    <Article>412210</Article>
+    <Name>Кронштейн для меламиновой полки 22 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>114</Price>
+  </PriceList>
+  <PriceList>
+    <ID>200</ID>
+    <Article>412710</Article>
+    <Name>Кронштейн для меламиновой полки 27 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>119</Price>
+  </PriceList>
+  <PriceList>
+    <ID>201</ID>
+    <Article>413210</Article>
+    <Name>Кронштейн для меламиновой полки 32 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>144</Price>
+  </PriceList>
+  <PriceList>
+    <ID>202</ID>
+    <Article>413710</Article>
+    <Name>Кронштейн для меламиновой полки 37 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>173</Price>
+  </PriceList>
+  <PriceList>
+    <ID>413715</ID>
+    <Article>413715</Article>
+    <Name>Кронштейн для меламиновой полки 37 см с пазом для подвески для штанги</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>173</Price>
+  </PriceList>
+  <PriceList>
+    <ID>203</ID>
+    <Article>414710</Article>
+    <Name>Кронштейн для меламиновой полки 47 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>186</Price>
+  </PriceList>
+  <PriceList>
+    <ID>204</ID>
+    <Article>415710</Article>
+    <Name>Кронштейн для меламиновой полки 57 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>524</Price>
+  </PriceList>
+  <PriceList>
+    <ID>601</ID>
+    <Article>413010</Article>
+    <Name>Кронштейн для мелам. полки 32 см, с крючком</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>496</Price>
+  </PriceList>
+  <PriceList>
+    <ID>205</ID>
+    <Article>411280</Article>
+    <Name>Кронштейн для меламиновой полки 12 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>123</Price>
+  </PriceList>
+  <PriceList>
+    <ID>206</ID>
+    <Article>411780</Article>
+    <Name>Кронштейн для меламиновой полки 17 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>123</Price>
+  </PriceList>
+  <PriceList>
+    <ID>207</ID>
+    <Article>412280</Article>
+    <Name>Кронштейн для меламиновой полки 22 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>124</Price>
+  </PriceList>
+  <PriceList>
+    <ID>208</ID>
+    <Article>412780</Article>
+    <Name>Кронштейн для меламиновой полки 27 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>131</Price>
+  </PriceList>
+  <PriceList>
+    <ID>209</ID>
+    <Article>413280</Article>
+    <Name>Кронштейн для меламиновой полки 32 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>158</Price>
+  </PriceList>
+  <PriceList>
+    <ID>210</ID>
+    <Article>413780</Article>
+    <Name>Кронштейн для меламиновой полки 37 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>191</Price>
+  </PriceList>
+  <PriceList>
+    <ID>413785</ID>
+    <Article>413785</Article>
+    <Name>Кронштейн для меламиновой полки 37 см с пазом для подвески для штанги</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>191</Price>
+  </PriceList>
+  <PriceList>
+    <ID>211</ID>
+    <Article>414780</Article>
+    <Name>Кронштейн для меламиновой полки 47 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>205</Price>
+  </PriceList>
+  <PriceList>
+    <ID>212</ID>
+    <Article>415780</Article>
+    <Name>Кронштейн для меламиновой полки 57 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>576</Price>
+  </PriceList>
+  <PriceList>
+    <ID>600</ID>
+    <Article>413080</Article>
+    <Name>Кронштейн для мелам. полки 32 см, с крючком</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>547</Price>
+  </PriceList>
+  <PriceList>
+    <ID>213</ID>
+    <Article>1545</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>214</ID>
+    <Article>1555</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>215</ID>
+    <Article>1560</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>216</ID>
+    <Article>1590</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>217</ID>
+    <Article>2045</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>218</ID>
+    <Article>2055</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>219</ID>
+    <Article>2060</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>220</ID>
+    <Article>2090</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>221</ID>
+    <Article>2545</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>222</ID>
+    <Article>2555</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>223</ID>
+    <Article>2560</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>224</ID>
+    <Article>2590</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>225</ID>
+    <Article>3045</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>226</ID>
+    <Article>3055</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>227</ID>
+    <Article>3060</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>228</ID>
+    <Article>3090</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>229</ID>
+    <Article>3545</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>230</ID>
+    <Article>3555</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>231</ID>
+    <Article>3560</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>232</ID>
+    <Article>3590</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>233</ID>
+    <Article>4045</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>234</ID>
+    <Article>4055</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>235</ID>
+    <Article>4060</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>236</ID>
+    <Article>4090</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>237</ID>
+    <Article>5045</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>238</ID>
+    <Article>5055</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>239</ID>
+    <Article>5060</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>240</ID>
+    <Article>5090</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>241</ID>
+    <Article>6045</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>242</ID>
+    <Article>6055</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>243</ID>
+    <Article>6060</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>244</ID>
+    <Article>6090</Article>
+    <Name>Полка муляж</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>245</ID>
+    <Article>601218</Article>
+    <Name>Заглушка декор. д/кронштейна 32 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>84</Price>
+  </PriceList>
+  <PriceList>
+    <ID>246</ID>
+    <Article>601318</Article>
+    <Name>Заглушка декор.  д/кронштейна 32 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>84</Price>
+  </PriceList>
+  <PriceList>
+    <ID>247</ID>
+    <Article>601618</Article>
+    <Name>Заглушка декор.  д/кронштейна 42 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>99</Price>
+  </PriceList>
+  <PriceList>
+    <ID>248</ID>
+    <Article>601718</Article>
+    <Name>Заглушка декор.  д/кронштейна 42 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>99</Price>
+  </PriceList>
+  <PriceList>
+    <ID>249</ID>
+    <Article>602918</Article>
+    <Name>Заглушка декор.  д/кронштейна 51 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>119</Price>
+  </PriceList>
+  <PriceList>
+    <ID>250</ID>
+    <Article>603018</Article>
+    <Name>Заглушка декор.  д/кронштейна 51 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>119</Price>
+  </PriceList>
+  <PriceList>
+    <ID>251</ID>
+    <Article>601288</Article>
+    <Name>Заглушка декор.  д/кронштейна 32 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>84</Price>
+  </PriceList>
+  <PriceList>
+    <ID>252</ID>
+    <Article>601388</Article>
+    <Name>Заглушка декор.  д/кронштейна 32 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>84</Price>
+  </PriceList>
+  <PriceList>
+    <ID>253</ID>
+    <Article>601688</Article>
+    <Name>Заглушка декор.  д/кронштейна 42 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>99</Price>
+  </PriceList>
+  <PriceList>
+    <ID>254</ID>
+    <Article>601788</Article>
+    <Name>Заглушка декор.  д/кронштейна 42 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>99</Price>
+  </PriceList>
+  <PriceList>
+    <ID>255</ID>
+    <Article>602988</Article>
+    <Name>Заглушка декор.  д/кронштейна 51 см, левая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>101</Price>
+  </PriceList>
+  <PriceList>
+    <ID>256</ID>
+    <Article>603088</Article>
+    <Name>Заглушка декор.  д/кронштейна 51 см, правая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>101</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473316</ID>
+    <Article>473316</Article>
+    <Name>Боковоые крючки (4) 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>371</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473416</ID>
+    <Article>473416</Article>
+    <Name>Боковоые крючки (5) 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>440</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473516</ID>
+    <Article>473516</Article>
+    <Name>Боковоые крючки (8) 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>367</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473616</ID>
+    <Article>473616</Article>
+    <Name>Боковоые крючки (10) 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>434</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473386</ID>
+    <Article>473386</Article>
+    <Name>Боковоые крючки (4) 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>375</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473486</ID>
+    <Article>473486</Article>
+    <Name>Боковоые крючки (5) 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>446</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473586</ID>
+    <Article>473586</Article>
+    <Name>Боковоые крючки (8) 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>372</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473686</ID>
+    <Article>473686</Article>
+    <Name>Боковоые крючки (10) 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>440</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473716</ID>
+    <Article>473716</Article>
+    <Name>Боковой лоток 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>453</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473816</ID>
+    <Article>473816</Article>
+    <Name>Боковой лоток 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>528</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473786</ID>
+    <Article>473786</Article>
+    <Name>Боковой лоток 30 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>461</Price>
+  </PriceList>
+  <PriceList>
+    <ID>473886</ID>
+    <Article>473886</Article>
+    <Name>Боковой лоток 40 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>539</Price>
+  </PriceList>
+  <PriceList>
+    <ID>257</ID>
+    <Article>200413</Article>
+    <Name>Боковина стеллажа на 4 рельс. выс.44 см, гл. 54 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1255</Price>
+  </PriceList>
+  <PriceList>
+    <ID>258</ID>
+    <Article>200713</Article>
+    <Name>Боковина стеллажа на 7 рельс. выс.74см.,гл.54см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1785</Price>
+  </PriceList>
+  <PriceList>
+    <ID>259</ID>
+    <Article>201013</Article>
+    <Name>Боковина стеллажа на 10 рельс. выс.104см.,гл.54см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2292</Price>
+  </PriceList>
+  <PriceList>
+    <ID>260</ID>
+    <Article>280413</Article>
+    <Name>Боковина стеллажа на 4 рельс.  выс.44см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1255</Price>
+  </PriceList>
+  <PriceList>
+    <ID>261</ID>
+    <Article>280713</Article>
+    <Name>Боковина стеллажа на 7 рельс. выс.74см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1517</Price>
+  </PriceList>
+  <PriceList>
+    <ID>262</ID>
+    <Article>281013</Article>
+    <Name>Боковина стеллажа на 10 рельс. выс.104см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1948</Price>
+  </PriceList>
+  <PriceList>
+    <ID>263</ID>
+    <Article>202014</Article>
+    <Name>Поперечина шир. 25 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>832</Price>
+  </PriceList>
+  <PriceList>
+    <ID>264</ID>
+    <Article>203014</Article>
+    <Name>Поперечина шир. 35 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>873</Price>
+  </PriceList>
+  <PriceList>
+    <ID>265</ID>
+    <Article>204014</Article>
+    <Name>Поперечина шир. 45 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>804</Price>
+  </PriceList>
+  <PriceList>
+    <ID>266</ID>
+    <Article>205014</Article>
+    <Name>Поперечина шир. 55 см. L+T- обр. белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>859</Price>
+  </PriceList>
+  <PriceList>
+    <ID>267</ID>
+    <Article>212014</Article>
+    <Name>Поперечина шир. 25 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>488</Price>
+  </PriceList>
+  <PriceList>
+    <ID>268</ID>
+    <Article>213014</Article>
+    <Name>Поперечина шир. 35 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>502</Price>
+  </PriceList>
+  <PriceList>
+    <ID>269</ID>
+    <Article>214014</Article>
+    <Name>Поперечина шир. 45 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>447</Price>
+  </PriceList>
+  <PriceList>
+    <ID>270</ID>
+    <Article>215014</Article>
+    <Name>Поперечина шир. 55 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>488</Price>
+  </PriceList>
+  <PriceList>
+    <ID>271</ID>
+    <Article>200483</Article>
+    <Name>Боковина стеллажа на 4 рельс. выс.44см.,гл.54см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1381</Price>
+  </PriceList>
+  <PriceList>
+    <ID>272</ID>
+    <Article>200783</Article>
+    <Name>Боковина стеллажа на 7 рельс. выс.74см.,гл.54см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1964</Price>
+  </PriceList>
+  <PriceList>
+    <ID>273</ID>
+    <Article>201083</Article>
+    <Name>Боковина стеллажа на 10 рельс. выс.104см.,гл.54см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2520</Price>
+  </PriceList>
+  <PriceList>
+    <ID>274</ID>
+    <Article>280483</Article>
+    <Name>Боковина стеллажа на 4 рельс.  выс.44см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1381</Price>
+  </PriceList>
+  <PriceList>
+    <ID>275</ID>
+    <Article>280783</Article>
+    <Name>Боковина стеллажа на 7 рельс. выс.74см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1669</Price>
+  </PriceList>
+  <PriceList>
+    <ID>276</ID>
+    <Article>281083</Article>
+    <Name>Боковина стеллажа на 10 рельс. выс.104см.,гл.44см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2142</Price>
+  </PriceList>
+  <PriceList>
+    <ID>277</ID>
+    <Article>203084</Article>
+    <Name>Поперечина шир. 35 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>963</Price>
+  </PriceList>
+  <PriceList>
+    <ID>278</ID>
+    <Article>204084</Article>
+    <Name>Поперечина шир. 45 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>885</Price>
+  </PriceList>
+  <PriceList>
+    <ID>279</ID>
+    <Article>205084</Article>
+    <Name>Поперечина шир. 55 см. L+T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>944</Price>
+  </PriceList>
+  <PriceList>
+    <ID>280</ID>
+    <Article>213084</Article>
+    <Name>Поперечина шир. 35 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>550</Price>
+  </PriceList>
+  <PriceList>
+    <ID>281</ID>
+    <Article>214084</Article>
+    <Name>Поперечина шир. 45 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>492</Price>
+  </PriceList>
+  <PriceList>
+    <ID>282</ID>
+    <Article>215084</Article>
+    <Name>Поперечина шир. 55 см. T- обр.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>538</Price>
+  </PriceList>
+  <PriceList>
+    <ID>283</ID>
+    <Article>222214</Article>
+    <Name>Колесики стеллажей, белые</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>503</Price>
+  </PriceList>
+  <PriceList>
+    <ID>284</ID>
+    <Article>222020</Article>
+    <Name>3D для выгрузки Колеса для стеллажа, черные</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>470</Price>
+  </PriceList>
+  <PriceList>
+    <ID>222020</ID>
+    <Article>222020</Article>
+    <Name>Колеса для стеллажа, черные</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>470</Price>
+  </PriceList>
+  <PriceList>
+    <ID>493720</ID>
+    <Article>493720</Article>
+    <Name>Ножки для стеллажа, регулируемые 4шт/уп, черн.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>464</Price>
+  </PriceList>
+  <PriceList>
+    <ID>285</ID>
+    <Article>222730</Article>
+    <Name>Ножки для стелажа, ELFA прозрачные</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>87</Price>
+  </PriceList>
+  <PriceList>
+    <ID>286</ID>
+    <Article>422518</Article>
+    <Name>Вставка декоративная в рельс, 60 см, белая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>120</Price>
+  </PriceList>
+  <PriceList>
+    <ID>287</ID>
+    <Article>422588</Article>
+    <Name>Вставка декоративная в рельс, 60 см, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>120</Price>
+  </PriceList>
+  <PriceList>
+    <ID>288</ID>
+    <Article>601518</Article>
+    <Name>Разделитель полки-корзины 44 см (2шт в уп)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1023</Price>
+  </PriceList>
+  <PriceList>
+    <ID>289</ID>
+    <Article>601538</Article>
+    <Name>Разделитель полки-корзины 44 см (2шт)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1023</Price>
+  </PriceList>
+  <PriceList>
+    <ID>905</ID>
+    <Article>604915</Article>
+    <Name>Планка декоративная для полки 60 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1131</Price>
+  </PriceList>
+  <PriceList>
+    <ID>290</ID>
+    <Article>604918</Article>
+    <Name>Планка декоративная для полки 60 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1131</Price>
+  </PriceList>
+  <PriceList>
+    <ID>291</ID>
+    <Article>604938</Article>
+    <Name>Планка декоративная для полки 60 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1131</Price>
+  </PriceList>
+  <PriceList>
+    <ID>605915</ID>
+    <Article>605915</Article>
+    <Name>Планка декоративная для полки 45,1 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1174</Price>
+  </PriceList>
+  <PriceList>
+    <ID>605918</ID>
+    <Article>605918</Article>
+    <Name>Планка декоративная для полки 45,1 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1174</Price>
+  </PriceList>
+  <PriceList>
+    <ID>605938</ID>
+    <Article>605938</Article>
+    <Name>Планка декоративная для полки 45,1 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1174</Price>
+  </PriceList>
+  <PriceList>
+    <ID>992</ID>
+    <Article>602815</Article>
+    <Name>Крючки боковые Decor, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1220</Price>
+  </PriceList>
+  <PriceList>
+    <ID>292</ID>
+    <Article>602818</Article>
+    <Name>Крючки боковые Decor, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1181</Price>
+  </PriceList>
+  <PriceList>
+    <ID>293</ID>
+    <Article>602838</Article>
+    <Name>Крючки боковые Decor, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1220</Price>
+  </PriceList>
+  <PriceList>
+    <ID>294</ID>
+    <Article>482118</Article>
+    <Name>Полка д/обуви двойная с декором 60 см,белая/береза</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1301</Price>
+  </PriceList>
+  <PriceList>
+    <ID>295</ID>
+    <Article>482148</Article>
+    <Name>Полка д/обуви двойная с декором 60 см,</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1301</Price>
+  </PriceList>
+  <PriceList>
+    <ID>296</ID>
+    <Article>482318</Article>
+    <Name>Полка д/обуви двойная с декором 60 см,белая/орех</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1301</Price>
+  </PriceList>
+  <PriceList>
+    <ID>297</ID>
+    <Article>482348</Article>
+    <Name>Полка д/обуви двойная с декором 60 см,плат/орех</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1301</Price>
+  </PriceList>
+  <PriceList>
+    <ID>298</ID>
+    <Article>602018</Article>
+    <Name>Коврик для корзины</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>432</Price>
+  </PriceList>
+  <PriceList>
+    <ID>491688</ID>
+    <Article>491688</Article>
+    <Name>Вешалка подвесная под пров. полку 30,5 см, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>608</Price>
+  </PriceList>
+  <PriceList>
+    <ID>299</ID>
+    <Article>600988</Article>
+    <Name>Вешалка выдвижная д/галстуков и ремней, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1552</Price>
+  </PriceList>
+  <PriceList>
+    <ID>300</ID>
+    <Article>602788</Article>
+    <Name>Вешалка подвесная под пров. полку 40,5 см, хром</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>565</Price>
+  </PriceList>
+  <PriceList>
+    <ID>223030</ID>
+    <Article>223030</Article>
+    <Name>Держатель этикетки для корзины</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>98</Price>
+  </PriceList>
+  <PriceList>
+    <ID>301</ID>
+    <Article>230930</Article>
+    <Name>Клипса крепления пров. полки к боковине стеллажа</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>123</Price>
+  </PriceList>
+  <PriceList>
+    <ID>302</ID>
+    <Article>222310</Article>
+    <Name>Держатель штанги (стелаж-стелаж)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>437</Price>
+  </PriceList>
+  <PriceList>
+    <ID>303</ID>
+    <Article>222610</Article>
+    <Name>Держатель штанги (стелаж-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>312</Price>
+  </PriceList>
+  <PriceList>
+    <ID>304</ID>
+    <Article>222340</Article>
+    <Name>Держатель штанги (стелаж-стелаж)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>437</Price>
+  </PriceList>
+  <PriceList>
+    <ID>305</ID>
+    <Article>222640</Article>
+    <Name>Держатель штанги (стелаж-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>312</Price>
+  </PriceList>
+  <PriceList>
+    <ID>306</ID>
+    <Article>326210</Article>
+    <Name>Вешалка с крючками (стеллаж-стена) 44 см (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>227</Price>
+  </PriceList>
+  <PriceList>
+    <ID>307</ID>
+    <Article>326110</Article>
+    <Name>Вешалка с крючками (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>253</Price>
+  </PriceList>
+  <PriceList>
+    <ID>308</ID>
+    <Article>326280</Article>
+    <Name>Вешалка с крючками (стеллаж-стена) 44 см (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>248</Price>
+  </PriceList>
+  <PriceList>
+    <ID>309</ID>
+    <Article>326180</Article>
+    <Name>Вешалка с крючками (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>278</Price>
+  </PriceList>
+  <PriceList>
+    <ID>310</ID>
+    <Article>325910</Article>
+    <Name>Корзина боковая (стеллаж-стена) 44 см, Мини</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>366</Price>
+  </PriceList>
+  <PriceList>
+    <ID>311</ID>
+    <Article>325710</Article>
+    <Name>Корзина боковая (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>406</Price>
+  </PriceList>
+  <PriceList>
+    <ID>312</ID>
+    <Article>325980</Article>
+    <Name>Корзина боковая (стеллаж-стена) 44 см, Мини</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>403</Price>
+  </PriceList>
+  <PriceList>
+    <ID>313</ID>
+    <Article>325780</Article>
+    <Name>Корзина боковая (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>448</Price>
+  </PriceList>
+  <PriceList>
+    <ID>314</ID>
+    <Article>325410</Article>
+    <Name>Вешалка для галстуков (стеллаж-стена) 44 см (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>209</Price>
+  </PriceList>
+  <PriceList>
+    <ID>315</ID>
+    <Article>325510</Article>
+    <Name>Вешалка для галстуков (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>223</Price>
+  </PriceList>
+  <PriceList>
+    <ID>316</ID>
+    <Article>325480</Article>
+    <Name>Вешалка для галстуков (стеллаж-стена) 44 см (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>230</Price>
+  </PriceList>
+  <PriceList>
+    <ID>317</ID>
+    <Article>325580</Article>
+    <Name>Вешалка для галстуков (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>245</Price>
+  </PriceList>
+  <PriceList>
+    <ID>318</ID>
+    <Article>325810</Article>
+    <Name>Газетница (стеллаж-стена) 52см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>319</Price>
+  </PriceList>
+  <PriceList>
+    <ID>319</ID>
+    <Article>325610</Article>
+    <Name>Вешалка для обуви (стеллаж-стена) 52 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>253</Price>
+  </PriceList>
+  <PriceList>
+    <ID>902</ID>
+    <Article>600210</Article>
+    <Name>Рамка выдвижная дер. под корзину,60см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2583</Price>
+  </PriceList>
+  <PriceList>
+    <ID>921</ID>
+    <Article>603315</Article>
+    <Name>Ящик выдвижной д/аксессуаров, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3471</Price>
+  </PriceList>
+  <PriceList>
+    <ID>922</ID>
+    <Article>603415</Article>
+    <Name>Разделитель ящика д/аксессуаров на 8 ячеек, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>807</Price>
+  </PriceList>
+  <PriceList>
+    <ID>923</ID>
+    <Article>603515</Article>
+    <Name>Разделитель ящика д/аксессуаров на 24 ячейки, бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>919</Price>
+  </PriceList>
+  <PriceList>
+    <ID>924</ID>
+    <Article>603615</Article>
+    <Name>Крышка ящика д/аксессуаров, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1260</Price>
+  </PriceList>
+  <PriceList>
+    <ID>903</ID>
+    <Article>600710</Article>
+    <Name>Брючница выдвижная дер., 10 рельс,шир.60 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>4048</Price>
+  </PriceList>
+  <PriceList>
+    <ID>904</ID>
+    <Article>604215</Article>
+    <Name>Полка Decor 43,6 x 60,5 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2541</Price>
+  </PriceList>
+  <PriceList>
+    <ID>320</ID>
+    <Article>600288</Article>
+    <Name>Рамка выдвижная дер. под корзину,60см, береза/плат</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2583</Price>
+  </PriceList>
+  <PriceList>
+    <ID>321</ID>
+    <Article>603318</Article>
+    <Name>Ящик выдвижной д/аксессуаров, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3321</Price>
+  </PriceList>
+  <PriceList>
+    <ID>322</ID>
+    <Article>603418</Article>
+    <Name>Разделитель ящика д/аксессуаров на 8 ячеек, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>783</Price>
+  </PriceList>
+  <PriceList>
+    <ID>323</ID>
+    <Article>603518</Article>
+    <Name>Разделитель ящика д/аксессуаров на 24 ячейки, бер</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>893</Price>
+  </PriceList>
+  <PriceList>
+    <ID>324</ID>
+    <Article>603618</Article>
+    <Name>Крышка ящика д/аксессуаров, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1120</Price>
+  </PriceList>
+  <PriceList>
+    <ID>330</ID>
+    <Article>600418</Article>
+    <Name>Полка деревянная,шир. 60см, глуб. 44 см.(распродажа)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>3355</Price>
+  </PriceList>
+  <PriceList>
+    <ID>331</ID>
+    <Article>600588</Article>
+    <Name>Выдвижная дерев.полка,шир.60 см,глуб. 44 (распродажа)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>4639</Price>
+  </PriceList>
+  <PriceList>
+    <ID>332</ID>
+    <Article>600788</Article>
+    <Name>Выдвижная дер. брючница, 7 рельс,шир.60</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>5280</Price>
+  </PriceList>
+  <PriceList>
+    <ID>900</ID>
+    <Article>602388</Article>
+    <Name>Брючница выдвижная дер., 10 рельс,шир.60 см,береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>4048</Price>
+  </PriceList>
+  <PriceList>
+    <ID>336</ID>
+    <Article>604310</Article>
+    <Name>Полка Decor 33,6 x 60,5 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2276</Price>
+  </PriceList>
+  <PriceList>
+    <ID>337</ID>
+    <Article>604210</Article>
+    <Name>Полка Decor 43,6 x 60,5 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2541</Price>
+  </PriceList>
+  <PriceList>
+    <ID>338</ID>
+    <Article>604410</Article>
+    <Name>Полка Decor 43,6 x 121 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>4824</Price>
+  </PriceList>
+  <PriceList>
+    <ID>339</ID>
+    <Article>604610</Article>
+    <Name>Полка Decor 51,5 x 121 см, береза</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>5621</Price>
+  </PriceList>
+  <PriceList>
+    <ID>325</ID>
+    <Article>600388</Article>
+    <Name>Рамка выдвижная дер. под корзину,60см, орех/плат</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2583</Price>
+  </PriceList>
+  <PriceList>
+    <ID>326</ID>
+    <Article>603338</Article>
+    <Name>Ящик выдвижной д/аксессуаров, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3471</Price>
+  </PriceList>
+  <PriceList>
+    <ID>327</ID>
+    <Article>603438</Article>
+    <Name>Разделитель ящика д/аксессуаров на 8 ячеек, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>807</Price>
+  </PriceList>
+  <PriceList>
+    <ID>328</ID>
+    <Article>603538</Article>
+    <Name>Разделитель ящика д/аксессуаров на 24 ячейки, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>919</Price>
+  </PriceList>
+  <PriceList>
+    <ID>329</ID>
+    <Article>603638</Article>
+    <Name>Крышка ящика д/аксессуаров, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1260</Price>
+  </PriceList>
+  <PriceList>
+    <ID>333</ID>
+    <Article>600438</Article>
+    <Name>Полка деревянная,шир. 60см, глуб. 44 см, орех(распродажа)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>3355</Price>
+  </PriceList>
+  <PriceList>
+    <ID>334</ID>
+    <Article>600688</Article>
+    <Name>Выдвижная дерев.полка,шир.60 см,глуб. 44 см,орех(распродажа)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>4639</Price>
+  </PriceList>
+  <PriceList>
+    <ID>335</ID>
+    <Article>602488</Article>
+    <Name>Выдвижная вешалка для брюк (старая версия)</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>901</ID>
+    <Article>602488</Article>
+    <Name>Брючница выдвижная дер., 10 рельс,шир.60 см,орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>4047</Price>
+  </PriceList>
+  <PriceList>
+    <ID>340</ID>
+    <Article>604380</Article>
+    <Name>Полка Decor 33,6 x 60,5 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2276</Price>
+  </PriceList>
+  <PriceList>
+    <ID>341</ID>
+    <Article>604280</Article>
+    <Name>Полка Decor 43,6 x 60,5 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2541</Price>
+  </PriceList>
+  <PriceList>
+    <ID>342</ID>
+    <Article>604480</Article>
+    <Name>Полка Decor 43,6 x 121 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>4824</Price>
+  </PriceList>
+  <PriceList>
+    <ID>343</ID>
+    <Article>604680</Article>
+    <Name>Полка Decor 51,5 x 121 см, орех</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>5621</Price>
+  </PriceList>
+  <PriceList>
+    <ID>344</ID>
+    <Article>465110</Article>
+    <Name>Упор боковой 25 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>200</Price>
+  </PriceList>
+  <PriceList>
+    <ID>345</ID>
+    <Article>465096</Article>
+    <Name>Упор боковой 20 см, хром, 2шт/упак</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>451</Price>
+  </PriceList>
+  <PriceList>
+    <ID>346</ID>
+    <Article>472410</Article>
+    <Name>Крючок универсальный (3 шт/уп)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>397</Price>
+  </PriceList>
+  <PriceList>
+    <ID>347</ID>
+    <Article>472480</Article>
+    <Name>Крючок универсальный (3 шт/уп)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>437</Price>
+  </PriceList>
+  <PriceList>
+    <ID>334430</ID>
+    <Article>334430</Article>
+    <Name>Разделитель для медиа-корзины</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>129</Price>
+  </PriceList>
+  <PriceList>
+    <ID>348</ID>
+    <Article>333210</Article>
+    <Name>Корзина малая для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>559</Price>
+  </PriceList>
+  <PriceList>
+    <ID>349</ID>
+    <Article>333110</Article>
+    <Name>Корзина средняя для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>576</Price>
+  </PriceList>
+  <PriceList>
+    <ID>350</ID>
+    <Article>333010</Article>
+    <Name>Корзина большая для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>674</Price>
+  </PriceList>
+  <PriceList>
+    <ID>334310</ID>
+    <Article>334310</Article>
+    <Name>Медиа-корзина</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>424</Price>
+  </PriceList>
+  <PriceList>
+    <ID>351</ID>
+    <Article>334010</Article>
+    <Name>Корзина для CD, белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>685</Price>
+  </PriceList>
+  <PriceList>
+    <ID>352</ID>
+    <Article>334110</Article>
+    <Name>Корзина для DVD, белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>658</Price>
+  </PriceList>
+  <PriceList>
+    <ID>353</ID>
+    <Article>333280</Article>
+    <Name>Корзина малая для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>615</Price>
+  </PriceList>
+  <PriceList>
+    <ID>354</ID>
+    <Article>333180</Article>
+    <Name>Корзина средняя для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>634</Price>
+  </PriceList>
+  <PriceList>
+    <ID>355</ID>
+    <Article>333080</Article>
+    <Name>Большая корзинка для напр. шир. 43,5см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>743</Price>
+  </PriceList>
+  <PriceList>
+    <ID>334380</ID>
+    <Article>334380</Article>
+    <Name>Медиа-корзина</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>435</Price>
+  </PriceList>
+  <PriceList>
+    <ID>356</ID>
+    <Article>334080</Article>
+    <Name>Корзина для CD, платинум</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>738</Price>
+  </PriceList>
+  <PriceList>
+    <ID>357</ID>
+    <Article>334180</Article>
+    <Name>Корзина для DVD, платинум</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>704</Price>
+  </PriceList>
+  <PriceList>
+    <ID>358</ID>
+    <Article>333380</Article>
+    <Name>Набор корзин для направляющей</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2085</Price>
+  </PriceList>
+  <PriceList>
+    <ID>359</ID>
+    <Article>470216</Article>
+    <Name>Скоба соединительная для меламиновых полок</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>131</Price>
+  </PriceList>
+  <PriceList>
+    <ID>360</ID>
+    <Article>470316</Article>
+    <Name>Пинсы д/крепления меламиновой полки</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>110</Price>
+  </PriceList>
+  <PriceList>
+    <ID>361</ID>
+    <Article>226314</Article>
+    <Name>Рельс универсальный (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>267</Price>
+  </PriceList>
+  <PriceList>
+    <ID>362</ID>
+    <Article>226384</Article>
+    <Name>Универсальный рельс (Мини)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>296</Price>
+  </PriceList>
+  <PriceList>
+    <ID>363</ID>
+    <Article>232510</Article>
+    <Name>Выдвижной механизм под корзину 25 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>924</Price>
+  </PriceList>
+  <PriceList>
+    <ID>364</ID>
+    <Article>233510</Article>
+    <Name>Выдвижной механизм под корзину 35 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>982</Price>
+  </PriceList>
+  <PriceList>
+    <ID>365</ID>
+    <Article>234510</Article>
+    <Name>Выдвижной механизм под корзину 45 и 55 см</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1038</Price>
+  </PriceList>
+  <PriceList>
+    <ID>366</ID>
+    <Article>225930</Article>
+    <Name>Стопор универсальный для корзин ELFA, прозрачный</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>75</Price>
+  </PriceList>
+  <PriceList>
+    <ID>227930</ID>
+    <Article>227930</Article>
+    <Name>Стопор для Mesh-корзин</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>161</Price>
+  </PriceList>
+  <PriceList>
+    <ID>367</ID>
+    <Article>222514</Article>
+    <Name>Соединитель стелажей, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>168</Price>
+  </PriceList>
+  <PriceList>
+    <ID>368</ID>
+    <Article>222548</Article>
+    <Name>Соединитель стелажей, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>186</Price>
+  </PriceList>
+  <PriceList>
+    <ID>369</ID>
+    <Article>484110</Article>
+    <Name>Полка для обуви с бортиком, 30,5*183 см, белая</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1234</Price>
+  </PriceList>
+  <PriceList>
+    <ID>370</ID>
+    <Article>484010</Article>
+    <Name>Крепление для обувной полки, белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>78</Price>
+  </PriceList>
+  <PriceList>
+    <ID>371</ID>
+    <Article>484180</Article>
+    <Name>Полка для обуви с бортиком, 30,5*183 см.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1234</Price>
+  </PriceList>
+  <PriceList>
+    <ID>372</ID>
+    <Article>484080</Article>
+    <Name>Крепление для обувной полки, платинум</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>78</Price>
+  </PriceList>
+  <PriceList>
+    <ID>373</ID>
+    <Article>101282</Article>
+    <Name>Обувница двухъярусная, береза, 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3089</Price>
+  </PriceList>
+  <PriceList>
+    <ID>374</ID>
+    <Article>101281</Article>
+    <Name>Обувница двухъярусная, береза, 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3494</Price>
+  </PriceList>
+  <PriceList>
+    <ID>375</ID>
+    <Article>101382</Article>
+    <Name>Обувница двухъярусная, орех, 60 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3266</Price>
+  </PriceList>
+  <PriceList>
+    <ID>376</ID>
+    <Article>101381</Article>
+    <Name>Обувница двухъярусная, орех, 90 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>3670</Price>
+  </PriceList>
+  <PriceList>
+    <ID>377</ID>
+    <Article>222509</Article>
+    <Name>Крепеж пров. полки к бок. стенке, бел.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>30</Price>
+  </PriceList>
+  <PriceList>
+    <ID>378</ID>
+    <Article>222508</Article>
+    <Name>Крепеж пров. полки к бок. стенке, плат.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>30</Price>
+  </PriceList>
+  <PriceList>
+    <ID>379</ID>
+    <Article>10000</Article>
+    <Name>Двeри шкафа</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>380</ID>
+    <Article>10001</Article>
+    <Name>Стенка шкафа</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>400</ID>
+    <Article>476110</Article>
+    <Name>Крепеж рельса к направляющим, 2 шт/уп, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>182</Price>
+  </PriceList>
+  <PriceList>
+    <ID>476110</ID>
+    <Article>476110</Article>
+    <Name>Крепеж рельса к направляющим, 2 шт/уп, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>182</Price>
+  </PriceList>
+  <PriceList>
+    <ID>421</ID>
+    <Article>605010</Article>
+    <Name>Задняя ограничительная планка для полки 60,5 см, бел.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>193</Price>
+  </PriceList>
+  <PriceList>
+    <ID>381</ID>
+    <Article>603710</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 47 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1813</Price>
+  </PriceList>
+  <PriceList>
+    <ID>382</ID>
+    <Article>603810</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 56 см, белый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1867</Price>
+  </PriceList>
+  <PriceList>
+    <ID>383</ID>
+    <Article>603710</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 47 см, белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1813</Price>
+  </PriceList>
+  <PriceList>
+    <ID>384</ID>
+    <Article>603810</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 56 см, белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1867</Price>
+  </PriceList>
+  <PriceList>
+    <ID>385</ID>
+    <Article>401010</Article>
+    <Name>Направляющая Freestanding, двухсторон, 103,6см,бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1174</Price>
+  </PriceList>
+  <PriceList>
+    <ID>386</ID>
+    <Article>402110</Article>
+    <Name>Направляющая Freestanding, двухсторон, 212,4см,бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2133</Price>
+  </PriceList>
+  <PriceList>
+    <ID>387</ID>
+    <Article>603910</Article>
+    <Name>Комплект стабилизации 60,5 см, бел.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>938</Price>
+  </PriceList>
+  <PriceList>
+    <ID>388</ID>
+    <Article>603910</Article>
+    <Name>Комплект стабилизации (верх-низ), белый</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>938</Price>
+  </PriceList>
+  <PriceList>
+    <ID>401</ID>
+    <Article>476180</Article>
+    <Name>Крепеж рельса к направляющим, 2 шт/уп, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>197</Price>
+  </PriceList>
+  <PriceList>
+    <ID>476180</ID>
+    <Article>476180</Article>
+    <Name>Крепеж рельса к направляющим, 2 шт/уп, платинум</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>197</Price>
+  </PriceList>
+  <PriceList>
+    <ID>420</ID>
+    <Article>605080</Article>
+    <Name>Задняя ограничительная планка для полки 60,5 см, пл.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>213</Price>
+  </PriceList>
+  <PriceList>
+    <ID>389</ID>
+    <Article>603780</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 47 см, плат.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1973</Price>
+  </PriceList>
+  <PriceList>
+    <ID>390</ID>
+    <Article>603880</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 56 см, плат.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>2080</Price>
+  </PriceList>
+  <PriceList>
+    <ID>391</ID>
+    <Article>603780</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 47 см, плат.</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>1973</Price>
+  </PriceList>
+  <PriceList>
+    <ID>392</ID>
+    <Article>603880</Article>
+    <Name>Опора с ножкой, выс. 13,5 см, дл. 56 см, плат.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2080</Price>
+  </PriceList>
+  <PriceList>
+    <ID>393</ID>
+    <Article>401080</Article>
+    <Name>Направляющая Freestanding, двухсторон, 103,6см,пл</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1333</Price>
+  </PriceList>
+  <PriceList>
+    <ID>394</ID>
+    <Article>402180</Article>
+    <Name>Направляющая Freestanding, двухсторон, 212,4см,пл.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2346</Price>
+  </PriceList>
+  <PriceList>
+    <ID>395</ID>
+    <Article>603980</Article>
+    <Name>Комплект стабилизации 60,5 см, пл.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>938</Price>
+  </PriceList>
+  <PriceList>
+    <ID>396</ID>
+    <Article>603980</Article>
+    <Name>Комплект стабилизации (верх-низ), платинум</Name>
+    <ShowInLibrary>false</ShowInLibrary>
+    <Price>938</Price>
+  </PriceList>
+  <PriceList>
+    <ID>397</ID>
+    <Article>604048</Article>
+    <Name>Ножки повышающие, 5 см, 2 шт, алюминий</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>534</Price>
+  </PriceList>
+  <PriceList>
+    <ID>398</ID>
+    <Article>478380</Article>
+    <Name>Перфорированная панель 60х38 см</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>1704</Price>
+  </PriceList>
+  <PriceList>
+    <ID>419</ID>
+    <Article>478470</Article>
+    <Name>Держатель для гаечных ключей (перф. панель) 2шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>256</Price>
+  </PriceList>
+  <PriceList>
+    <ID>399</ID>
+    <Article>478570</Article>
+    <Name>Держатель для инструментов (перф. панель)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>256</Price>
+  </PriceList>
+  <PriceList>
+    <ID>801</ID>
+    <Article>479070</Article>
+    <Name>Короткий крючок (перф. панель), 5 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>299</Price>
+  </PriceList>
+  <PriceList>
+    <ID>802</ID>
+    <Article>479170</Article>
+    <Name>Длинный крючок (перф. панель), 4 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>277</Price>
+  </PriceList>
+  <PriceList>
+    <ID>803</ID>
+    <Article>479270</Article>
+    <Name>Держатель для плоскогубцев (перф. панель), 2 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>234</Price>
+  </PriceList>
+  <PriceList>
+    <ID>804</ID>
+    <Article>479470</Article>
+    <Name>Круглый держатель (перф. панель)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>160</Price>
+  </PriceList>
+  <PriceList>
+    <ID>805</ID>
+    <Article>479670</Article>
+    <Name>Большой круглый крючок (перф. панель), 2 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>191</Price>
+  </PriceList>
+  <PriceList>
+    <ID>806</ID>
+    <Article>479770</Article>
+    <Name>Малый круглый крючок (перф. панель), 2 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>171</Price>
+  </PriceList>
+  <PriceList>
+    <ID>807</ID>
+    <Article>479970</Article>
+    <Name>Набор крючков (перф. панель), 8 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>565</Price>
+  </PriceList>
+  <PriceList>
+    <ID>820</ID>
+    <Article>478870</Article>
+    <Name>Контейнер для аксессуаров (перф. панель)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>107</Price>
+  </PriceList>
+  <PriceList>
+    <ID>821</ID>
+    <Article>479870</Article>
+    <Name>Держатель для отверток (перф. панель), 2 шт/уп.</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>86</Price>
+  </PriceList>
+  <PriceList>
+    <ID>810</ID>
+    <Article>476470</Article>
+    <Name>Двойной прямой крючок (рельс-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>672</Price>
+  </PriceList>
+  <PriceList>
+    <ID>808</ID>
+    <Article>476970</Article>
+    <Name>Двойной широкий крючок (рельс-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>747</Price>
+  </PriceList>
+  <PriceList>
+    <ID>811</ID>
+    <Article>477170</Article>
+    <Name>Держатель для велосипеда (рельс-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>693</Price>
+  </PriceList>
+  <PriceList>
+    <ID>809</ID>
+    <Article>477270</Article>
+    <Name>Двойной круглый крючок (рельс-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>747</Price>
+  </PriceList>
+  <PriceList>
+    <ID>812</ID>
+    <Article>477370</Article>
+    <Name>Сетчатый мешок для спортинвентаря (рельс-стена)</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>2133</Price>
+  </PriceList>
+  <PriceList>
+    <ID>477610</ID>
+    <Article>477610</Article>
+    <Name>Малый держатель д/инструмента (рельс), 2 шт/уп бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>534</Price>
+  </PriceList>
+  <PriceList>
+    <ID>477710</ID>
+    <Article>477710</Article>
+    <Name>Большой держатель д/инструмента (рельс), 2шт/уп бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>586</Price>
+  </PriceList>
+  <PriceList>
+    <ID>477810</ID>
+    <Article>477810</Article>
+    <Name>Крючок (рельс), 3 шт/уп бел</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>373</Price>
+  </PriceList>
+  <PriceList>
+    <ID>813</ID>
+    <Article>477670</Article>
+    <Name>Малый держатель д/инструмента (рельс), 2 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>534</Price>
+  </PriceList>
+  <PriceList>
+    <ID>814</ID>
+    <Article>477770</Article>
+    <Name>Большой держатель д/инструмента (рельс), 2шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>586</Price>
+  </PriceList>
+  <PriceList>
+    <ID>815</ID>
+    <Article>477870</Article>
+    <Name>Крючок (рельс), 3 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>373</Price>
+  </PriceList>
+  <PriceList>
+    <ID>829</ID>
+    <Article>478170</Article>
+    <Name>Защита на кронштейн, 2 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>373</Price>
+  </PriceList>
+  <PriceList>
+    <ID>830</ID>
+    <Article>478270</Article>
+    <Name>Вставка в кронштейн, для колес, 4 шт/уп</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>534</Price>
+  </PriceList>
+  <PriceList>
+    <ID>660</ID>
+    <Article>605412</Article>
+    <Name>Коврик пластиковый для решетч.полки 607х393</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>339</Price>
+  </PriceList>
+  <PriceList>
+    <ID>661</ID>
+    <Article>605413</Article>
+    <Name>Коврик пластиковый для решетч.полки 902х393</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>452</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9933</ID>
+    <Article>Гараж</Article>
+    <Name>Молоток</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9934</ID>
+    <Article>Гараж</Article>
+    <Name>Отвертка крестовая</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9935</ID>
+    <Article>Гараж</Article>
+    <Name>Отвертка плоская</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9936</ID>
+    <Article>Гараж</Article>
+    <Name>Плоскогубцы</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9959</ID>
+    <Article>Гараж</Article>
+    <Name>Пила</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9937</ID>
+    <Article>Гараж</Article>
+    <Name>Ведро</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9938</ID>
+    <Article>Гараж</Article>
+    <Name>Ключ на 10</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9939</ID>
+    <Article>Гараж</Article>
+    <Name>Ключ на 13</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9940</ID>
+    <Article>Гараж</Article>
+    <Name>Ключ на 17</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9941</ID>
+    <Article>Гараж</Article>
+    <Name>Грабли</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9943</ID>
+    <Article>Гараж</Article>
+    <Name>Ножницы</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9945</ID>
+    <Article>Гараж</Article>
+    <Name>Веревка</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9946</ID>
+    <Article>Гараж</Article>
+    <Name>Шланг садовый</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9947</ID>
+    <Article>Гараж</Article>
+    <Name>Шина</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9942</ID>
+    <Article>Спорт</Article>
+    <Name>Перчатки для бокса</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9944</ID>
+    <Article>Спорт</Article>
+    <Name>Коньки</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9948</ID>
+    <Article>Спорт</Article>
+    <Name>Мяч футбольный</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9949</ID>
+    <Article>Спорт</Article>
+    <Name>Мяч баскетбольный</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9950</ID>
+    <Article>Спорт</Article>
+    <Name>Мяч волейбольный</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9954</ID>
+    <Article>Спорт</Article>
+    <Name>Гантели</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9960</ID>
+    <Article>Спорт</Article>
+    <Name>Велосипед</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+  <PriceList>
+    <ID>9961</ID>
+    <Article>Спорт</Article>
+    <Name>Горные лыжи</Name>
+    <ShowInLibrary>true</ShowInLibrary>
+    <Price>0</Price>
+  </PriceList>
+</NewDataSet>

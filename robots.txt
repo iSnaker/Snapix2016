@@ -1,0 +1,9 @@
+User-Agent: *
+Disallow:
+Disallow: /engine/DB.php
+Disallow: /engine/config.php
+Disallow: /cgi-bin
+
+
+Host: snapix.ru
+Sitemap: http://snapix.ru/sitemaps.xml
