@@ -45,6 +45,34 @@ if (isset($_GET['path'])){
             $project = $app->db->get("*, DATE_FORMAT(`deployed`, '%m.%Y') as `deployed`", "projects", " WHERE `id`='".$_GET['id']."' LIMIT 1");
             $includable = array("/engine/pages/project.php");
             break;
+        case "landing":
+            $add_css = array("/css/fixed_header.css");
+            $includable = array("/engine/pages/landing.php");
+            break;
+        case "support":
+            $add_css = array("/css/fixed_header.css");
+            $includable = array("/engine/pages/support.php");
+            break;
+        case "context":
+            $add_css = array("/css/fixed_header.css","/css/gocontext.css","/css/slick.css","/css/slick-theme.css");
+            $add_js = array('/vendor/fancybox/jquery.fancybox-1.2.1.pack.js','/js/slick.min.js','/js/context.js');
+            $includable = array("/engine/pages/context.php");
+            break;
+        case "kalkulyator-konteksta":
+            $add_css = array("/css/fixed_header.css","/css/bootstrap-slider.min.css","/css/calc.css");
+            $add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
+            $includable = array("/engine/pages/kalkulyator-konteksta.php");
+            break;
+        case "remont":
+            $add_css = array("/css/fixed_header.css");
+            //$add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
+            $includable = array("/engine/pages/remont.php");
+            break;
+        case "videonablyudenie-v-kolomne":
+            $add_css = array("/css/fixed_header.css","/css/video_security.css");
+            //$add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
+            $includable = array("/engine/pages/video.php");
+            break;
         case "contacts":
             $includable = array("/engine/pages/contacts.php");
             $add_css = array("/css/fixed_header.css");

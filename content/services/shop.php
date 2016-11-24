@@ -5,7 +5,7 @@
                     <div class="col-md-12">
                         <ul class="breadcrumb">
                             <li><a href="/">Главная</a></li>
-                            <li><a href="/services.php"> Наши услуги</a></li>
+                            <li> Наши услуги</li>
                             <li class="active">Создание интернет-магазинов</li>
                         </ul>
                     </div>

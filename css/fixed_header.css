@@ -6,3 +6,8 @@ html #header.header-semi-transparent, html #header.header-semi-transparent-light
     top: 0;
 }
 div.main { margin-top: 85px}
+
+.page-header {
+    margin-bottom: 0;
+    border-bottom: 5px solid #333333;
+}
