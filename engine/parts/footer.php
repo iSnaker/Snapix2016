@@ -4,6 +4,52 @@
             <div class="footer-ribbon">
                 <span>Мы на связи</span>
             </div>
+
+            <h4 class="h1 text-center">Вы хотите заказать</h4>
+
+            <div class="col-md-4 col-md-offset-2">
+                <fieldset>
+
+                    <input type="checkbox" name="animal" value="Cat" />Продвижение сайта <br />
+                    <input type="checkbox" name="animal" value="Dog" />Создание сайта<br />
+                    <input type="checkbox" name="animal" value="Bird" />Аудит сайта<br />
+                    <input type="checkbox" name="animal" value="Bird" />Контекстная реклама<br />
+                </fieldset>
+            </div>
+            <div class="col-md-5">
+                <div class="form-group">
+                    <div class="input-group">
+                        <span class="input-group-addon" id="basic-addon1">@</span>
+                        <input type="text" class="form-control" placeholder="Ваш сайт" aria-describedby="basic-addon1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <div class="input-group">
+                        <span class="input-group-addon" id="basic-addon1">@</span>
+                        <input type="text" class="form-control" placeholder="Ваше имя" aria-describedby="basic-addon1">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-addon" id="basic-addon1">@</span>
+                            <input type="text" class="form-control" placeholder="Ваш телефон" aria-describedby="basic-addon1">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-addon" id="basic-addon1">@</span>
+                            <input type="text" class="form-control" placeholder="Ваш e-mail" aria-describedby="basic-addon1">
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control"></textarea>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="row">
             <div class="col-md-3">
                 <h4>Последний проект</h4>
                 <?php
