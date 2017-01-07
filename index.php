@@ -17,14 +17,15 @@ if (isset($_GET['path'])){
             $title = "Продвижение сайтов в топ 10. Заказать продвижение сайта. Вебстудия Snapix.";
             $keywords = "Продвижение сайтов в топ 10 вебстудия создать сайт цена продвижение топ бизнеса комплексное seo реклама маркетинг яндекс";
             $description = "Продвижение сайтов в топ 10. Заказать продвижение сайта. Продвижение сайтов - привлечение потенциальных клиентов из интернета при помощи поисковых систем.";
-            $includable = array("/content/services/seo.php");
+            $includable = array("/engine/pages/seo.php");
             $add_css = array("/css/fixed_header.css","/css/page-seo.css", "https://cdn.callbackkiller.com/widget/cbk.css");
+            $add_js = array("/js/page-seo.js");
             break;
         case "shop":
             $keywords = "вебстудия, создать, создание, разработка, интернет магазина, интернет-магазина, интернет продаж, оптовый интернет магазин, большого интернет магазина, стоимость, цены, цену, цена, создание для бизнеса интернет магазина, маленького интернет магазина, улучшить интернет магазин, продающий интернет магазин, продающий одностраничник интернет магазин, создать одностраничный интернет магазин, мини интернет магазин, сайт для продажи товара, интернет shop, интернет магазинчек, интернет магазин создание цены, интернет магазин создание стоимость, интернет магазин создание и раскрутка сайта, интернет магазин создание дешево, дешего, со скидкой, акция, продвижение интернет магазина, продвижение, поднять, топ, в поисковой системе, в поисковике";
             $description = "Создание сайтов для бизнеса. Создание продающего интернет магазина и готовых решений для бизнеса по всей России.";
             $title = "Создание интернет-маназинов. Вебстудия Snapix.";
-            $includable = array("/content/services/shop.php");
+            $includable = array("/engine/pages/shop.php");
             $add_css = array("/css/fixed_header.css","/css/page-shop.css");
             break;
         case "404":
@@ -35,7 +36,7 @@ if (isset($_GET['path'])){
         case "works":
             $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
             $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
-            $categories = $app->db->get("*","projects_categories");
+            $categories = $app->db->get("*","projects_categories","WHERE `hidden` = '0'");
             $projects = $app->db->get("*",'projects',"ORDER BY `deployed` DESC");
             $add_css = array("/css/fixed_header.css","/css/page-works.css");
             $includable = array("/engine/pages/portfolio.php");
@@ -50,7 +51,7 @@ if (isset($_GET['path'])){
             $includable = array("/engine/pages/landing.php");
             break;
         case "support":
-            $add_css = array("/css/fixed_header.css");
+            $add_css = array("/css/fixed_header.css","/css/page-support.css");
             $includable = array("/engine/pages/support.php");
             break;
         case "context":

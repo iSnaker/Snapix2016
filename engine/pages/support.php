@@ -15,18 +15,18 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-4">
-                        <img src="/img/services/support.png" class="center-block" alt="">
+                        <img src="/img/services/support.png" class="center-block mt-xl" alt="">
                     </div>
                     <div class="col-md-8">
-                        <div class="heading heading-border heading-middle-border heading-middle-border-center mb-none">
+                        <div class="heading heading-border heading-middle-border heading-middle-border-center mb-none mt-lg">
                             <h1 class="mb-none">Поддержка и сопровождение <strong>сайтов</strong></h1>
                         </div>
-                        <p class="text-center">Берем на себя <strong>решение всех проблем</strong> с Вашим сайтом всего за 2999 руб. в месяц*</p>
+                        <p class="text-center">Берем на себя <strong>решение всех проблем</strong> с Вашим сайтом всего за 4999 руб. в месяц*</p>
                         <div class="col-md-10 col-md-offset-1">
                             <p>Существуют люди, искренне полагающие, что созданный ранее сайт совершенно
                                 не требует обслуживания. А средства, потраченные на информационную и техническую
                                 поддержку, это пустая трата денег. </p>
-                            <p>Бытует мнение, что запущенный в работу ресурс,
+                            <p class="mb-xlg">Бытует мнение, что запущенный в работу ресурс,
                                 который обладает привлекательным дизайном и достаточно удобной системой
                                 администрирования может существовать практически автономно. Зачастую это приводит
                                 к появлению в интернете огромного множества web-страниц, которые не могут заинтересовать
@@ -36,7 +36,10 @@
                 </div>
             </div>
         </section>
-        <section id="tarifs" class="parallax section section-text-light section-parallax mt-none mb-none" data-stellar-background-ratio="0.5" style="background-image: url('/img/backgrounds/sweet-bg.jpg'); background-position: 0% -287px;">
+        <section id="tarifs"
+                 class="parallax section section-text-light section-parallax mt-none mb-none"
+                 data-stellar-background-ratio="0.5" style="background-image: url('/img/backgrounds/mount.jpg');
+                  background-position: 0% -27px;">
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">
@@ -108,68 +111,79 @@
                 </div>
             </div>
         </section>
+        <p class="h1 text-center mt-xlg mb-lg">Вы получаете:</p>
         <div class="featured-boxes-full">
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-group"></i>
-                    <h4>Мониторинг доменного имени и хостинга:</h4>
-                    <p>Сайт всегда будет доступен и вовремя оплачен. Мы следим за балансом и своевремено оповещаем Вас
-                    о необходимости продления.</p>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-group"></i>
+                            <h4>Мониторинг доменного имени и хостинга:</h4>
+                            <p>Сайт всегда будет доступен и вовремя оплачен. Мы следим за балансом и своевремено оповещаем Вас
+                                о необходимости продления.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-film"></i>
+                            <h4>Резервное копирование ресурса:</h4>
+                            <p>Мы производим ежедневное создание резервных копий вашего сайта и всех данных.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-trophy"></i>
+                            <h4>Оперативное устранение ошибок:</h4>
+                            <p>Мы устраняем возникающие ошибки в работе сайта. Ваш сайт будет всегда работоспособен.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-cogs"></i>
+                            <h4>Диагностика и лечение вирусов:</h4>
+                            <p>Мы имеем большой опыт в защите и профилактике сайтов от вирусных и хакерских атак.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-film"></i>
-                    <h4>Резервное копирование ресурса:</h4>
-                    <p>Мы производим ежедневное создание резервных копий вашего сайта и всех данных.</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-trophy"></i>
-                    <h4>Оперативное устранение ошибок:</h4>
-                    <p>Мы устраняем возникающие ошибки в работе сайта. Ваш сайт будет всегда работоспособен.</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-cogs"></i>
-                    <h4>Диагностика и лечение вирусов:</h4>
-                    <p>Мы имеем большой опыт в защите и профилактике сайтов от вирусных и хакерских атак.</p>
-                </div>
-            </div>
+
         </div>
         <div class="featured-boxes-full">
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-group"></i>
-                    <h4>Единый сервис обслуживания:</h4>
-                    <p>Мы самостоятельно привлекаем необходимых специалистов для решения возникающих проблем.</p>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-group"></i>
+                            <h4>Единый сервис обслуживания:</h4>
+                            <p>Мы самостоятельно привлекаем необходимых специалистов для решения возникающих проблем.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-film"></i>
+                            <h4>Доработка функционала</h4>
+                            <p>В нашем штате программисты высокого уровня, способные решить любые задачи по доработке сайта.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-trophy"></i>
+                            <h4>Продвижение</h4>
+                            <p>Имея огромный опыт продвижения и раскрутки сайтов любого уровня, мы следим за позициями вашего сайта
+                                в поисковой выдаче и выводим его в топ.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
+                            <i class="icon-featured fa fa-cogs"></i>
+                            <h4>Развитие</h4>
+                            <p>Мы самостоятельно анализируем и предлагаем пути максимально продуктивного развития вашего бизнеса -
+                                увеличение продаж, возврат и удержание клиента.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-film"></i>
-                    <h4>Доработка функционала</h4>
-                    <p>В нашем штате программисты высокого уровня, способные решить любые задачи по доработке сайта.</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-trophy"></i>
-                    <h4>Продвижение</h4>
-                    <p>Имея огромный опыт продвижения и раскрутки сайтов любого уровня, мы следим за позициями вашего сайта
-                    в поисковой выдаче и выводим его в топ.</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="featured-box featured-box-primary featured-box-effect-3" style="height: 363px;">
-                    <i class="icon-featured fa fa-cogs"></i>
-                    <h4>Развитие</h4>
-                    <p>Мы самостоятельно анализируем и предлагаем пути максимально продуктивного развития вашего бизнеса -
-                    увеличение продаж, возврат и удержание клиента, повышение лояльности и популярности бренда.</p>
-                </div>
-            </div>
+
         </div>
 
     <div class="container">

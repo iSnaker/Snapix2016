@@ -14,7 +14,7 @@
 
         <section id="head-block" class="parallax mt-none mb-none section section-text-light section-parallax section-center"
                  data-stellar-background-ratio="0"
-                 style="background-image: url('/img/backgrounds/rocket.jpg');">
+                 style="background-image: url('/img/backgrounds/rocket.jpg'); background-size: cover">
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">

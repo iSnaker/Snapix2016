@@ -20,13 +20,13 @@
         <div class="container">
             <div class="row">
             <div class="col-md-12">
-                <div class="portfolio-title">
+                <div class="portfolio-title mt-xl">
                     <div class="row">
                         <div class="portfolio-nav-all col-md-1">
                             <a href="/works" data-tooltip data-original-title="Все работы"><i class="fa fa-th"></i></a>
                         </div>
                         <div class="col-md-10 center">
-                            <h2 class="mb-none"><?php print $project->name; ?></h2>
+                            <h2 class="mb-none strong"><?= $project->name; ?></h2>
                         </div>
                     </div>
                 </div>
@@ -38,7 +38,7 @@
                 <div class="owl-carousel owl-theme" data-plugin-options='{"items": 1, "margin": 10}'>
                     <div>
                         <span class="img-thumbnail">
-                            <img alt="" class="img-responsive" src="/img/projects/<?php print $project->image; ?>">
+                            <img alt="" class="img-responsive" src="/img/projects/miniatures/<?php print $project->image; ?>">
                         </span>
                     </div>
                 </div>
@@ -75,7 +75,7 @@
                 <span class="arrow hlb appear-animation" data-appear-animation="rotateInUpLeft" data-appear-animation-delay="800"></span>
                     <ul class="portfolio-details">
                     <li>
-                        <p><strong>Skills:</strong></p>
+                        <p><strong>Что мы делали:</strong></p>
 
                         <ul class="list list-inline list-icons">
                             <li><i class="fa fa-check-circle"></i> Design</li>
@@ -92,6 +92,13 @@
 
             </div>
         </div>
+
+            <div class="row text-center">
+                <hr>
+                <p class="h1 mt-lg mb-lg text-center">Проект в высоком разрешении:</p>
+                <img alt="" class="img-responsive img-thumbnail" src="/img/projects/<?php print $project->image; ?>">
+            </div>
+
             <div class="row">
                 <div class="col-md-12">
                     <hr class="tall">
@@ -108,7 +115,7 @@
                                     <a href="/works/<?php echo $item->id; ?>">
                                         <span class="thumb-info">
                                             <span class="thumb-info-wrapper">
-                                                <img src="/img/projects/<?php echo $item->image; ?>" class="img-responsive" alt="">
+                                                <img src="/img/projects/miniatures/<?php echo $item->image; ?>" class="img-responsive" alt="">
                                                 <span class="thumb-info-title">
                                                     <span class="thumb-info-inner"><?php echo $item->name; ?></span>
                                                     <span class="thumb-info-type"><?php echo $item->url; ?></span>

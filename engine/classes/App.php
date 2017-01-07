@@ -19,7 +19,7 @@ class App {
     }
 
     public static function phone(){
-        print "8 (963) 673-81-18";
+        print "8 (929) 525-80-45";
     }
 
     public static function mail(){

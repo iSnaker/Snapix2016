@@ -5,47 +5,82 @@
                 <span>Мы на связи</span>
             </div>
 
-            <h4 class="h1 text-center">Вы хотите заказать</h4>
 
+            <div class="col-md-10 col-md-offset-2">
+                <h1 class="strong mb-none">Быстрая заявка на услуги</h1>
+                <h4 class="h1 strong mt-none">Вы хотите заказать...</h4>
+            </div>
             <div class="col-md-4 col-md-offset-2">
-                <fieldset>
 
-                    <input type="checkbox" name="animal" value="Cat" />Продвижение сайта <br />
-                    <input type="checkbox" name="animal" value="Dog" />Создание сайта<br />
-                    <input type="checkbox" name="animal" value="Bird" />Аудит сайта<br />
-                    <input type="checkbox" name="animal" value="Bird" />Контекстная реклама<br />
-                </fieldset>
+                <div class="rounded_checkbox">
+                    <div class="roundedTwo icon">
+                        <input type="checkbox" value="None" id="roundedTwo1" name="check" />
+                        <label for="roundedTwo1"></label>
+                    </div>
+                    <p class="heading">Продвижение сайта</p>
+                </div>
+                <div class="rounded_checkbox">
+                    <div class="roundedTwo icon">
+                        <input type="checkbox" value="None" id="roundedTwo2" name="check" />
+                        <label for="roundedTwo2"></label>
+                    </div>
+
+                    <p class="heading">Создание сайта</p>
+                </div>
+                <div class="rounded_checkbox">
+                    <div class="roundedTwo icon">
+                        <input type="checkbox" value="None" id="roundedTwo3" name="check" />
+                        <label for="roundedTwo3"></label>
+                    </div>
+                    <p class="heading">Аудит сайта</p>
+                </div>
+                <div class="rounded_checkbox">
+                    <div class="roundedTwo icon">
+                        <input type="checkbox" value="None" id="roundedTwo4" name="check" />
+                        <label for="roundedTwo4"></label>
+                    </div>
+                    <p class="heading">Контекстная реклама</p>
+                </div>
             </div>
             <div class="col-md-5">
-                <div class="form-group">
-                    <div class="input-group">
-                        <span class="input-group-addon" id="basic-addon1">@</span>
-                        <input type="text" class="form-control" placeholder="Ваш сайт" aria-describedby="basic-addon1">
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <div class="input-group">
+                                <span class="input-group-addon" id="basic-addon1"><i class="fa fa-laptop" aria-hidden="true"></i></span>
+                                <input type="text" class="form-control" placeholder="Ваш сайт" aria-describedby="basic-addon1">
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="form-group">
-                    <div class="input-group">
-                        <span class="input-group-addon" id="basic-addon1">@</span>
-                        <input type="text" class="form-control" placeholder="Ваше имя" aria-describedby="basic-addon1">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <div class="input-group">
+                                <span class="input-group-addon" id="basic-addon1"><i class="fa fa-user" aria-hidden="true"></i></span>
+                                <input type="text" class="form-control" placeholder="Ваше имя" aria-describedby="basic-addon1">
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="row">
                     <div class="col-md-6">
                         <div class="input-group">
-                            <span class="input-group-addon" id="basic-addon1">@</span>
-                            <input type="text" class="form-control" placeholder="Ваш телефон" aria-describedby="basic-addon1">
+                            <span class="input-group-addon" id="basic-addon1"><i class="fa fa-phone" aria-hidden="true"></i></span>
+                            <input type="tel" class="form-control" placeholder="Ваш телефон" aria-describedby="basic-addon1">
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="input-group">
-                            <span class="input-group-addon" id="basic-addon1">@</span>
+                            <span class="input-group-addon" id="basic-addon1"><i class="fa fa-envelope-o" aria-hidden="true"></i></span>
                             <input type="text" class="form-control" placeholder="Ваш e-mail" aria-describedby="basic-addon1">
                         </div>
                     </div>
                 </div>
-                <div class="form-group">
-                    <textarea class="form-control"></textarea>
-                </div>
+
+                    <div class="form-group mt-md">
+                        <textarea class="form-control" rows="" placeholder="Ваше сообщение"></textarea>
+                    </div>
+                <button type="button" class="btn btn-block btn-lg btn-3d btn-secondary mr-xs mb-sm">Отправить</button>
             </div>
         </div>
         <hr>
@@ -81,7 +116,7 @@
                     <h4>Контакты</h4>
                     <ul class="contact">
                         <li><p><i class="fa fa-map-marker"></i> <strong>Адрес:</strong><span class="adr" itemprop="address"><?php App::address(); ?></span></p></li>
-                        <li><p><i class="fa fa-phone"></i> <strong>Телефон:</strong><span class="tel" itemprop="tel"><?php App::phone(); ?></span></p></li>
+                        <li><p><i class="fa fa-phone"></i> <strong>Телефон:</strong><span class="tel" itemprop="tel"> <?php App::phone(); ?></span></p></li>
                         <li><p><i class="fa fa-envelope"></i> <strong>Email:</strong> <a rel="nofollow" href="mailto:mail@snapix.ru" class="email" itemprop="email">mail@snapix.ru</a></p></li>
                     </ul>
                 </div>
@@ -94,8 +129,6 @@
                 <script type="text/javascript">
                     VK.Widgets.Group("vk_groups", {mode: 0, width: "280", height: "120", color1: 'FFFFFF', color2: '2B587A', color3: '5B7FA6'}, 46612705);
                 </script>
-
-
             </div>
         </div>
     </div>
@@ -114,7 +147,7 @@
                     <nav id="sub-menu">
                         <ul>
                             <li><a href="/sitemap.html">Карта сайта</a></li>
-                            <li><a href="/contacts.php">Контакты</a></li>
+                            <li><a href="/contacts">Контакты</a></li>
                         </ul>
                     </nav>
                 </div>

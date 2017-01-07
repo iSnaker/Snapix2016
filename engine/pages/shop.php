@@ -374,7 +374,7 @@
                                             <td><i class="fa fa-check"></i> </td>
                                         </tr>
                                         <tr>
-                                            <td>Фильтрация товаров в каталоге</td>
+                                            <td>Модуль "Быстрый Обратный Звонок"</td>
                                             <td></td>
                                             <td><i class="fa fa-check"></i> </td>
                                             <td><i class="fa fa-check"></i> </td>
@@ -462,7 +462,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="container">
+             <!--   <div class="container">
                     <div class="row">
                         <div class="col-md-12">
                             <table class="table table-bordered table-responsive">
@@ -520,7 +520,7 @@
                             </table>
                         </div>
                     </div>
-                </div>
+                </div> -->
         </section>
         <section id="garanty">
             <div class="container">

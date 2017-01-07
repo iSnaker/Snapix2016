@@ -2756,7 +2756,7 @@ section.section-custom-map-2 section.section {
 }
 
 #footer .container .row > div {
-	margin-bottom: 25px;
+	/* margin-bottom: 25px; */
 }
 
 #footer .container input:focus {
@@ -4060,3 +4060,84 @@ html.boxed .body {
 * {
 	outline: none !important;
 }
+
+#footer .footer-ribbon {
+	margin: -40px 0 0 14px;
+}
+
+#footer {
+	padding: 20px 0 0;
+}
+
+.rounded_checkbox {
+	clear: both;
+	float: left;
+	width: 100%;
+}
+.rounded_checkbox .heading {
+	color: white;
+	font-size: 1.8em;
+	margin-left: 25px;
+	margin-top: 3px;
+	float: left;
+}
+
+/* .roundedTwo */
+.roundedTwo {
+	width: 28px;
+	height: 28px;
+	position: relative;
+	display: inline-block;
+	margin: 0;
+	float: left;
+	background: #fcfff4;
+	background: -webkit-linear-gradient(top, #fcfff4 0%, #dfe5d7 40%, #b3bead 100%);
+	background: linear-gradient(to bottom, #fcfff4 0%, #dfe5d7 40%, #b3bead 100%);
+	border-radius: 50px;
+	box-shadow: inset 0px 1px 1px white, 0px 1px 3px rgba(0, 0, 0, 0.5);
+}
+.roundedTwo label {
+	width: 20px;
+	height: 20px;
+	position: absolute;
+	top: 4px;
+	left: 4px;
+	cursor: pointer;
+	background: -webkit-linear-gradient(top, #222222 0%, #45484d 100%);
+	background: linear-gradient(to bottom, #222222 0%, #45484d 100%);
+	border-radius: 50px;
+	box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5), 0px 1px 0px white;
+}
+.roundedTwo label:after {
+	content: '';
+	width: 10px;
+	height: 5px;
+	position: absolute;
+	top: 7px;
+	left: 5px;
+	border: 3px solid #fcfff4;
+	border-top: none;
+	border-right: none;
+	background: transparent;
+	opacity: 0;
+	-webkit-transform: rotate(-45deg);
+	transform: rotate(-45deg);
+}
+.roundedTwo label:hover::after {
+	opacity: 0.3;
+}
+.roundedTwo input[type=checkbox] {
+	visibility: hidden;
+}
+.roundedTwo input[type=checkbox]:checked + label:after {
+	opacity: 1;
+}
+
+/* end .roundedTwo */
+
+html #header.header-semi-transparent .header-body {
+	background: url(http://www.myfreephotoshop.com/wp-content/uploads/2013/12/2217.jpg);
+	background-size: 350px;
+}
+
+.strong {font-weight: bold}

@@ -1,14 +1,5 @@
-<?php
-/**
- * Created by PhpStorm.
- * User: Alex
- * Date: 09.01.2016
- * Time: 13:06
- */
-$root = $_SERVER["DOCUMENT_ROOT"];
-?>
-<!-- Vendor -->
 <script src="/vendor/jquery/jquery.min.js"></script>
+<script src="/js/modernizr.js"></script>
 <script src="/vendor/jquery.appear/jquery.appear.min.js"></script>
 <script src="/vendor/jquery.easing/jquery.easing.min.js"></script>
 <script src="/vendor/jquery-cookie/jquery-cookie.min.js"></script>
@@ -44,7 +35,7 @@ $root = $_SERVER["DOCUMENT_ROOT"];
 	"logo" : "http://www.snapix.ru/img/logo.png",
 	"contactPoint" : [{
 			"@type" : "ContactPoint",
-			"telephone" : "+7-963-673-8118",
+			"telephone" : "+7-929-525-8045",
 			"contactType" : "customer service"
 		}]
 	}

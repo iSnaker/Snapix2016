@@ -42,7 +42,7 @@
 	$('#mainNav .active').removeClass('active');
 	var loc = window.location.pathname;
 	var elem = $('#mainNav').find('[href="'+loc+'"]');
-	console.log(elem);
+//	console.log(elem);
 	$(elem).parent().addClass('active');
 
 	if ($(elem).attr('data-id') != ""){

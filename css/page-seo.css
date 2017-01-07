@@ -10,11 +10,18 @@
     width: 100%;
     height: 7em;
 }
-#promo{background:#ff6400;color: #fff;}
-#promo p, #promo strong{color: #fff}
+#promo{
+    background: url('/img/backgrounds/Sea-Water-Waves-Nature.jpg') no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    color: #fff;
+    padding: 3em 0;
+}
+#promo p, #promo strong{color: #000}
 #promo .col-md-4{
     padding: 0;
 }
+#promo .heading {font-weight: bold}
 .promoBlock{
     text-decoration: none;
     color: #fff;
@@ -27,6 +34,7 @@
 .promoBlock3{background: #BBBBBB;}
 .promoBlock4{background: #9A9A9A;}
 .promoBlock5{background: #BBBBBB;}
+.promoBlock6{background: #c7c7c7;}
 .promoBlock > i{
     font-size: 3em;
     text-align: center;
@@ -40,13 +48,13 @@
 .promoBlock6{overflow: hidden;}
 .promoBlock6 > p > a{
     text-decoration: none;
-    color: #fff;
+    color: #000;
     position: absolute;
-    left: 1em;
-    width: 100%;
+    width: 80%;
     height: 100%;
     top: 0em;
-    left: 0;
+    left: 10%;
+    right: 10%;
     padding: 5em 0em;
 }
 .promoBlock6 > p{    padding: 0 0.3em;

@@ -44,7 +44,7 @@
                     <div class="col-md-4">
                         <h2 class="dropdown-mega-sub-title title_menu">Продвижение</h2>
                         <ul class="dropdown-mega-sub-nav">
-                            <li><a data-id="#link-services" href="/services/seo">SEO - продвижение сайтов</a></li>
+                            <li><a data-id="#link-services" href="/seo">SEO - продвижение сайтов</a></li>
                             <li><a href="/context">Настройка контекстной рекламы</a></li>
                             <li><a href="/kalkulyator-konteksta">Калькулятор контекста</a></li>
                             <li class="hidden"><a href="#">Комплексное развитие бизнеса</a></li>
@@ -69,9 +69,9 @@
 <li id="link-portfolio" class="dropdown">
     <a href="/works">Наши работы</a>
 </li>
-<li id="link-portfolio" class="dropdown">
+<!-- <li id="link-portfolio" class="dropdown">
     <a href="/store">Купить готовый сайт</a>
-</li>
+</li> -->
     <!--<li id="link-portfolio" class="dropdown">
         <a href="/workers.php">Сотрудники</a>
     </li>-->

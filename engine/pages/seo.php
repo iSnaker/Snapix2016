@@ -2,7 +2,7 @@
     	<div class="container">
     	    <div class="row">
     	        <div class="col-md-5">
-    	            <p class="h2">Создаем и <strong class="h1">продвигаем</strong> сайты для бизнеса</p>
+    	            <p class="h2 heading">Создаем и <strong class="h1">продвигаем</strong> сайты для бизнеса</p>
     	        </div>
     	        <div class="col-md-7">
 					<div class="row">
@@ -41,7 +41,7 @@
 						<div class="col-md-4">
 							<div class="promoBlock promoBlock6">
 								<i class="fa fa-bar-chart-o anim"></i>
-								<p><a href="#cases">кейсы по продвижению</a></p>
+								<p><a href="#cases">Наши кейсы по продвижению</a></p>
 							</div>
 						</div>
 					</div>
@@ -641,4 +641,3 @@
 			</div>
 		</div>
 	</section>
-	<script type="text/javascript" src="https://cdn.callbackkiller.com/widget/cbk.js?wcb_code=fc70afff955b43b13d5ae1622fd5e25c" charset="UTF-8" async></script>
