@@ -341,4 +341,60 @@ $(function() {
             });
         }
     });
+    
+    $('#footerForm .rounded_checkbox *').click(function () {
+        $(this).toggleClass('selected');
+    });
+
+    $('#footerForm .sender').click(function () {
+        var alert = $('#footerForm').find('.alert');
+        var validated = true;
+        var services = $('#footerForm .rounded_checkbox input.selected');
+        var inputs = $('#footerForm .input');
+        var message = "<h3>Заказ услуги (нижняя форма)</h3><h4>Выбранные услуги:</h4>";
+
+        for (var i=0; i < services.length; i++){
+            var service = $(services)[i];
+            message += "<h6>"+ $(service).val()+"</h6>";
+        }
+
+        message += "<h3>Данные клиента:</h3>";
+        for (var i=0; i < inputs.length; i++){
+            var input = $(inputs)[i];
+            if ($(input).val() != ""){
+                message += "<br>" + $(input).attr('data-label') + ": " + $(input).val();
+            }
+
+            if ($(input).hasClass('required') && $(input).val() == "" ){
+                validated = false;
+                $(input).parent().addClass('has-error');
+            }
+        }
+
+        if (validated){
+            // send ajax
+            $.ajax({
+                type: 'post',
+                url: '/engine/classes/Ajax.php',
+                data: {
+                    action: "service",
+                    data: message
+                },
+                success: function(response) {
+                    var res = JSON.parse(response);
+                    if (res.result == "ok") {
+                        $(alert).addClass("alert-success").removeClass("hidden").html("Ваша заявка принята!");
+                    } else {
+                        $(alert).addClass("alert-danger").removeClass("hidden").html("Произошла ошибка!");
+                    }
+                },
+                error: function(response) {}
+            });
+        }
+
+
+        console.log(message);
+
+    });
+    
 });

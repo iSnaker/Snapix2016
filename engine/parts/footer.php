@@ -5,7 +5,7 @@
                 <span>Мы на связи</span>
             </div>
 
-
+            <div id="footerForm">
             <div class="col-md-10 col-md-offset-2">
                 <h1 class="strong mb-none">Быстрая заявка на услуги</h1>
                 <h4 class="h1 strong mt-none">Вы хотите заказать...</h4>
@@ -14,14 +14,14 @@
 
                 <div class="rounded_checkbox">
                     <div class="roundedTwo icon">
-                        <input type="checkbox" value="None" id="roundedTwo1" name="check" />
+                        <input type="checkbox" value="Продвижение сайта" id="roundedTwo1" name="check" />
                         <label for="roundedTwo1"></label>
                     </div>
                     <p class="heading">Продвижение сайта</p>
                 </div>
                 <div class="rounded_checkbox">
                     <div class="roundedTwo icon">
-                        <input type="checkbox" value="None" id="roundedTwo2" name="check" />
+                        <input type="checkbox" value="Создание сайта" id="roundedTwo2" name="check" />
                         <label for="roundedTwo2"></label>
                     </div>
 
@@ -29,14 +29,14 @@
                 </div>
                 <div class="rounded_checkbox">
                     <div class="roundedTwo icon">
-                        <input type="checkbox" value="None" id="roundedTwo3" name="check" />
+                        <input type="checkbox" value="Аудит сайта" id="roundedTwo3" name="check" />
                         <label for="roundedTwo3"></label>
                     </div>
                     <p class="heading">Аудит сайта</p>
                 </div>
                 <div class="rounded_checkbox">
                     <div class="roundedTwo icon">
-                        <input type="checkbox" value="None" id="roundedTwo4" name="check" />
+                        <input type="checkbox" value="Контекстная реклама" id="roundedTwo4" name="check" />
                         <label for="roundedTwo4"></label>
                     </div>
                     <p class="heading">Контекстная реклама</p>
@@ -49,7 +49,11 @@
                         <div class="form-group">
                             <div class="input-group">
                                 <span class="input-group-addon" id="basic-addon1"><i class="fa fa-laptop" aria-hidden="true"></i></span>
-                                <input type="text" class="form-control" placeholder="Ваш сайт" aria-describedby="basic-addon1">
+                                <input
+                                    data-label="Сайт"
+                                    type="text"
+                                    class="form-control input"
+                                    placeholder="Ваш сайт" aria-describedby="basic-addon1">
                             </div>
                         </div>
                     </div>
@@ -57,7 +61,11 @@
                         <div class="form-group">
                             <div class="input-group">
                                 <span class="input-group-addon" id="basic-addon1"><i class="fa fa-user" aria-hidden="true"></i></span>
-                                <input type="text" class="form-control" placeholder="Ваше имя" aria-describedby="basic-addon1">
+                                <input
+                                    data-label="Имя клиента"
+                                    type="text"
+                                    class="form-control input"
+                                    placeholder="Ваше имя" aria-describedby="basic-addon1">
                             </div>
                         </div>
                     </div>
@@ -66,21 +74,34 @@
                     <div class="col-md-6">
                         <div class="input-group">
                             <span class="input-group-addon" id="basic-addon1"><i class="fa fa-phone" aria-hidden="true"></i></span>
-                            <input type="tel" class="form-control" placeholder="Ваш телефон" aria-describedby="basic-addon1">
+                            <input
+                                data-label="Телефон"
+                                type="tel"
+                                class="form-control input required"
+                                placeholder="Ваш телефон" aria-describedby="basic-addon1">
                         </div>
                     </div>
                     <div class="col-md-6">
                         <div class="input-group">
                             <span class="input-group-addon" id="basic-addon1"><i class="fa fa-envelope-o" aria-hidden="true"></i></span>
-                            <input type="text" class="form-control" placeholder="Ваш e-mail" aria-describedby="basic-addon1">
+                            <input
+                                data-value="E-mail"
+                                type="text"
+                                class="form-control input"
+                                placeholder="Ваш e-mail" aria-describedby="basic-addon1">
                         </div>
                     </div>
                 </div>
 
                     <div class="form-group mt-md">
-                        <textarea class="form-control" rows="" placeholder="Ваше сообщение"></textarea>
+                        <textarea
+                            data-label="Сообщение"
+                            class="form-control input"
+                            rows="" placeholder="Ваше сообщение"></textarea>
                     </div>
-                <button type="button" class="btn btn-block btn-lg btn-3d btn-secondary mr-xs mb-sm">Отправить</button>
+                <button type="button" class="btn btn-block btn-lg btn-3d btn-secondary mr-xs mb-sm sender">Отправить</button>
+                <div class="alert hidden"></div>
+            </div>
             </div>
         </div>
         <hr>

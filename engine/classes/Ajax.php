@@ -25,6 +25,12 @@ if (isset($input['action'])) {
             $input['result'] = sendMail($input);
             $response = $input;
             break;
+        case "service":
+            $input['heading'] = "Заказ услуги (нижняя форма)";
+            $input['message'] = $input['data'];
+            $input['result'] = sendMail($input);
+            $response = $input;
+            break;
         case "landing_callback_headform":
             $input['heading'] = "Заявка на консультацию по лендингам (верхняя форма)";
             $input['message'] = $input['data'];

@@ -11,7 +11,7 @@
             </div>
         </section>
 
-        <section>
+        <section class="mt-lg">
             <div class="container">
                 <div class="row">
                 <div class="col-md-7">
@@ -58,7 +58,10 @@
                 <div class="col-md-5" itemscope itemtype="http://schema.org/Organization">
                     <span itemprop="name" style="display: none;">Snapix</span>
                     <h4>Мы на <strong>карте</strong></h4>
-                    <div id="googlemaps" class="google-map small"></div>
+
+                    <div id="map" style="height: 350px">
+                        <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?sid=4r5HOmDVdEgsteU64w1RBBhIjdKxlsPJ&amp;width=100%25&amp;height=350&amp;lang=ru_RU&amp;sourceType=constructor&amp;scroll=true"></script>
+                    </div>
 
 
                     <ul class="list list-icons list-icons-style-3 mt-xlg">
