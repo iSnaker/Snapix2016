@@ -3,40 +3,62 @@
 include_once($_SERVER['DOCUMENT_ROOT']."/engine/classes/App.php");
 include_once($_SERVER['DOCUMENT_ROOT']."/admin/engine/classes/Simpleimage.php");
 
-$App = new App();
+$app = new App();
+
+$page = new stdClass();
+$page->title = "";
+$page->heading = "";
 
 // Form processing
 if (isset($_POST['action'])){
     $post_action = $_POST['action'];
 
     switch ($post_action){
-       /* case "add_product":
-            $App->db->add(
-                array('name','description','category_id'),
-                array($_POST['name'],$_POST['description'],$_POST['category']),
-                "projects","");
-
-            $App->db->uploadFiles( $App->db->getLastId() );
-            header('Location: /admin/');
+        case "add_project":
+            $app->db->add(
+                array('name','url','budget','client','category_id','content','seo_url'),
+                array(
+                    $_POST['name'],
+                    $_POST['url'],
+                    $_POST['budget'],
+                    $_POST['client'],
+                    $_POST['category_id'],
+                    $_POST['content'],
+                    $_POST['seo_url'],
+                ),
+                "projects");
+            header('Location: /admin/project/edit/'.$app->db->getLastId());
             break;
-        case "edit_product":
-            $App->db->set(
-                array('name','description','category_id'),
-                array($_POST['name'],$_POST['description'],$_POST['category']),
-                "projects","WHERE `id` = '".$_POST['project_id']."'");
+        case "update_project":
+            $app->db->set(
+                array('name','url','budget','client','category_id','content','seo_url'),
+                array(
+                    $_POST['name'],
+                    $_POST['url'],
+                    $_POST['budget'],
+                    $_POST['client'],
+                    $_POST['category_id'],
+                    $_POST['content'],
+                    $_POST['seo_url'],
+                ),
+                "projects",
+                "WHERE `id` = '".$_POST['id']."'");
 
-            $App->db->uploadFiles( $_POST['project_id'] );
-            //header('Location: /admin/projects/edit/'.$_POST['project_id']);
-            break; */
+           // $App->db->uploadFiles( $_POST['project_id'] );
+            header('Location: /admin/project/edit/'.$_POST['id']);
+            break;
         default:
             break;
     }
 }
 
 // routing based on GET
-if (isset($_GET['action'])){
-    $action = $_GET['action'];
-    switch ($action){
+if (isset($_GET['path'])){
+
+    // if (isset($_SESSION['user_auth']) && ($_SESSION['user_auth'] == 1) ){  }
+
+    $path = $_GET['path'];
+    switch ($path){
         /*case "edit_project":
             $categories = $App->db->get('*','categories');
             $project = $App->db->get('*','projects', "WHERE `id` = '".$_GET['id']."'");
@@ -47,6 +69,30 @@ if (isset($_GET['action'])){
             $includable = array("/admin/engine/pages/project.edit.php");
             break;*/
 
+        case "projects_list":
+            $categories = $app->db->get('*','projects_categories');
+            $projects = $app->db->get('*','projects');
+            $includable = array("/admin/engine/pages/projects.list.php");
+            break;
+
+        case "project_add":
+            $categories = $app->db->get('*','projects_categories');
+
+            $page->title = "Редактирование проекта";
+            $page->heading = "Добавление проекта";
+
+            $includable = array("/admin/engine/pages/project.edit.php");
+            break;
+
+        case "project_edit":
+            $project = $app->db->get('*','projects', "WHERE `id` = '".$_GET['id']."'");
+            $categories = $app->db->get('*','projects_categories');
+
+            $page->title = "Редактирование проекта";
+            $page->heading = "Редактирование проекта <strong>".$project->name."</strong>";
+
+            $includable = array("/admin/engine/pages/project.edit.php");
+            break;
         default:
             break;
     }

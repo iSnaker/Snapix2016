@@ -8,6 +8,11 @@ RewriteRule ^services/([А-Яа-яA-Za-z0-9-_]+)$ index.php?path=$1
 RewriteRule ^store/product/([0-9-_]+)$ index.php?path=store&product=$1
 RewriteRule ^works/([0-9-_]+)$ index.php?path=project&id=$1
 
+RewriteRule ^admin/projects$ admin/index.php?path=projects_list
+RewriteRule ^admin/project/edit/([0-9-_]+)$ admin/index.php?path=project_edit&id=$1
+RewriteRule ^admin/project/add$ admin/index.php?path=project_add
+
+
 RewriteCond %{HTTP_HOST} ^www\.snapix\.ru$ [NC]
 RewriteRule ^(.*)$ http://snapix.ru/$1 [R=301,L]
 </IfModule>

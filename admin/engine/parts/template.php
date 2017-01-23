@@ -5,7 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>
-        <?php if(isset($title)){print $title;}else{print "";} ?>
+        <?php if(isset($page->title)){print $page->title;}else{print "";} ?>
     </title>
 
     <link href="/css/bootstrap.min.css" rel="stylesheet">
@@ -40,9 +40,11 @@
 <script src="/js/jquery-2.1.1.js"></script>
 <script src="/js/bootstrap.min.js"></script>
 <script src="/js/slick.min.js"></script>
+<script src="/admin/js/ckeditor/ckeditor.js"></script>
 <script src="/js/modernizr.js"></script>
 <script src="/js/main.js"></script>
-<script src="/js/script.js"></script>
+<script src="/admin/js/common.js"></script>
+
 
 <?php if (isset($addictional_js)) {
     foreach ($addictional_js as $item){ ?>
