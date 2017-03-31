@@ -173,8 +173,14 @@ if (isset($_GET['path'])){
     $includable = array(
         "/engine/pages/home.php");
 
-    $add_css = array('/css/slick.css','/css/slick-theme.css');
-     $add_js = array('/js/slick.min.js','/js/script.js');
+    $add_css = array(
+        'https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.0.47/jquery.fancybox.min.css',
+        '/css/slick.css',
+        '/css/slick-theme.css');
+     $add_js = array(
+         'https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.0.47/jquery.fancybox.min.js',
+         '/js/slick.min.js',
+         '/js/script.js');
 
 }
 

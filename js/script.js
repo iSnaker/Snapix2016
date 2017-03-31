@@ -8,8 +8,11 @@ $(function(){
 
     $('.slick-slider.dots').slick({
         arrows: true,
-        dots: true
+        dots: true,
+        autoplay: false
     });
+
+    $('.fancybox').fancybox();
 
    /*
     // FIXED NAVBAR

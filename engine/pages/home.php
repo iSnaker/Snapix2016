@@ -213,6 +213,15 @@
                         <li>С нами - Стало 10-15 заявок в сутки</li>
                         <li>Увеличение оборота компании с 450 тыс. до 1,2 млн. рублей</li>
                     </ul>
+
+                    <a class="btn btn-primary" href="/img/testimonials/palla.jpg" data-fancybox data-caption="Отзыв о работе компании Palla">
+                       Отзыв о работе
+                    </a>
+
+                    <a class="btn btn-primary" href="/img/testimonials/palla-2.jpg" data-fancybox data-caption="Результаты работы компании Palla">
+                        Рзультаты работы
+                    </a>
+
                 </div>
             </div>
             <div class="row">
