@@ -112,9 +112,13 @@
                     if (isset($last_project)){ ?>
                         <h4>Последний проект</h4>
                         <a href="/works/<?=$last_project->id ?>">
-                        <img src="/img/projects/miniatures/<?= $last_project->image ?>" class="img-responsive img-thumbnail">
+                            <?php if ($last_project->image != "") { ?>
+                                <img alt="<?= $last_project->name ?>" src="/img/projects/miniatures/<?= $last_project->image ?>" class="img-responsive img-thumbnail">
+                            <?php } else { ?>
+                                <img class="img-responsive" src="/img/holder.png" alt="нет изображения">
+                            <?php } ?>
                         </a>
-                        <p class="h3 color-white strong mt-lg text-center"><?= $last_project->name; ?></p>
+                        <p class="h3 color-white strong mt-lg text-center"><?= $last_project->name ?></p>
                   <?php  }
                 ?>
             </div>
