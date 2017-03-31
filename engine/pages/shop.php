@@ -16,8 +16,19 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">
-                        <h1 class="heading h1 text-center appear-animation" data-appear-animation="fadeInUp"><span>Создание интернет-магазинов</span></h1>
-                        <p class="h4 text-center appear-animation" data-appear-animation="fadeInDown"><span>Мы создаем <strong>эффективные интернет-решения</strong> для Вашего бизнеса</span></p>
+                        <p class="text-center mb-none">
+                            <i class="fa fa-shopping-basket fa-5x color-green promo-cart animated zoomIn appear-animation"
+                               data-appear-animation="fadeInUp"
+                            ></i>
+                        </p>
+                        <h1 class="heading h1 text-center appear-animation" data-appear-animation="fadeInUp">
+
+                            <span>Создание интернет-магазина </span><br>
+                            <span class="sub">под ключ от профессионалов!</span>
+                        </h1>
+                        <p class="h4 text-center appear-animation" data-appear-animation="fadeInDown">
+
+                            <span>Получите <strong>мощный интернет-магазин</strong> для Вашего бизнеса!</span></p>
                     </div>
                 </div>
             </div>

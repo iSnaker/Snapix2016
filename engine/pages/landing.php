@@ -19,40 +19,49 @@
                 <div class="row">
                     <div class="col-md-12">
                         <div class="heading text-center">
-                            <h1 class="h1 mb-xl disp_inline">Создание лендингов</h1>  <h2 class="h1 disp_inline"><strong>от профессионалов</strong></h2>
+
+                            <h1 class="h1 mb-md disp_inline">
+                                СОЗДАНИЕ <strong class="color-red">ПРОДАЮЩИХ ЛЕНДИНГ ПЕЙДЖ</strong> <br><small >(разработка LANDING PAGE)</small></h1>
+                            <p class="h1">под ключ <strong class="color-red">за 7 дней!</strong></p>
+                            <hr>
+                            <h4 class="strong">Получите мощный инструмент для привлечения <br> клиентов в Ваш бизнес! </h4>
                         </div>
                     </div>
                 </div>
-                <div class="row mt-xl">
-                    <div class="col-md-6 col-md-offset-1">
-                        <p class="h2">Наши ключевые преимущества:</p>
 
-                        <ul class="list text-left list-icons list-icons-lg list-primary list-borders">
-                            <li><p class="h4"> <i class="fa fa-check"></i>10 лет на рынке разработки сайтов</p></li>
-                            <li><p class="h4"><i class="fa fa-check"></i> Более 800 клиентов</p></li>
-                            <li><p class="h4"><i class="fa fa-check"></i> Конверсия из посетителей в заказы 5-20%</p></li>
-                            <li><p class="h4"><i class="fa fa-check"></i> Домен, хостинг и настройка Метрики в подарок!</p></li>
-                            <li><p class="h4"><i class="fa fa-check"></i> Срок разработки: от 3 дней</p></li>
-                        </ul>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="form">
-                            <div class="heading heading-border heading-bottom-border">
-                                <p class="h5 heading">ПОЛУЧИТЕ <strong>БЕСПЛАТНУЮ КОНСУЛЬТАЦИЮ</strong> ПО УВЕЛИЧЕНИЮ ВАШИХ ПРОДАЖ</p>
-                            </div>
-                            <div class="form-group">
-                                <input type="tel" class="form-control" placeholder="Введите Ваш телефон">
-                            </div>
-                              <button class="btn btn-3d btn-secondary mr-xs mb-sm btn-lg btn-block sender">Получить консультацию</button>
-                            <div class="text-center">
-                                <small><i class="fa fa-shield"></i> Ваши данные защищены</small>
-                            </div>
-                            <div class="alert text-center mt-md hidden"></div>
+            </div>
+        </section>
+        <div class="container">
+            <div class="row mt-xl">
+                <div class="col-md-6 col-md-offset-1">
+                    <p class="h2">Наши ключевые преимущества:</p>
+
+                    <ul class="list text-left list-icons list-icons-lg list-primary list-borders">
+                        <li><p class="h4"> <i class="fa fa-check"></i>10 лет на рынке разработки сайтов</p></li>
+                        <li><p class="h4"><i class="fa fa-check"></i> Более 800 клиентов</p></li>
+                        <li><p class="h4"><i class="fa fa-check"></i> Конверсия из посетителей в заказы 5-20%</p></li>
+                        <li><p class="h4"><i class="fa fa-check"></i> Домен, хостинг и настройка Метрики в подарок!</p></li>
+                        <li><p class="h4"><i class="fa fa-check"></i> Срок разработки: от 3 дней</p></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <div class="form">
+                        <div class="heading heading-border heading-bottom-border">
+                            <p class="h5 heading">ПОЛУЧИТЕ <strong>БЕСПЛАТНУЮ КОНСУЛЬТАЦИЮ</strong> ПО УВЕЛИЧЕНИЮ ВАШИХ ПРОДАЖ</p>
                         </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Введите Ваш телефон">
+                        </div>
+                        <button class="btn btn-3d btn-secondary mr-xs mb-sm btn-lg btn-block sender">Получить консультацию</button>
+                        <div class="text-center">
+                            <small><i class="fa fa-shield"></i> Ваши данные защищены</small>
+                        </div>
+                        <div class="alert text-center mt-md hidden"></div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+
         <section id="howwecanhelp" class="mt-none section-default-scale-1">
              <div class="container">
                 <div class="row">
@@ -164,10 +173,10 @@
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="plan">
-                                <h3 data-value="standard">Стандарт<span>32 999 руб.</span></h3>
+                                <h3 data-value="standard">Стандарт<span>49 999 руб.</span></h3>
                                 <ul>
                                     <li><strong>Все опции эконом-пакета <i class="fa fa-plus"></i> </strong></li>
-                                    <li>ПРЕМИУМ дизайн</li>
+                                    <li><i class="fa fa-star"></i> <strong>ПРЕМИУМ дизайн</strong> <i class="fa fa-star"></i> </li>
                                     <li>Мобильная версия</li>
                                     <li>Анимация (по желанию)</li>
                                     <li>Меню для лендинга</li>
@@ -178,7 +187,7 @@
                         </div>
                         <div class="col-md-3 col-sm-6 center">
                             <div class="plan most-popular">
-                                <h3 data-value="business">Бизнес<em class="desc">популярный пакет</em><span> 44 999 руб.</span></h3>
+                                <h3 data-value="business">Бизнес<em class="desc">популярный пакет</em><span> 74 999 руб.</span></h3>
                                 <ul>
                                     <li><strong>Все опции базового пакета <i class="fa fa-plus"></i> </strong></li>
                                     <li>Email-уведомления о заказах</li>
@@ -192,7 +201,7 @@
                         </div>
                         <div class="col-md-3 col-sm-6">
                             <div class="plan">
-                                <h3 data-value="vip"><strong><i class="fa fa-star"></i> VIP <i class="fa fa-star"></i></strong><span> от 55 000 руб.</span></h3>
+                                <h3 data-value="vip"><strong><i class="fa fa-star"></i> VIP <i class="fa fa-star"></i></strong><span> от 105 000 руб.</span></h3>
                                 <ul>
                                     <li><strong>Все опции бизнес-пакета <i class="fa fa-plus"></i> </strong></li>
                                     <li>Подключение CRM-системы</li>
@@ -283,7 +292,7 @@
                         <div class="col-md-6">
                             <div class="testimonial testimonial-style-4">
                                 <blockquote>
-                                    <p>Заказывал лендинг <a target="_blank" href="http://www.beton-corp.ru">beton-corp.ru</a>, через 10 дней
+                                    <p>Заказывал лендинг <noindex> <a target="_blank" rel="nofollow" href="http://www.beton-corp.ru">beton-corp.ru</a></noindex>, через 10 дней
                                     запустили. Были потом правки и исправления, но в сроки уложились, спасибо. </p>
                                 </blockquote>
                                 <div class="testimonial-arrow-down"></div>
@@ -318,7 +327,8 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">
-                        <p class="h1 text-center heading heading-border">С нами <strong>надежно.</strong></p>
+                        <p class="h1 mb-md text-center heading heading-border">С нами <strong>надежно.</strong></p>
+                        <p class="h5 mt-none text-center"><strong>Заказать лендинг пейдж</strong> у нас - это гарантия результата!</p>
                     </div>
                 </div>
                 <div class="row mt-xl">
@@ -515,12 +525,34 @@
                 </div>
             </div>
         </section>
-        <section class="call-to-action mb-xl">
-            <div class="call-to-action-content">
-                <h3 class="h3">ЗАСТАВЬ СВОЙ <strong>БИЗНЕС РАБОТАТЬ НА 200%</strong></h3>
-                <p>Получите <strong>бесплатную консультацию</strong> по увеличению ваших продаж</p>
-            </div>
-            <div class="call-to-action-btn">
-                <button data-toggle="modal" data-target="#callbackModal" class="btn btn-lg btn-primary">Получить консультацию</button>
-            </div>
-        </section>
+
+        <div class="text-center">
+            <button
+                data-toggle="modal"
+                data-target="#callbackModal"
+                class="btn btn-lg btn-primary">Заказать Landing Page
+            </button>
+        </div>
+<hr>
+<div class="container">
+    <div class="row">
+        <div class="col-md-8 col-md-offset-2">
+            <p class="small text-center">
+                <strong>Заказать landing page</strong> в студии Snapix - это важное и правильное решение. Мы осуществляем полный цикл сопровождения вашего
+                лендинга, от прототипа и дизайна до аналитики и рекомендаций по повышению продаж. Давайте будем честны - вы уже заказывали
+                лендинг пейдж у других компаний и, скорее всего, остались недовольны результатом.
+            </p>
+            <p class="small text-center">
+                В отличие от многих других компаний, мы не боимся конкуренции и всегда держим слово. Мы даже ведем собственную статистику, которую называем
+                CCR - comeback customer rate - "процент возвращающихся клиентов". На сегодняшний день 83% наших клиентов возвращаются к нам, после того,
+                как приняли решение <strong>заказать landing page</strong> у сторонней компании. Возвращаются, чтобы работать с нами.
+            </p>
+        </div>
+    </div>
+</div>
+
+
+
+<hr>
+
+

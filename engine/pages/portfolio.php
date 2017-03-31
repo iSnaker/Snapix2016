@@ -39,7 +39,7 @@
                                                     <img src="img/projects/miniatures/<?php echo $project->image ?>" class="img-responsive" alt="">
                                                     <span class="thumb-info-title">
                                                         <span class="thumb-info-inner"><?php echo $project->name ?></span>
-                                                        <span class="thumb-info-type">Создание сайта</span>
+                                                        <span class="thumb-info-type"><?= $project->category_name ?></span>
                                                     </span>
                                                     <span class="thumb-info-action">
                                                         <span class="thumb-info-action-icon"><i class="fa fa-link"></i></span>

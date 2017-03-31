@@ -14,17 +14,17 @@ $app = new App();
 if (isset($_GET['path'])){
     switch ($_GET['path']){
         case "seo":
-            $title = "Продвижение сайтов в топ 10. Заказать продвижение сайта. Вебстудия Snapix.";
-            $keywords = "Продвижение сайтов в топ 10 вебстудия создать сайт цена продвижение топ бизнеса комплексное seo реклама маркетинг яндекс";
-            $description = "Продвижение сайтов в топ 10. Заказать продвижение сайта. Продвижение сайтов - привлечение потенциальных клиентов из интернета при помощи поисковых систем.";
+            $title = "Заказать seo продвижение сайта в топ 10. Seo оптимизация сайтов.";
+            $keywords = "Заказать seo продвижение сайтов в топ 10 вебстудия создать сайт цена продвижение топ бизнеса комплексное seo реклама маркетинг яндекс";
+            $description = "Заказать seo продвижение сайта в топ 10. Seo оптимизация сайта - привлечение потенциальных клиентов из интернета при помощи поисковых систем.";
             $includable = array("/engine/pages/seo.php");
             $add_css = array("/css/fixed_header.css","/css/page-seo.css", "https://cdn.callbackkiller.com/widget/cbk.css");
             $add_js = array("/js/page-seo.js");
             break;
         case "shop":
-            $keywords = "вебстудия, создать, создание, разработка, интернет магазина, интернет-магазина, интернет продаж, оптовый интернет магазин, большого интернет магазина, стоимость, цены, цену, цена, создание для бизнеса интернет магазина, маленького интернет магазина, улучшить интернет магазин, продающий интернет магазин, продающий одностраничник интернет магазин, создать одностраничный интернет магазин, мини интернет магазин, сайт для продажи товара, интернет shop, интернет магазинчек, интернет магазин создание цены, интернет магазин создание стоимость, интернет магазин создание и раскрутка сайта, интернет магазин создание дешево, дешего, со скидкой, акция, продвижение интернет магазина, продвижение, поднять, топ, в поисковой системе, в поисковике";
-            $description = "Создание сайтов для бизнеса. Создание продающего интернет магазина и готовых решений для бизнеса по всей России.";
-            $title = "Создание интернет-маназинов. Вебстудия Snapix.";
+            $keywords = "создать интернет магазин под ключ создание разработка магазина цена сделать заказать с нуля";
+            $description = "Создать интернет магазин под ключ, от профессионалов! Получите мощный интернет магазин для вашего бизнеса! Оставьте заявку или звоните по тел +7(929) 525-80-45 |Snapix.ru";
+            $title = "Создать интернет магазин под ключ: создание, сделать, заказать, цена, с нуля! - Snapix.ru";
             $includable = array("/engine/pages/shop.php");
             $add_css = array("/css/fixed_header.css","/css/page-shop.css");
             break;
@@ -34,25 +34,34 @@ if (isset($_GET['path'])){
             $add_css = array("/css/fixed_header.css");
             break;
         case "works":
-            $title = "Наши работы. Агентство Snapix.";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $title = "Наши работы. Примеры работ. Портфолио сайтов. Агентство Snapix.";
+            $keywords = "примеры работ snapix";
+            $description = "Примеры работ. Портфолио сайтов.";
             $categories = $app->db->get("*","projects_categories","WHERE `hidden` = '0'");
             $projects = $app->db->get("*",'projects',"ORDER BY `deployed` DESC");
+            foreach ($projects as $project){
+                $name = $app->db->get('name','projects_categories', "WHERE `id` = '$project->category_id' LIMIT 1");
+                $project->category_name =$name->name;
+            }
             $add_css = array("/css/fixed_header.css","/css/page-works.css");
             $includable = array("/engine/pages/portfolio.php");
             break;
         case "project":
             $project = $app->db->get("*, DATE_FORMAT(`deployed`, '%m.%Y') as `deployed`", "projects", " WHERE `id`='".$_GET['id']."' LIMIT 1");
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
 
-            $title = "Проект ".$project->name;
+            $title = $project->seo_title;
+            $keywords = $project->seo_keywords;
+            $description =  htmlspecialchars($project->seo_description);
+
+            if ($project->seo_h1 == "") {$project->seo_h1 = $project->name; }
+
             $add_css = array("/css/fixed_header.css");
               $includable = array("/engine/pages/project.php");
             break;
         case "landing":
-            $title = "Заказать лендинг. Landing Page по лучшим ценам с конверсией.";
+            $title = "Заказать лендинг пейдж (landing page) под ключ: создание, разработка, создать, купить!";
+            $keywords = "заказать лендинг пейдж landing page создание разработка создать купить одностраничник посадочная страница лендинга сделать";
+            $description = "Заказать лендинг пейдж (landing page) под ключ за 7 дней от профессионалов! Получите мощный инструмент для привлечения клиентов в Ваш бизнес! Оставьте заявку или звоните по тел: +7 (929) 525-80-45";
             $add_css = array("/css/fixed_header.css");
             $includable = array("/engine/pages/landing.php");
             break;
@@ -65,18 +74,18 @@ if (isset($_GET['path'])){
             $includable = array("/engine/pages/support.php");
             break;
         case "context":
-            $title = "Заказать контекстную рекламу. Агентство Snapix.";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $title = "Заказать яндекс директ - настроить контекстную рекламу у профессионалов! Опыт - 5 лет!";
+            $keywords = "заказать яндекс директ настроить настройка стоимость цена бесплатный аудит рекламные кампании купить от профессионалов создание рекламных кампаний контекстная реклама настроить";
+            $description = "Заказать яндекс директ или настроить контекстную рекламу Вы можете у нас. Яндекс Директ от 1000 до 100 000 фраз - объявлений по цене от 9900 до 35000 рублей. Бесплатный аудит в подарок!";
 
             $add_css = array("/css/fixed_header.css","/css/gocontext.css","/css/slick.css","/css/slick-theme.css");
             $add_js = array('/vendor/fancybox/jquery.fancybox-1.2.1.pack.js','/js/slick.min.js','/js/context.js');
             $includable = array("/engine/pages/context.php");
             break;
         case "kalkulyator-konteksta":
-            $title = "Snapix - Калькулятор контекста";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $title = "Калькулятор контекстной рекламы - рассчитать бюджет!";
+            $keywords = "калькулятор контекстной рекламы рассчитать бюджет бесплатно";
+            $description = "Калькулятор контекстной рекламы поможет провести предварительную оценку бюджета рекламной кампании, рассчитать простую модель для любого бизнеса, и оценить затраты.";
 
             $add_css = array("/css/fixed_header.css","/css/bootstrap-slider.min.css","/css/calc.css");
             $add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
@@ -84,8 +93,8 @@ if (isset($_GET['path'])){
             break;
         case "remont":
             $title = "Ремонт компьютеров с выездом на дом в Коломне";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $keywords = "Качественный ремонт компьютеров в Коломне и компьютерная помощь по низким ценам, с выездом на дом - от 20 минут.";
+            $description = "ремонт компьютеров выезд в коломне на дом компьютерная помощь компьютера отремонтировать сделать ремонт пк ноутбука сломался ноутбук";
 
             $add_css = array("/css/fixed_header.css");
             //$add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
@@ -93,8 +102,8 @@ if (isset($_GET['path'])){
             break;
         case "videonablyudenie-v-kolomne":
             $title = "Заказать видеонаблюдение в Коломне";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $keywords = "Видеонаблюдение в Коломне, установка видеонаблюдения, монтаж видеонаблюдения, монтаж, установка, обслуживание, ремонт, низкие, цены, выезд, бесплатно, проект, видеонаблюдение.";
+            $description = "Видеонаблюдение в Коломне: получите проект по установке систем видеонаблюдения и обслуживанию в Коломне и соседних городах. С бесплатным выездом, по низким ценам!";
 
             $add_css = array("/css/fixed_header.css","/css/video_security.css");
             //$add_js = array('/js/bootstrap-slider.min.js','/js/context-calc.js');
@@ -102,16 +111,16 @@ if (isset($_GET['path'])){
             break;
         case "contacts":
             $title = "Snapix - Контакты";
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $keywords = "контакты создание сайтов в москве настройка контекстной рекламы";
+            $description = "Snapix - Контакты. Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Москве.";
 
             $includable = array("/engine/pages/contacts.php");
             $add_css = array("/css/fixed_header.css");
-            $add_js = array("http://maps.google.com/maps/api/js?sensor=false","/js/contacts_map.js");
+          //  $add_js = array("http://maps.google.com/maps/api/js?sensor=false","/js/contacts_map.js");
             break;
         case "store":
-            $keywords = "вебстудия создать сайт цена создание для бизнеса лендинг визитка продающий одностраничник интернет магазин";
-            $description = "Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Коломне и Москве.";
+            $keywords = "купить готовый сайт лендинг интернет магазин";
+            $description = "купить готовый сайт лендинг интернет магазин в snapix";
 
             $add_css = array("/css/fixed_header.css","/css/page-store.css");
             if (isset($_GET['product'])){
@@ -133,11 +142,28 @@ if (isset($_GET['path'])){
                 $includable = array("/engine/pages/store.php");
             }
             break;
+        case "sitemap":
+            $title = "Snapix - Карта сайта";
+            $keywords = "контакты создание сайтов в москве настройка контекстной рекламы";
+            $description = "Snapix - Контакты. Создание сайтов для бизнеса. Создание продающих сайтов и готовых решений для бизнеса в Москве.";
+
+            $add_css = array("/css/fixed_header.css");
+            $includable = array("/engine/pages/sitemap.php");
+            break;
+        case "alex":
+            $title = "Нанять программиста для сайта. Опытный разработчик.";
+            $keywords = "Разработчик, сайтов, нанять, разработка, сайтов";
+            $description = "Меня зовут Александр Гуськов и я являюсь разработчиком сайтов с опытом более 8 лет. Я могу принять участие в вашем проекте на позиции fullstack-разработчика и решить множество задач.";
+
+            $logos = scandir($_SERVER['DOCUMENT_ROOT']."/img/personal-alex/logos/");
+            $includable = array('/engine/pages/personal-alex.php');
+            $add_css = array("/css/fixed_header.css");
+            break;
         default:
-            header('Location: /404');
+            //header('Location: /404');
             break;
     }
-    include_once($_SERVER["DOCUMENT_ROOT"] . $app->default_template);
+
 } else {
     // main page
     $page_class = 'mainpage';
@@ -147,15 +173,13 @@ if (isset($_GET['path'])){
     $includable = array(
         "/engine/pages/home.php");
 
-    # $add_css = array('/css/works.css');
-    # $add_js = array('/js/jquery.filterizr.min.js', '/js/works.js');
+    $add_css = array('/css/slick.css','/css/slick-theme.css');
+     $add_js = array('/js/slick.min.js','/js/script.js');
 
-    include_once($_SERVER["DOCUMENT_ROOT"]  . $app->default_template);
 }
 
 
-
-
-
+$last_project = $app->db->get('*','projects',"ORDER BY `id` DESC LIMIT 1");
+include_once($_SERVER["DOCUMENT_ROOT"]  . $app->default_template);
 
 ?>

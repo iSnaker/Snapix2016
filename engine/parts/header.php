@@ -16,7 +16,7 @@
     <i class="fa fa-bars"></i>
 </button>
 <ul class="header-social-icons social-icons hidden-xs">
-    <li class="social-icons-facebook"><a href="https://vk.com/snapix" target="_blank" title="vkontakte"><i class="fa fa-vk"></i></a></li>
+    <li class="social-icons-facebook"><noindex><a href="https://vk.com/snapix" rel="nofollow" target="_blank" title="vkontakte"><i class="fa fa-vk"></i></a></noindex></li>
 </ul>
 <div class="header-nav-main header-nav-main-square header-nav-main-effect-2 header-nav-main-sub-effect-1 collapse">
 <nav>

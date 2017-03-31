@@ -65,6 +65,7 @@
 
 
                     <ul class="list list-icons list-icons-style-3 mt-xlg">
+                        <li  class="adr"><i class="fa fa-map-marker"></i> <strong>Офис:</strong> <span class="adr" itemprop="streetAddress">г. Москва, ул. Ферганская, д. 2</span></li>
                         <li  class="adr"><i class="fa fa-map-marker"></i> <strong>Офис:</strong> <span class="adr" itemprop="streetAddress"><?php App::address(); ?></span></li>
                         <li class="tel"><i class="fa fa-phone"></i> <strong>Телефон:</strong> <span class="tel" itemprop="tel"><?php App::phone(); ?></span></li>
                         <li class="email"><i class="fa fa-envelope"></i> <strong>Email:</strong> <a href="mailto:mail@snapix.ru" class="email" itemprop="email">mail@snapix.ru</a></li>

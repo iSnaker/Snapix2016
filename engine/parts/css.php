@@ -11,9 +11,7 @@
 <link rel="stylesheet" href="/css/theme-blog.css">
 <link rel="stylesheet" href="/css/theme-shop.css">
 <link rel="stylesheet" href="/css/theme-animate.css">
-
 <!-- Skin CSS -->
 <link rel="stylesheet" href="/css/skins/skin-corporate-hosting.css">
-
 <!-- Theme Custom CSS -->
 <link rel="stylesheet" href="/css/custom.css">

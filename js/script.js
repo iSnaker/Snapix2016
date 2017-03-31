@@ -5,6 +5,12 @@ $(function(){
         //dots: true,
         autoplay: true
     });
+
+    $('.slick-slider.dots').slick({
+        arrows: true,
+        dots: true
+    });
+
    /*
     // FIXED NAVBAR
 
