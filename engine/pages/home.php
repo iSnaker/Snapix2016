@@ -219,7 +219,7 @@
                     </a>
 
                     <a class="btn btn-primary" href="/img/testimonials/palla-2.jpg" data-fancybox data-caption="Результаты работы компании Palla">
-                        Рзультаты работы
+                        Результаты работы
                     </a>
 
                 </div>
@@ -314,7 +314,7 @@
     <div class="container">
         <div class="row">
             <div class="col-md-6">
-                <a href="/services/landing" class="item" style="background-image: url('/img/backgrounds/rocket.jpg')">
+                <a href="/landing" class="item" style="background-image: url('/img/backgrounds/rocket.jpg')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">Создание высококонверсионных Landing Page
@@ -325,7 +325,7 @@
                 </a>
             </div>
             <div class="col-md-6">
-                <a href="/services/shop" class="item" style="background-image: url('/img/backgrounds/ecommerce_compressed.jpg')">
+                <a href="/shop" class="item" style="background-image: url('/img/backgrounds/ecommerce_compressed.jpg')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">Создание интернет-магазинов
@@ -337,7 +337,7 @@
         </div>
         <div class="row">
             <div class="col-md-6">
-                <a href="/services/landing" class="item" style="background-image: url('/img/seo_2.png')">
+                <a href="/seo" class="item" style="background-image: url('/img/seo_2.png')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">SEO-продвижение сайтов
@@ -347,7 +347,7 @@
                 </a>
             </div>
             <div class="col-md-6">
-                <a href="/services/shop" class="item" style="background-image: url('/img/backgrounds/context.jpg')">
+                <a href="/context" class="item" style="background-image: url('/img/backgrounds/context.jpg')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">Настройка Яндекс.Директ и Google.AdWords
@@ -357,7 +357,7 @@
                 </a>
             </div>
             <div class="col-md-6">
-                <a href="/services/support" class="item" style="background-image: url('/img/services/development.png')">
+                <a href="/support" class="item" style="background-image: url('/img/services/development.png')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">Техническая поддержка и сопровождение сайтов
@@ -372,7 +372,7 @@
                     <span class="border"></span>
                     <span class="title">Комплексное маркетинговое сопровождение бизнеса
                         <span class="price">Индивидуально</span>
-                        <button class="btn disabled">Подробнее</button>
+                        <button class="btn">Подробнее</button>
                     </span>
                 </a>
             </div>
