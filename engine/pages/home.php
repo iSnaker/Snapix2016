@@ -1,14 +1,8 @@
-<div class="slider-container rev_slider_wrapper" style="height: 500px;">
-    <div id="revolutionSlider" class="slider rev_slider" data-plugin-revolution-slider data-plugin-options='{"gridwidth": 960, "gridheight": 800}'>
+<div class="slider-container rev_slider_wrapper" style="height: 700px;">
+    <div id="revolutionSlider" class="slider rev_slider" data-plugin-revolution-slider data-plugin-options='{"gridwidth": 800, "gridheight": 700}'>
         <ul>
             <li data-transition="fade">
-                <img src="/img/backgrounds/mount_compressed.jpg"
-                     alt="разработка сайтов"
-                     data-bgposition="center center"
-                     data-bgfit="cover"
-                     data-bgrepeat="no-repeat"
-                     class="rev-slidebg">
-                <div class="rs-background-video-layer hidden-xs"
+                <div class="rs-background-video-layer"
                      data-forcerewind="on"
                      data-volume="mute"
                      data-videowidth="100%"
@@ -24,25 +18,25 @@
                 ></div>
                 <div class="tp-caption"
                      data-x="center" data-hoffset="-160"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="1000"
                      style="z-index: 5"
                      data-transform_in="x:[-300%];opacity:0;s:500;"><img src="img/slides/slide-title-border.png" alt="создание сайтов"></div>
                 <div class="tp-caption top-label"
                      data-x="center" data-hoffset="0"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="500"
                      style="z-index: 5"
                      data-transform_in="y:[-300%];opacity:0;s:500;">Мы - Snapix. И мы</div>
                 <div class="tp-caption"
                      data-x="center" data-hoffset="160"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="1000"
                      style="z-index: 5"
                      data-transform_in="x:[300%];opacity:0;s:500;"><img src="img/slides/slide-title-border.png" alt="продвижение сайтов"></div>
                 <div class="tp-caption main-label"
                      data-x="center" data-hoffset="0"
-                     data-y="center" data-voffset="-10"
+                     data-y="center" data-voffset="-45"
                      data-start="1500"
                      data-whitespace="nowrap"
                      data-transform_in="y:[100%];s:500;"
@@ -51,15 +45,26 @@
                      data-mask_in="x:0px;y:0px;">УВЕЛИЧИВАЕМ ПРОДАЖИ</div>
                 <div class="tp-caption bottom-label"
                      data-x="center" data-hoffset="0"
-                     data-y="center" data-voffset="60"
+                     data-y="center" data-voffset="5"
                      data-start="2000"
                      style="z-index: 5"
                      data-transform_in="y:[100%];opacity:0;s:500;">минимум в 3 раза с помощью интернета</div>
-                <div style="opacity: 0.7"
-                     class="tp-dottedoverlay tp-opacity-overlay visible-xs"></div>
+                <a class="tp-caption btn btn-lg btn-primary btn-slider-action hidden"
+                   data-hash
+                   data-hash-offset="85"
+                   href="#home-intro"
+                   data-x="center" data-hoffset="0"
+                   data-y="center" data-voffset="80"
+                   data-start="2200"
+                   data-whitespace="nowrap"
+                   data-transform_in="y:[100%];s:500;"
+                   data-transform_out="opacity:0;s:500;"
+                   style="z-index: 5"
+                   data-mask_in="x:0px;y:0px;">Узнать, как мы это делаем!</a>
+
             </li>
             <li data-transition="fade">
-                <img src="img/backgrounds/rocket.jpg"
+                <img src="img/backgrounds/business_background.jpg"
                      alt="разработка сайтов"
                      data-bgposition="center center"
                      data-bgfit="cover"
@@ -67,37 +72,43 @@
                      class="rev-slidebg">
                 <div class="tp-caption"
                      data-x="center" data-hoffset="-150"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="1000"
                      style="z-index: 5"
                      data-transform_in="x:[-300%];opacity:0;s:500;"><img src="img/slides/slide-title-border.png" alt="реклама сайта"></div>
                 <div class="tp-caption top-label"
                      data-x="center" data-hoffset="0"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="500"
                      style="z-index: 5"
-                     data-transform_in="y:[-300%];opacity:0;s:500;">профессиональная</div>
+                     data-transform_in="y:[-300%];opacity:0;s:500;">используйте силу</div>
                 <div class="tp-caption"
                      data-x="center" data-hoffset="150"
-                     data-y="center" data-voffset="-85"
+                     data-y="center" data-voffset="-95"
                      data-start="1000"
                      style="z-index: 5"
                      data-transform_in="x:[300%];opacity:0;s:500;"><img src="img/slides/slide-title-border.png" alt="создание интернет магазина"></div>
                 <div class="tp-caption main-label"
                      data-x="center" data-hoffset="0"
-                     data-y="center" data-voffset="-10"
+                     data-y="center" data-voffset="-45"
                      data-start="1500"
                      data-whitespace="nowrap"
                      data-transform_in="y:[100%];s:500;"
                      data-transform_out="opacity:0;s:500;"
                      style="z-index: 5"
-                     data-mask_in="x:0px;y:0px;">РАЗРАБОТКА LANDING PAGE</div>
-                <a class="tp-caption btn btn-lg btn-primary btn-slider-action"
+                     data-mask_in="x:0px;y:0px;">DIGITAL MARKETING</div>
+                <div class="tp-caption bottom-label"
+                     data-x="center" data-hoffset="0"
+                     data-y="center" data-voffset="5"
+                     data-start="2000"
+                     style="z-index: 5"
+                     data-transform_in="y:[100%];opacity:0;s:500;">и получите новых клиентов уже сегодня!</div>
+                <a class="tp-caption btn btn-lg btn-primary btn-slider-action hidden"
                    data-hash
                    data-hash-offset="85"
-                   href="/services/landing"
+                   href="#home-intro"
                    data-x="center" data-hoffset="0"
-                   data-y="center" data-voffset="90"
+                   data-y="center" data-voffset="80"
                    data-start="2200"
                    data-whitespace="nowrap"
                    data-transform_in="y:[100%];s:500;"
@@ -180,10 +191,10 @@
 
         <div class="slick-slider dots">
             <div class="row">
-                <div class="col-md-6 col-sm-6">
-                    <img src="/img/testimonials/palla.png" class="img-responsive" alt="">
+                <div class="col-md-6">
+                    <img src="/img/context/palla.png" class="img-responsive" alt="">
                 </div>
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <span class="badge">Комплексное сопровождение</span>
                     <p class="h1 mb-none strong">Palla</p>
                     <noindex><a href="//palla.su" rel="nofollow">palla.su</a></noindex>
@@ -214,10 +225,10 @@
                 </div>
             </div>
             <div class="row">
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <img src="/img/testimonials/osago52.jpg" class="img-responsive" alt="">
                 </div>
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <span class="badge">Настройка Яндекс.Директ</span>
                     <p class="h1 mb-none strong">1-й Центр Страхования</p>
                     <noindex><a href="http://osago52.ru" rel="nofollow">osago52.ru</a></noindex>
@@ -239,10 +250,10 @@
                 </div>
             </div>
             <div class="row">
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <img src="/img/testimonials/elfa.jpg" class="img-responsive" alt="">
                 </div>
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <span class="badge">Разработка интернет-магазина</span>
                     <p class="h1 mb-none strong">Elfa-Room</p>
                     <noindex><a href="//elfa-room.ru" rel="nofollow">elfa-room.ru</a></noindex>
@@ -258,10 +269,10 @@
                 </div>
             </div>
             <div class="row">
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <img src="/img/testimonials/8burgers.jpg" class="img-responsive" alt="">
                 </div>
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6">
                     <span class="badge">Разработка сайта</span>
                     <p class="h1 mb-none strong">8Burgers</p>
                     <noindex><a href="//8Burgers.ru" rel="nofollow">8Burgers.ru</a></noindex>
@@ -336,7 +347,7 @@
                 </a>
             </div>
             <div class="col-md-6">
-                <a href="/context" class="item" style="background-image: url('/img/backgrounds/context_compressed.jpg')">
+                <a href="/context" class="item" style="background-image: url('/img/backgrounds/context.jpg')">
                     <span class="gradient"></span>
                     <span class="border"></span>
                     <span class="title">Настройка Яндекс.Директ и Google.AdWords

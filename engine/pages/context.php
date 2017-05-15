@@ -893,81 +893,8 @@
 
                                 "str" => "13.2"  
 
-                            ),
-                                "case11" => array(
-
-                                "img" => "/img/context/diplomi.png",
-
-                                "name" => "Дипломы на заказ",
-
-                                "site" => "student-master.ru",
-
-                                "about" => "Дипломные работы на заказ",
-
-                                
-
-                                        
-
-                                "users_old" => "278",
-
-                                "users" => "183",
-
-                                
-
-                                "new_clients_old" => "7",
-
-                                "new_clients" => "14",
-
-                                
-
-                                "konversia_old" => "2.51",
-
-                                "konversia" => "7.65",
-
-                                
-
-                                "str_old" => "8.7",
-
-                                "str" => "15.67"  
-
-                            ),
-                            "case12" => array(
-
-                                "img" => "/img/context/taksi.png",
-
-                                "name" => "Франшиза Такси",
-
-                                "site" => "taxicapitan.ru",
-
-                                "about" => "Франшиза такси - Такси Капитан",
-
-                                
-
-                                        
-
-                                "users_old" => "0",
-
-                                "users" => "1",
-
-                                
-
-                                "new_clients_old" => "0",
-
-                                "new_clients" => "1",
-
-                                
-
-                                "konversia_old" => "0",
-
-                                "konversia" => "0.5",
-
-                                
-
-                                "str_old" => "0",
-
-                                "str" => "1.1"  
-
                             )
+
                         );
 
 
@@ -1133,16 +1060,6 @@
                     <div class="row">
 
                         <div id="slider_2">
-                            <div>
-
-                                <div class="col-md-5 col-md-push-3 center">
-
-                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/mkCsnYhIf9s" frameborder="0" allowfullscreen></iframe>
-
-                                </div>
-
-                            </div>
-
 
                             <div>
 

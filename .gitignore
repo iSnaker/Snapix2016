@@ -218,4 +218,5 @@ engine/work/decorator/footer.php
 engine/work/shtorki/js/images/left.png
 engine/work/shtorki/js/images/left_empty.png
 engine/work/shtorki/js/images/left_eng.png
+engine/classes/Options.php
 .idea/
