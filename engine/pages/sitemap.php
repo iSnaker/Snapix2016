@@ -3,7 +3,7 @@
         <div class="row">
             <div class="col-md-12">
                 <ul class="breadcrumb">
-                    <li><a href="#">Главная</a></li>
+                    <li><a href="/">Главная</a></li>
                     <li class="active">Карта сайта</li>
                 </ul>
             </div>
@@ -26,12 +26,8 @@
                         <table cellpadding="0" cellspacing="0" border="0" width="100%">
 
                             <tr><td class="lpage"><a href="http://snapix.ru/" title="Создание сайтов и интернет магазинов. Реклама и продвижение сайта">Создание сайтов и интернет магазинов. Реклама и продвижение сайта</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/seo" title="Заказать seo продвижение сайта в топ 10. Seo оптимизация сайтов.">Заказать seo продвижение сайта в топ 10. Seo оптимизация сайтов.</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/context" title="Заказать яндекс директ - настроить контекстную рекламу у профессионалов! Опыт - 5 лет!">Заказать яндекс директ - настроить контекстную рекламу у профессионалов! Опыт - 5 лет!</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/kalkulyator-konteksta" title="Калькулятор контекстной рекламы - рассчитать бюджет!">Калькулятор контекстной рекламы - рассчитать бюджет!</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/videonablyudenie-v-kolomne" title="Заказать видеонаблюдение в Коломне">Заказать видеонаблюдение в Коломне</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/remont" title="Ремонт компьютеров с выездом на дом в Коломне">Ремонт компьютеров с выездом на дом в Коломне</a></td></tr>
                             <tr><td class="lpage"><a href="http://snapix.ru/works" title="Наши работы. Примеры работ. Портфолио сайтов. Агентство Snapix.">Наши работы. Примеры работ. Портфолио сайтов. Агентство Snapix.</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/kalkulyator-konteksta" title="Калькулятор контекстной рекламы - рассчитать бюджет!">Калькулятор контекстной рекламы - рассчитать бюджет!</a></td></tr>
                             <tr><td class="lpage"><a href="http://snapix.ru/contacts" title="Snapix - Контакты">Snapix - Контакты</a></td></tr>
                         </table>
                     </td>
@@ -44,9 +40,14 @@
 
                         <table cellpadding="0" cellspacing="0" border="0" width="100%">
 
-                            <tr><td class="lpage"><a href="http://snapix.ru/services/landing" title="Заказать лендинг пейдж (landing page) под ключ: создание, разработка, создать, купить!">Заказать лендинг пейдж (landing page) под ключ: создание, разработка, создать, купить!</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/services/shop" title="Создать интернет магазин под ключ: создание, сделать, заказать, цена, с нуля! - Snapix.ru">Создать интернет магазин под ключ: создание, сделать, заказать, цена, с нуля! - Snapix.ru</a></td></tr>
-                            <tr><td class="lpage"><a href="http://snapix.ru/services/support" title="Заказать поддержку сайтов.">Заказать поддержку сайтов.</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/landing" title="Заказать лендинг пейдж (landing page) под ключ: создание, разработка, создать, купить!">Заказать лендинг пейдж (landing page) под ключ: создание, разработка, создать, купить!</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/shop" title="Создать интернет магазин под ключ: создание, сделать, заказать, цена, с нуля! - Snapix.ru">Создать интернет магазин под ключ: создание, сделать, заказать, цена, с нуля! - Snapix.ru</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/support" title="Заказать поддержку сайтов.">Заказать поддержку сайтов.</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/seo" title="Заказать seo продвижение сайта в топ 10. Seo оптимизация сайтов.">Заказать seo продвижение сайта в топ 10. Seo оптимизация сайтов.</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/context" title="Заказать яндекс директ - настроить контекстную рекламу у профессионалов! Опыт - 5 лет!">Заказать яндекс директ - настроить контекстную рекламу у профессионалов! Опыт - 5 лет!</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/videonablyudenie-v-kolomne" title="Заказать видеонаблюдение в Коломне">Заказать видеонаблюдение в Коломне</a></td></tr>
+                            <tr><td class="lpage"><a href="http://snapix.ru/remont" title="Ремонт компьютеров с выездом на дом в Коломне">Ремонт компьютеров с выездом на дом в Коломне</a></td></tr>
+
                         </table>
                     </td>
                 </tr>

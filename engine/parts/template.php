@@ -35,7 +35,6 @@
     <!-- Mobile Metas -->
     <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <!-- Web Fonts  -->
-    <link href="http://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800%7CShadows+Into+Light" rel="stylesheet" type="text/css">
     <?php include_once($_SERVER['DOCUMENT_ROOT'] . "/engine/parts/css.php"); ?>
     <!-- Current Page CSS -->
     <link rel="stylesheet" href="/vendor/rs-plugin/css/settings.css" media="screen">
@@ -68,9 +67,6 @@
     <?php   }
 } ?>
 
-<!-- Head Libs -->
-<script type="text/javascript" src="//vk.com/js/api/openapi.js?129"></script>
-<div id="vk_community_messages"></div>
     <script>
         (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
                 (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -87,10 +83,7 @@
             setTimeout(function(){
                 ga('send', 'event', 'Новый посетитель', location.pathname);
             }, 15000);
-
     </script>
-
-
    <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function (d, w, c) {

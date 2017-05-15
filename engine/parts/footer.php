@@ -130,6 +130,12 @@
                         <li><p><i class="fa fa-map-marker"></i> <strong>Адрес:</strong><span class="adr" itemprop="address"><?php App::address(); ?></span></p></li>
                         <li><p><i class="fa fa-phone"></i> <strong>Телефон:</strong><span class="tel" itemprop="tel"> <?php App::phone(); ?></span></p></li>
                         <li><p><i class="fa fa-envelope"></i> <strong>Email:</strong> <a rel="nofollow" href="mailto:mail@snapix.ru" class="email" itemprop="email">mail@snapix.ru</a></p></li>
+
+                        <li>
+                            <p><strong class="color-white">Реквизиты компании:</strong></p>
+                        </li>
+                        <li><p>ОГРН 315502200009590</p></li>
+                        <li><p>ИНН 502239822409</p></li>
                     </ul>
                 </div>
             </div>

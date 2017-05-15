@@ -40,7 +40,7 @@
 
                                        data-appear-animation="fadeInDown">
 
-                                        Настройка под ключ с гарантией результата!
+                                        Получайте от 3 заявок каждый день, уже завтра!
 
                                     
 
@@ -232,120 +232,8 @@
                 </div>
 
             </section>
-
-
-
-            <section id="context-advantages">
-
-                <div class="container">
-
-                    <div class="row">
-
-                        <div
-
-                            class="mt-xlg mb-xlg heading heading-border heading-middle-border heading-middle-border-center" style="margin-bottom: 65px!important;">
-
-                            <p class="h1 text-uppercase strong" ><span>6 причин заказать</span> <span
-
-                                    class="text-orange"> настройку Яндекс Директ</span></p>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <div class="row">
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/1.png" alt="">
-
-                            <p class="zag">ПОЛНАЯ АНАЛИТИКА</p>
-
-                            <p class="text">Мы подключаем системы аналитики, настраиваем Цели, устанавливаем
-
-                                отслеживание звонков для полного контроля и анализа результатов кампании</p>
-
-                        </div>
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/2.png" alt="">
-
-                            <p class="zag">ЛЮБОЙ БЮДЖЕТ</p>
-
-                            <p class="text">У нас большой опыт работы как с небольшими, так и с крупными бюджетами. От
-
-                                10 000 до 2 000 000 рублей в месяц.</p>
-
-                        </div>
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/3.png" alt="">
-
-                            <p class="zag">100% РУЧНАЯ РАБОТА</p>
-
-                            <p class="text">Поиск и отбор запросов, создание объявлений – всё мы делаем вручную. Никаких
-
-                                автоматических сервисов, создающий «Г…но Объявления» за 1 минуту</p>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <div class="row block">
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/4.png" alt="">
-
-                            <p class="zag">КОНТРОЛЬ СТАВОК</p>
-
-                            <p class="text">Мы подключаем ПО для непрерывного отслеживания и корректировки ставок. Ваши
-
-                                объявления в нужном блоке за допустимые деньги.</p>
-
-                        </div>
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/5.png" alt="">
-
-                            <p class="zag">СВОЯ СИСТЕМА ОПТИМИЗАЦИИ</p>
-
-                            <p class="text">Мы разработали свою систему аналитики и оптимизации кампаний, которая
-
-                                показывает свою результативность на 100%.</p>
-
-                        </div>
-
-                        <div class="col-md-4 col-sm-4 col-xs-2">
-
-                            <img src="/content/services/img/6.png" alt="">
-
-                            <p class="zag">ЕЖЕДНЕВНАЯ ОТЧЁТНОСТЬ</p>
-
-                            <p class="text">Мы предоставляем клиентам доступ к общей папке, в которой ведём ежедневную
-
-                                отчётность по самым важным параметрам кампании (бюджет, клики, лиды, конверсии и
-
-                                т.д)</p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-
-
-            <section id="context-our-principles">
+            
+ <section id="caseqweqwe">
 
                 <div class="container">
 
@@ -355,127 +243,7 @@
 
                             class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
 
-                            <p class="h1 text-uppercase strong" style="margin-bottom: 30px;"><span>Наши</span> <span class="text-orange">принципы работы</span>
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="row" style="position: relative">
-
-                        <div class="col-md-6">
-
-                            <span class="path path1">1 ЗАПРОС – 1 ОБЪЯВЛЕНИЕ</span>
-
-                            <span class="path path2">РАЗДЕЛЕНИЕ НА ПОИСК И РСЯ</span>
-
-                            <span class="path path3">ГЛУБОКАЯ ПРОРАБОТКА МИНУС-СЛОВ</span>
-
-                            <span class="path path4">UTM-МЕТКИ</span>
-
-                            <span class="path path5">СОГЛАСОВАНИЕ ЗАПРОСОВ И МИНУС-СЛОВ С КЛИЕНТОМ</span>
-
-                            <span class="path path6">РАЗДЕЛЕНИЕ ТРАФИКА НА ГОРЯЧИЙ/ТЕПЛЫЙ/ХОЛОДНЫЙ</span>
-
-                        </div>
-
-
-
-                        <div class="row" style="position: absolute; width: 100%; top: 0">
-
-                            <div class="col-md-12"><img src="/content/services/img/prin.png" alt=""
-
-                                                        class="img-responsive img-center"></div>
-
-                        </div>
-
-
-
-                        <div class="col-md-6">
-
-                            <span class="path path7">ПОДКЛЮЧЕНИЕ ПОЛНОЙ АНАЛИТИКИ: МЕТРИКА, ЦЕЛИ, ЗВОНКИ</span>
-
-                            <span class="path path8">ПОЛНЫЙ ДОСТУП К АККАУНТУ</span>
-
-                            <span class="path path9">ОТ 90% УНИКАЛЬНЫХ ОБЪЯВЛЕНИЙ</span>
-
-                            <span class="path path10">НЕПРЕРЫВНЫЙ КОНТРОЛЬ СТАВОК</span>
-
-                            <span class="path path11">НИКАКИХ "ЖМИ, КЛИКАЙ, ЗВОНИ"</span>
-
-                            <span class="path path12">РЕКОМЕНДАЦИИ ПО УВЕЛИЧЕНИЮ КОНВЕРСИИ</span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-            <section id="context-audit" class="text-center">
-
-                <div class="rabica">
-
-                    <div class="container">
-
-                        <div class="row">
-
-                            <p class="h2 text-uppercase text-white strong">ЗАКАЖИТЕ <span
-
-                                    class="text-orange">БЕСПЛАТНЫЙ</span> АУДИТ ВАШЕЙ РЕКЛАМНОЙ КАМПАНИИ</p>
-
-                        </div>
-
-                        <div class="row">
-
-                            <div class="col-md-12">
-
-                                <p class="h4 text text-white">и в течение 2 часов мы направим Вам список недочётов Вашей
-
-                                    рекламной кампании и рекомендаций по её улучшению.</p>
-
-                            </div>
-
-                        </div>
-
-
-
-                        <div class="row">
-
-                            <div class="col-md-6 col-md-offset-3">
-
-                                <button class="btn btn-block btn-danger h3 btn-callback" data-toggle="modal"
-
-                                        data-target="#callbackModalContext">Заказать бесплатный аудит
-
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-
-
-            <section id="caseqweqwe">
-
-                <div class="container">
-
-                    <div class="row">
-
-                        <div
-
-                            class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
-
-                            <p class="h1 text-uppercase strong"><span>Наши</span> <span class="text-orange">кейсы</span>
+                            <p class="h1 text-uppercase strong"><span>Результаты</span> <span class="text-orange">нашей работы</span>
 
                             </p>
 
@@ -893,8 +661,81 @@
 
                                 "str" => "13.2"  
 
-                            )
+                            ),
+                                "case11" => array(
 
+                                "img" => "/img/context/diplomi.png",
+
+                                "name" => "Дипломы на заказ",
+
+                                "site" => "student-master.ru",
+
+                                "about" => "Дипломные работы на заказ",
+
+                                
+
+                                        
+
+                                "users_old" => "278",
+
+                                "users" => "183",
+
+                                
+
+                                "new_clients_old" => "7",
+
+                                "new_clients" => "14",
+
+                                
+
+                                "konversia_old" => "2.51",
+
+                                "konversia" => "7.65",
+
+                                
+
+                                "str_old" => "8.7",
+
+                                "str" => "15.67"  
+
+                            ),
+                            "case12" => array(
+
+                                "img" => "/img/context/taksi.png",
+
+                                "name" => "Франшиза Такси",
+
+                                "site" => "taxicapitan.ru",
+
+                                "about" => "Франшиза такси - Такси Капитан",
+
+                                
+
+                                        
+
+                                "users_old" => "0",
+
+                                "users" => "1",
+
+                                
+
+                                "new_clients_old" => "0",
+
+                                "new_clients" => "1",
+
+                                
+
+                                "konversia_old" => "0",
+
+                                "konversia" => "0.5",
+
+                                
+
+                                "str_old" => "0",
+
+                                "str" => "1.1"  
+
+                            )
                         );
 
 
@@ -1033,108 +874,11 @@
 
                 </div>
 
-            </section>
+            </section>            
+            
+            
 
-
-
-            <section id="partners1">
-
-                <div class="container">
-
-                    <div class="row">
-
-                        <div
-
-                            class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
-
-                            <p class="h1 text-uppercase strong"><span>Отзывы</span> <span class="text-orange">наших клиентов</span>
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-
-                    <div class="row">
-
-                        <div id="slider_2">
-
-                            <div>
-
-                                <div class="col-md-5 col-md-push-3 center">
-
-                                    <img src="img/Skan_20151215.png" class="img-responsive"
-
-                                         alt="заказать контекстную рекламу">
-
-                                </div>
-
-                            </div>
-
-                            
-
-                             <div>
-
-                                <div class="col-md-5 col-md-push-3 center">
-
-                                    <img src="img/1.jpg" class="img-responsive"
-
-                                         alt="заказать контекстную рекламу">
-
-                                </div>
-
-                            </div>
-
-                            
-
-                             <div>
-
-                                <div class="col-md-5 col-md-push-3 center">
-
-                                    <img src="img/2.jpg" class="img-responsive"
-
-                                         alt="заказать контекстную рекламу">
-
-                                </div>
-
-                            </div>
-                            
-                            <div>
-
-                                <div class="col-md-5 col-md-push-3 center">
-
-                                    <img src="img/wmZ7nhSMcSM.jpg" class="img-responsive"
-
-                                         alt="заказать контекстную рекламу">
-
-                                </div>
-
-                            </div>
-
-
-                            
-
-                          
-
-              
-
-                        </div>
-
-                    </div>
-
-
-
-
-
-                </div>
-
-            </section>
-
-
-
-            <section id="tarif">
+<section id="tarif">
 
                 <div class="container">
 
@@ -1178,13 +922,11 @@
 
                             $tarifs = array(
 
-                                array("name" => "Количество запросов", "test" => "до 1000", "start" => "до 2500", "standart" => "до 5000", "premium" => "свыше 5000"),
+                                array("name" => "Количество запросов", "test" => "до 500", "start" => "до 1000", "standart" => "до 3000", "premium" => "свыше 5000"),
 
-                                array("name" => "Для кого подходит", "test" => "- Тест директа<br/>- Малый бюджет<br/>- Измерить конверсию сайта", "start" => "Подходит для<br/> 
+                                array("name" => "Для кого подходит", "test" => "-Подходит для начинающих бизнесов", "start" => "Подходит для<br/> 
 
                                 большинства бизнесов", "standart" => "- Интернет магазины<br/>- Много видов услуг", "premium" => "- Огромный ассортимент товаров<br/>- Крупные кампании"),
-
-                                array("name" => "Гарантия CTR выше 3 (на Поиске)", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
 
                                 array("name" => "Настройка поведенческой РСЯ", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
 
@@ -1194,9 +936,7 @@
 
                                 array("name" => "Разделение кампаний на Горячий/Теплый/Холодный трафик", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
 
-                                array("name" => "Быстрые ссылки, Яндекс.Визитка", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
-
-                                array("name" => "UTM-метки", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
+                                array("name" => "Быстрые ссылки, Яндекс.Визитка, UTM-метки", "test" => $true, "start" => $true, "standart" => $true, "premium" => $true),
 
                                 array("name" => "Разделение по регионам", "test" => $false, "start" => $true, "standart" => $true, "premium" => $true),
 
@@ -1208,11 +948,11 @@
 
                                 array("name" => "Разработка УТП", "test" => $false, "start" => $false, "standart" => $true, "premium" => $true),
 
-                                array("name" => "Срок ведения", "test" => "14 дней", "start" => "21 день", "standart" => "1 месяц", "premium" => "2 месяца"),
+                                array("name" => "Срок ведения", "test" => "7 дней", "start" => "14 дней", "standart" => "1 месяц", "premium" => "1 месяц"),
 
-                                array("name" => "Срок создания", "test" => "5 - 7 дней", "start" => "8 - 10 дней", "standart" => "14 - 21 дней", "premium" => "30 - 45 дней"),
+                                array("name" => "Срок создания", "test" => "2 дня", "start" => "7 дней", "standart" => "14 дней", "premium" => "14 дней"),
 
-                                array("name" => "Стоимость", "test" => "от 14 990 руб", "start" => "от 24 990 руб", "standart" => "от 34990 руб", "premium" => "от 89 990 руб"),
+                                array("name" => "Стоимость", "test" => "от 4 990 руб", "start" => "от 9 990 руб", "standart" => "от 19 990 руб", "premium" => "от 39 990 руб"),
 
                             );
 
@@ -1230,9 +970,9 @@
 
                                     </td>
 
-                                    <td class="title text-uppercase text-white text-center strong">ТЕСТ</td>
-
                                     <td class="title text-uppercase text-white text-center strong">СТАРТ</td>
+
+                                    <td class="title text-uppercase text-white text-center strong">ДЛЯ БИЗНЕСА</td>
 
                                     <td class="title text-uppercase text-white text-center strong">СТАНДАРТ</td>
 
@@ -1296,7 +1036,7 @@
 
                                     }
 
-                                    if ($n >= 14) {
+                                    if ($n >= 12) {
 
                                         $strong = "strong";
 
@@ -1306,7 +1046,7 @@
 
                                     }
 
-                                    if ($n >= 16) {
+                                    if ($n >= 14) {
 
                                         $text_default = "";
 
@@ -1525,6 +1265,343 @@
             </section>
 
 
+            <section id="context-advantages">
+
+                <div class="container">
+
+                    <div class="row">
+
+                        <div
+
+                            class="mt-xlg mb-xlg heading heading-border heading-middle-border heading-middle-border-center" style="margin-bottom: 65px!important;">
+
+                            <p class="h1 text-uppercase strong" ><span>6 причин заказать</span> <span
+
+                                    class="text-orange"> настройку Яндекс Директ</span></p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="row">
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/1.png" alt="">
+
+                            <p class="zag">ПОЛНАЯ АНАЛИТИКА</p>
+
+                            <p class="text">Мы подключаем системы аналитики, настраиваем Цели, устанавливаем
+
+                                отслеживание звонков для полного контроля и анализа результатов кампании</p>
+
+                        </div>
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/2.png" alt="">
+
+                            <p class="zag">ЛЮБОЙ БЮДЖЕТ</p>
+
+                            <p class="text">У нас большой опыт работы как с небольшими, так и с крупными бюджетами. От
+
+                                10 000 до 2 000 000 рублей в месяц.</p>
+
+                        </div>
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/3.png" alt="">
+
+                            <p class="zag">100% РУЧНАЯ РАБОТА</p>
+
+                            <p class="text">Поиск и отбор запросов, создание объявлений – всё мы делаем вручную. Никаких
+
+                                автоматических сервисов, создающий «Г…но Объявления» за 1 минуту</p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="row block">
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/4.png" alt="">
+
+                            <p class="zag">КОНТРОЛЬ СТАВОК</p>
+
+                            <p class="text">Мы подключаем ПО для непрерывного отслеживания и корректировки ставок. Ваши
+
+                                объявления в нужном блоке за допустимые деньги.</p>
+
+                        </div>
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/5.png" alt="">
+
+                            <p class="zag">СВОЯ СИСТЕМА ОПТИМИЗАЦИИ</p>
+
+                            <p class="text">Мы разработали свою систему аналитики и оптимизации кампаний, которая
+
+                                показывает свою результативность на 100%.</p>
+
+                        </div>
+
+                        <div class="col-md-4 col-sm-4 col-xs-2">
+
+                            <img src="/content/services/img/6.png" alt="">
+
+                            <p class="zag">ЕЖЕДНЕВНАЯ ОТЧЁТНОСТЬ</p>
+
+                            <p class="text">Мы предоставляем клиентам доступ к общей папке, в которой ведём ежедневную
+
+                                отчётность по самым важным параметрам кампании (бюджет, клики, лиды, конверсии и
+
+                                т.д)</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <section id="context-our-principles">
+
+                <div class="container">
+
+                    <div class="row">
+
+                        <div
+
+                            class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
+
+                            <p class="h1 text-uppercase strong" style="margin-bottom: 30px;"><span>Наши</span> <span class="text-orange">принципы работы</span>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="row" style="position: relative">
+
+                        <div class="col-md-6">
+
+                            <span class="path path1">1 ЗАПРОС – 1 ОБЪЯВЛЕНИЕ</span>
+
+                            <span class="path path2">РАЗДЕЛЕНИЕ НА ПОИСК И РСЯ</span>
+
+                            <span class="path path3">ГЛУБОКАЯ ПРОРАБОТКА МИНУС-СЛОВ</span>
+
+                            <span class="path path4">UTM-МЕТКИ</span>
+
+                            <span class="path path5">СОГЛАСОВАНИЕ ЗАПРОСОВ И МИНУС-СЛОВ С КЛИЕНТОМ</span>
+
+                            <span class="path path6">РАЗДЕЛЕНИЕ ТРАФИКА НА ГОРЯЧИЙ/ТЕПЛЫЙ/ХОЛОДНЫЙ</span>
+
+                        </div>
+
+
+
+                        <div class="row" style="position: absolute; width: 100%; top: 0">
+
+                            <div class="col-md-12"><img src="/content/services/img/prin.png" alt=""
+
+                                                        class="img-responsive img-center"></div>
+
+                        </div>
+
+
+
+                        <div class="col-md-6">
+
+                            <span class="path path7">ПОДКЛЮЧЕНИЕ ПОЛНОЙ АНАЛИТИКИ: МЕТРИКА, ЦЕЛИ, ЗВОНКИ</span>
+
+                            <span class="path path8">ПОЛНЫЙ ДОСТУП К АККАУНТУ</span>
+
+                            <span class="path path9">ОТ 90% УНИКАЛЬНЫХ ОБЪЯВЛЕНИЙ</span>
+
+                            <span class="path path10">НЕПРЕРЫВНЫЙ КОНТРОЛЬ СТАВОК</span>
+
+                            <span class="path path11">НИКАКИХ "ЖМИ, КЛИКАЙ, ЗВОНИ"</span>
+
+                            <span class="path path12">РЕКОМЕНДАЦИИ ПО УВЕЛИЧЕНИЮ КОНВЕРСИИ</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section id="context-audit" class="text-center">
+
+                <div class="rabica">
+
+                    <div class="container">
+
+                        <div class="row">
+
+                            <p class="h2 text-uppercase text-white strong">ЗАКАЖИТЕ <span
+
+                                    class="text-orange">БЕСПЛАТНЫЙ</span> АУДИТ ВАШЕЙ РЕКЛАМНОЙ КАМПАНИИ</p>
+
+                        </div>
+
+                        <div class="row">
+
+                            <div class="col-md-12">
+
+                                <p class="h4 text text-white">и в течение 2 часов мы направим Вам список недочётов Вашей
+
+                                    рекламной кампании и рекомендаций по её улучшению.</p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="row">
+
+                            <div class="col-md-6 col-md-offset-3">
+
+                                <button class="btn btn-block btn-danger h3 btn-callback" data-toggle="modal"
+
+                                        data-target="#callbackModalContext">Заказать бесплатный аудит
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+
+            <section id="partners1">
+
+                <div class="container">
+
+                    <div class="row">
+
+                        <div
+
+                            class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
+
+                            <p class="h1 text-uppercase strong"><span>Отзывы</span> <span class="text-orange">наших клиентов</span>
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="row">
+
+                        <div id="slider_2">
+                            <div>
+
+                                <div class="col-md-5 col-md-push-3 center">
+
+                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/mkCsnYhIf9s" frameborder="0" allowfullscreen></iframe>
+
+                                </div>
+
+                            </div>
+
+
+                            <div>
+
+                                <div class="col-md-5 col-md-push-3 center">
+
+                                    <img src="img/Skan_20151215.png" class="img-responsive"
+
+                                         alt="заказать контекстную рекламу">
+
+                                </div>
+
+                            </div>
+
+                            
+
+                             <div>
+
+                                <div class="col-md-5 col-md-push-3 center">
+
+                                    <img src="img/1.jpg" class="img-responsive"
+
+                                         alt="заказать контекстную рекламу">
+
+                                </div>
+
+                            </div>
+
+                            
+
+                             <div>
+
+                                <div class="col-md-5 col-md-push-3 center">
+
+                                    <img src="img/2.jpg" class="img-responsive"
+
+                                         alt="заказать контекстную рекламу">
+
+                                </div>
+
+                            </div>
+                            
+                            <div>
+
+                                <div class="col-md-5 col-md-push-3 center">
+
+                                    <img src="img/wmZ7nhSMcSM.jpg" class="img-responsive"
+
+                                         alt="заказать контекстную рекламу">
+
+                                </div>
+
+                            </div>
+
+
+                            
+
+                          
+
+              
+
+                        </div>
+
+                    </div>
+
+
+
+
+
+                </div>
+
+            </section>
+
+
 
             <section id="context-advantages">
 
@@ -1542,7 +1619,7 @@
 
                     </div> -->
 
-                    <div class="row">
+                  <!--   <div class="row">
 
                         <div class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
 
@@ -1642,11 +1719,11 @@
 
                 </div>
 
-            </section>
+            </section> -->
 
 
 
-            <section id="service-count">
+           <!-- <section id="service-count">
 
                 <div class="container">
 
@@ -1764,7 +1841,7 @@
 
                             <ul>
 
-                                <!--<li>Активизация Сертификата (опционально)</li>-->
+                            <li>Активизация Сертификата (опционально)</li>
 
                                 <li>Запуск кампаний</li>
 
@@ -1804,7 +1881,7 @@
 
                 </div>
 
-            </section>
+            </section>-->
 
 
 
@@ -1860,11 +1937,11 @@
 
 
 
-            <section id="routine">
+         <!--   <section id="routine">
 
                 <div class="container">
 
-                    <div class="row">
+                     <div class="row">
 
                         <div
 
@@ -1948,7 +2025,7 @@
 
                         </div>
 
-                    </div>
+                    </div> 
 
 
 
@@ -1984,7 +2061,7 @@
 
                 </div>
 
-            </section>
+            </section>-->
 
             
 
@@ -1996,11 +2073,9 @@
 
                     <div class="row">
 
-                        <div class="col-md-offset-1 col-md-10">
+                        <!-- <div class="col-md-offset-1 col-md-10">
 
-                            <div
-
-                                class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
+                            <div  class="h1-margin heading heading-border heading-middle-border heading-middle-border-center">
 
                                 <p class="h1 text-uppercase strong"><span>ПАРТНЕРСКАЯ </span> <span class="text-orange">ПРОГРАММА</span>
 
@@ -2086,7 +2161,7 @@
 
                                                placeholder="Комментарий">
 
-                                    </div>
+                                    </div> 
 
                                 </div>
 
@@ -2100,7 +2175,7 @@
 
                                         <div class="responder hidden"></div>
 
-                                    </div>
+                                    </div> -->
 
 
                                 </div>

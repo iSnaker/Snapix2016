@@ -10,8 +10,8 @@ include_once($_SERVER['DOCUMENT_ROOT']."/engine/classes/DB.php");
 class App {
     public $db;
 
-    public $name = "";
-    public $phone = "";
+    public $name = "Snapix";
+    public $phone = "8 (929) 525-80-45";
     public $default_template ="/engine/parts/template.php";
 
     public static function address(){

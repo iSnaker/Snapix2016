@@ -73,6 +73,8 @@
     <a href="/contacts">Контакты</a>
 </li>
 
+    <li><a href="tel:<?= $app->phone ?>"><?= $app->phone ?></a></li>
+
 <li>
     <button data-toggle="modal" data-target="#callbackModal" class="btn btn-primary text-uppercase mt-md">
         <strong>Заказать звонок</strong></button>
