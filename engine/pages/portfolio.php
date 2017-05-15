@@ -31,7 +31,7 @@
                     <ul class="portfolio-list sort-destination" data-sort-id="portfolio">
                         <?php foreach ($projects as $project){
                         if (is_null($project->image)){$project->image = "project.png";} ?>
-                            <li class="col-md-4 col-sm-6 col-xs-12 isotope-item <?php print $project->category_id ?>">
+                            <li class="col-md-4 col-sm-6 col-xs-6 isotope-item <?php print $project->category_id ?>">
                                 <div class="portfolio-item">
                                     <a href="/works/<?php echo $project->id; ?>">
                                             <span class="thumb-info">
@@ -39,7 +39,7 @@
                                                     <img src="img/projects/miniatures/<?php echo $project->image ?>" class="img-responsive" alt="">
                                                     <span class="thumb-info-title">
                                                         <span class="thumb-info-inner"><?php echo $project->name ?></span>
-                                                        <span class="thumb-info-type">Создание сайта</span>
+                                                        <span class="thumb-info-type"><?= $project->category_name ?></span>
                                                     </span>
                                                     <span class="thumb-info-action">
                                                         <span class="thumb-info-action-icon"><i class="fa fa-link"></i></span>

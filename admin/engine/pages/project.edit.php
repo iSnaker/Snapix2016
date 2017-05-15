@@ -27,6 +27,26 @@
                         <input type="text" class="form-control" name="name" value="<?php if (isset($project->name)) { print htmlspecialchars($project->name); } ?>">
                     </div>
 
+                     <div class="form-group">
+                        <label for="">H1</label>
+                        <input type="text" class="form-control" name="seo_h1" value="<?php if (isset($project->seo_h1)) { print htmlspecialchars($project->seo_h1); } ?>">
+                    </div>
+
+                     <div class="form-group">
+                        <label for="">Title</label>
+                        <input type="text" class="form-control" name="seo_title" value="<?php if (isset($project->seo_title)) { print htmlspecialchars($project->seo_title); } ?>">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="">SEO Description</label>
+                        <input type="text" class="form-control" name="seo_description" value="<?php if (isset($project->seo_description)) { print htmlspecialchars($project->seo_description); } ?>">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="">SEO Keywords</label>
+                        <input type="text" class="form-control" name="seo_keywords" value="<?php if (isset($project->seo_keywords)) { print htmlspecialchars($project->seo_keywords); } ?>">
+                    </div>
+
                     <div class="row">
                         <div class="col-md-6">
                             <div class="form-group">

@@ -16,7 +16,7 @@ if (isset($_POST['action'])){
     switch ($post_action){
         case "add_project":
             $app->db->add(
-                array('name','url','budget','client','category_id','content','seo_url'),
+                array('name','url','budget','client','category_id','content','seo_url','seo_keywords','seo_h1','seo_title','seo_description'),
                 array(
                     $_POST['name'],
                     $_POST['url'],
@@ -25,13 +25,17 @@ if (isset($_POST['action'])){
                     $_POST['category_id'],
                     $_POST['content'],
                     $_POST['seo_url'],
+                    $_POST['seo_keywords'],
+                    $_POST['seo_h1'],
+                    $_POST['seo_title'],
+                    htmlspecialchars($_POST['seo_description'])
                 ),
                 "projects");
             header('Location: /admin/project/edit/'.$app->db->getLastId());
             break;
         case "update_project":
             $app->db->set(
-                array('name','url','budget','client','category_id','content','seo_url'),
+                array('name','url','budget','client','category_id','content','seo_url','seo_keywords','seo_h1','seo_title','seo_description'),
                 array(
                     $_POST['name'],
                     $_POST['url'],
@@ -40,6 +44,10 @@ if (isset($_POST['action'])){
                     $_POST['category_id'],
                     $_POST['content'],
                     $_POST['seo_url'],
+                    $_POST['seo_keywords'],
+                    $_POST['seo_h1'],
+                    $_POST['seo_title'],
+                    htmlspecialchars($_POST['seo_description'])
                 ),
                 "projects",
                 "WHERE `id` = '".$_POST['id']."'");

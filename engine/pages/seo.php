@@ -101,156 +101,6 @@
 					</a>
 				</div>
 			</div>
-			<!--скрытая секция-->
-			<div id="serviceSlide">
-				<!--строка 2-->
-				<div class="row text-center row2">
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-file-text-o span-services"></span>
-							<p class="h3">Продвижение по открытому бюджету</p>
-							<p class="text">Лучший выбор для проекта, уже добившегося результата в поисковом продвижении и нацеленного на развитие</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="">
-							<span class="fa fa-shopping-cart span-services"></span>
-							<p class="h3">Продвижение интернет магазина</p>
-							<p class="text">Ориентированов первую очередь на максимальное увлечение целевого трафика и повышение конверсии</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-search span-services"></span>
-							<p class="h3">SEO аудит</p>
-							<p class="text">Выявлени ошибок поможет внести необходимые исправления и улучшить результаты продвижения.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-search-plus span-services"></span>
-							<p class="h3">Юзабилити аудит</p>
-							<p class="text">Представленные рекомендации помогут повысить удобство ползования сайтом и его продающие качества.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-				</div>
-				<!--строка 3-->
-				<div class="row text-center row3">
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-list-alt span-services"></span>
-							<p class="h3">Контент маркетинг и SEO-копирайтинг</p>
-							<p class="text">Помогает решить задачу наполнения сайта и продвижения по длинному хвосту запросов</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="">
-							<span class="glyphicon glyphicon-envelope span-services"></span>
-							<p class="h3">E-mail маркетинг</p>
-							<p class="text">Позволяет использовать в маркеинговых целях самый распространенный способ коммуникации в сети.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-user span-services"></span>
-							<p class="h3">Репутационный маркетинг</p>
-							<p class="text">Нацелен на выявление и борьбу с негативными отзывами и упоминаниями о бизнесе в интернете.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-wrench span-services"></span>
-							<p class="h3">Техническая поддрежка</p>
-							<p class="text">Необходима в случае отсутствия персонала, обслуживающего и наполняющего сайт.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-				</div>
-				<!--строка 4-->
-				<div class="row text-center row2">
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-plane span-services"></span>
-							<p class="h3">Landing page (посадочная страница)</p>
-							<p class="text">Создается на базе тщательного анализа конкурентной среды и целевой аудитории с целью увеличения конверсии от 300%</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="">
-							<span class="glyphicon glyphicon-list-alt span-services"></span>
-							<p class="h3">Сайт-визитка</p>
-							<p class="text">Простейший сайт, годный для информирования об узкоспециализированном оффлайн-бизнесе</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-briefcase span-services"></span>
-							<p class="h3">Корпорптивный сайт</p>
-							<p class="text">Функциональный сайт компании, ориентированный на коммуникацию с клиентом и интернет-маркетинг.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="fa fa-shopping-cart span-services"></span>
-							<p class="h3">Интернет-магазин</p>
-							<p class="text">Проверенный технические и современные дизайнерские решения для эффективных продаж товаров в интернете.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-				</div>
-				<!--строка 5-->
-				<div class="row text-center row2">
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-pencil span-services"></span>
-							<p class="h3">Дизайн сайта</p>
-							<p class="text">Современный уникальный юзабельный дизайн сайта гарантирует его узнаваемость и способствует продажам</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="">
-							<span class="glyphicon glyphicon-repeat span-services"></span>
-							<p class="h3">Редизайн сайта</p>
-							<p class="text">Необходимое решение для сайтов с устаревшим, неудобным для посетителя, не продающим дизайном</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-blackboard span-services"></span>
-							<p class="h3">Фирменный стиль (фирстиль)</p>
-							<p class="text">Придает аутентичность и солидность компании: ее web-ресурсам и фирменной полиграфии.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-					<div class="col-md-3 block">
-						<a href="#">
-							<span class="glyphicon glyphicon-leaf span-services"></span>
-							<p class="h3">Фирменный логотип</p>
-							<p class="text">Поможет в формировании аутентичности бренда, создании выразительной символики компании.</p>
-							<button class="btn btn-block about">подробнее</button>
-						</a>
-					</div>
-				</div>
-
-			</div>
-			<!--другие услуги-->
-			<div class="row other-service">
-				<div class="col-md-2 col-md-offset-5">
-					<button class="btn btn-warning" act="show" id="serviceCaret">другие услуги <span class="caret"></span></button>
-				</div>
-			</div>
 
 		</div>
 	</section>
@@ -639,5 +489,27 @@
 					<img src="/img/seo-grafics/l-lengy.png" class="img-responsive" title="Центр Суши" alt="" style="margin: 3em 0;">
 				</div>
 			</div>
+			<h2>Продвижение сайта в поисковых системах</h2>
+			<p>На сегодняшний день среди самых востребованных и распространенных инструментов, использующихся для увеличения объемов продаж, очевидное преимущество занимает <strong>продвижение сайта в поисковых системах</strong>. 
+			Высокий уровень конкуренции и кризис приводят к необходимости поиска новых решений, которые позволят обрести новых клиентов и удержать уже имеющихся.</p> 
+			<h2>Сео продвижение сайта</h2> 
+			<p>дает возможность <strong>продвинуть сайт</strong> на более высокую позицию в поисковике, а наша компания является тем «спутником», который знает, как сделать это правильно и эффективно. 
+			Мы осуществляем комплексную работу, которая позволяет <strong>раскрутить сайт</strong> и привести его в желаемый заказчику вид.</p>
+			<h3>Продвижение сайта в Яндексе</h3> 
+			<p>и не только предполагает, что проведенная <strong>SEO оптимизация сайта</strong> позволит сократить расходы, выделяемые на рекламу услуг и товаров, и получить максимальный доход.</p>
+            <p>Благодаря целому комплексу мер, <strong>поисковая оптимизация сайта</strong> предоставляет возможность достичь потрясающего эффекта, увеличивая посещаемость, продвигая сайт в поисковых системах, привлекая новых потребителей продукции компании и повышая ее конкурентоспособность.</p>
+            <p>В век информационных технологий наличие веб-сайта у каждой серьезной компании не просто прихоть, а одна из составляющих успешного ведения бизнеса. Наша компания индивидуально подбирает и создает интерфейс, наиболее полно соответствующий стилю и индивидуальности компании.</p>
+            <p>Качественная <strong>оптимизация сайта</strong> позволяет не только привлечь новых клиентов и отображаться в первых строках поисковых систем, но и за счет размещения рекламы на страницах сайта получать немалый доход.</p>
+            <p>Квалифицированные специалисты, работающие в нашей компании, уже не первый год реализовывают успешную стратегию <strong>продвижения сайтов в Москве</strong> предлагает большой выбор фирм, предоставляющих подобные услуги, однако наши клиенты, обращаясь к нам, получают неоспоримые преимущества, которые позволяют им существенно увеличить количество продаж.</p> 
+            <p>Наша стратегия включает необходимые для успешного достижения цели элементы:</p>
+            <ul>
+            <li>проведение анализа конкурентной среды;</li>
+            <li>изучение целевой аудитории сайта;</li>
+            <li>сбор и обработка данных о продукте и рынке;</li>
+            <li>отбор списка запросов;</li>
+            <li>технический анализ сайта;</li>
+            <li>анализ юзабилити.</li>
+            <p>Все, что требуется от заказчика для успешного продвижения сайта – это информация о деятельности компании и о том, что он хочет получить в результате, а мы уже позаботимся о составлении эффективного плана по реализации проекта.</p>
+ 
 		</div>
 	</section>

@@ -1,204 +1,189 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-		<!--	created with www.mysitemapgenerator.com	-->
-		<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
 <url>
-	<loc>http://www.snapix.ru/</loc>
-	<lastmod>2016-05-31T17:11:15+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/landing.php</loc>
-	<lastmod>2016-05-31T17:11:16+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/services/landing</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/shop.php</loc>
-	<lastmod>2016-05-31T17:11:17+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/services/shop</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/support.php</loc>
-	<lastmod>2016-05-31T17:11:17+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/services/support</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/context.php</loc>
-	<lastmod>2016-05-31T17:11:19+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/seo</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/videonablyudenie-v-kolomne.php</loc>
-	<lastmod>2016-05-31T17:11:19+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/context</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/content/services/remont.php</loc>
-	<lastmod>2016-05-31T17:11:20+01:00</lastmod>
-	<priority>0.6</priority>
+  <loc>http://snapix.ru/kalkulyator-konteksta</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/portfolio.php</loc>
-	<lastmod>2016-05-31T17:11:21+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/videonablyudenie-v-kolomne</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/contacts.php</loc>
-	<lastmod>2016-05-31T17:11:21+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/remont</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=30</loc>
-	<lastmod>2016-05-31T17:11:31+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=29</loc>
-	<lastmod>2016-05-31T17:11:33+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/contacts</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=28</loc>
-	<lastmod>2016-05-31T17:11:33+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/51</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=27</loc>
-	<lastmod>2016-05-31T17:11:33+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/30</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=26</loc>
-	<lastmod>2016-05-31T17:11:35+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/29</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=25</loc>
-	<lastmod>2016-05-31T17:11:35+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/28</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=24</loc>
-	<lastmod>2016-05-31T17:11:36+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/27</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=22</loc>
-	<lastmod>2016-05-31T17:11:37+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/22</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=21</loc>
-	<lastmod>2016-05-31T17:11:37+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/24</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=20</loc>
-	<lastmod>2016-05-31T17:11:38+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/25</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=19</loc>
-	<lastmod>2016-05-31T17:11:39+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/26</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=18</loc>
-	<lastmod>2016-05-31T17:11:40+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/20</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=17</loc>
-	<lastmod>2016-05-31T17:11:40+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/21</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=16</loc>
-	<lastmod>2016-05-31T17:11:41+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/18</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=15</loc>
-	<lastmod>2016-05-31T17:11:42+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/16</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=14</loc>
-	<lastmod>2016-05-31T17:11:42+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/9</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=13</loc>
-	<lastmod>2016-05-31T17:11:43+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/19</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=12</loc>
-	<lastmod>2016-05-31T17:11:44+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/17</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=11</loc>
-	<lastmod>2016-05-31T17:11:44+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/13</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=10</loc>
-	<lastmod>2016-05-31T17:11:45+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/14</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=9</loc>
-	<lastmod>2016-05-31T17:11:46+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/15</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=8</loc>
-	<lastmod>2016-05-31T17:11:46+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/12</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=7</loc>
-	<lastmod>2016-05-31T17:11:47+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/4</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=6</loc>
-	<lastmod>2016-05-31T17:11:48+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/5</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=5</loc>
-	<lastmod>2016-05-31T17:11:48+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/3</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=4</loc>
-	<lastmod>2016-05-31T17:11:49+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/7</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=3</loc>
-	<lastmod>2016-05-31T17:11:50+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/8</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=2</loc>
-	<lastmod>2016-05-31T17:11:50+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/10</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/project.php?id=1</loc>
-	<lastmod>2016-05-31T17:11:51+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/1</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/business.php</loc>
-	<lastmod>2016-05-31T17:11:52+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/11</loc>
 </url>
 <url>
-	<loc>http://www.snapix.ru/index.php</loc>
-	<lastmod>2016-05-31T17:11:53+01:00</lastmod>
-	<priority>1.0</priority>
+  <loc>http://snapix.ru/works/6</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/2</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/31</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/32</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/33</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/34</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/35</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/36</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/37</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/38</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/39</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/41</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/42</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/43</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/44</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/45</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/46</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/47</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/48</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/49</loc>
+</url>
+<url>
+  <loc>http://snapix.ru/works/50</loc>
 </url>
 </urlset>

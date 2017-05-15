@@ -16,7 +16,7 @@
     <i class="fa fa-bars"></i>
 </button>
 <ul class="header-social-icons social-icons hidden-xs">
-    <li class="social-icons-facebook"><a href="https://vk.com/snapix" target="_blank" title="vkontakte"><i class="fa fa-vk"></i></a></li>
+    <li class="social-icons-facebook"><noindex><a href="https://vk.com/snapix" rel="nofollow" target="_blank" title="vkontakte"><i class="fa fa-vk"></i></a></noindex></li>
 </ul>
 <div class="header-nav-main header-nav-main-square header-nav-main-effect-2 header-nav-main-sub-effect-1 collapse">
 <nav>
@@ -35,10 +35,9 @@
                     <div class="col-md-4">
                         <h2 class="dropdown-mega-sub-title title_menu">Разработка веб-сайтов</h2>
                         <ul class="dropdown-mega-sub-nav">
-                            <li><a data-id="#link-services" href="/services/landing">Landing Page (Одностраничный сайт)</a></li>
-                            <li><a data-id="#link-services" href="/services/shop">Создание Интернет-магазинов</a></li>
-                            <li class="hidden"><a href="">Специальные проекты</a></li>
-                            <li><a data-id="#link-services" href="/services/support">Поддержка сайтов</a></li>
+                            <li><a data-id="#link-services" href="/landing">Landing Page (Одностраничный сайт)</a></li>
+                            <li><a data-id="#link-services" href="/shop">Создание Интернет-магазинов</a></li>
+                            <li><a data-id="#link-services" href="/support">Поддержка сайтов</a></li>
                         </ul>
                     </div>
                     <div class="col-md-4">
@@ -47,18 +46,13 @@
                             <li><a data-id="#link-services" href="/seo">SEO - продвижение сайтов</a></li>
                             <li><a href="/context">Настройка контекстной рекламы</a></li>
                             <li><a href="/kalkulyator-konteksta">Калькулятор контекста</a></li>
-                            <li class="hidden"><a href="#">Комплексное развитие бизнеса</a></li>
-                            <li class="hidden"><a href="#">Контекстная реклама Яндекс.Директ</a></li>
-                            <li class="hidden"><a href="#">Контекстная реклама Google.Adwords</a></li>
                         </ul>
                     </div>
                     <div class="col-md-3 ">
                         <h2 class="dropdown-mega-sub-title title_menu">Поддержка</h2>
                         <ul class="dropdown-mega-sub-nav">
-                            <li class="hidden"><a href="#">Техническое сопровождение</a></li>
                             <li><a data-id="#link-services" href="/videonablyudenie-v-kolomne">Видеонаблюдение</a></li>
                             <li><a data-id="#link-services" href="/remont">Ремонт компьютерной техники</a></li>
-                            <li class="hidden"><a href="#">Консультации и обучение</a></li>
                         </ul>
                     </div>
                 </div>

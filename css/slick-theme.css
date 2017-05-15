@@ -197,14 +197,24 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
-z
+
 
 .slick-track {
-    height: 450px;
+    /* height: 450px; */
 }
 
 .slick-slide {
     text-align: center;
+}
+
+#home-works .slick-slide {
+    text-align: inherit;
+}
+
+#home-works .slick-prev:before, #home-works .slick-next:before {
+    font-family: inherit;
+    color:black;
+    font-size: 25px;
 }
 
 .slick-slide::before {

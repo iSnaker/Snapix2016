@@ -7,8 +7,8 @@
 
             <div id="footerForm">
             <div class="col-md-10 col-md-offset-2">
-                <h1 class="strong mb-none">Быстрая заявка на услуги</h1>
-                <h4 class="h1 strong mt-none">Вы хотите заказать...</h4>
+                <p class="h1 strong mb-none">Быстрая заявка на услуги</p>
+                <p class="h4 strong mt-none">Вы хотите заказать...</p>
             </div>
             <div class="col-md-4 col-md-offset-2">
 
@@ -107,28 +107,19 @@
         <hr>
         <div class="row">
             <div class="col-md-3">
-                <h4>Последний проект</h4>
+
                 <?php
-
-             /*   try {
-                    $project = new stdClass();
-                    $project->name = "";
-                    $project->image = "";
-                    $project->id = 0;
-
-                    include_once($_SERVER['DOCUMENT_ROOT'] . '/engine/App.php');
-                    $app = new App();
-
-                    $project = $app->db->get("*, DATE_FORMAT(`deployed`, '%m.%Y') as `deployed`", "projects", " ORDER BY `id` DESC LIMIT 1");
-                    if (isset($project)){
-                        print ("
-                                                <img class='img-responsive img-thumbnail' src='/img/projects/$project->image' alt='Snapix'>
-                                                <p style='color: white' class='h3 mt-md mb-md'>$project->name</p>
-                                                <a rel='nofollow' class='btn btn-primary' href='/project.php?id=$project->id'>Открыть в портфолио</a>
-                                            ");
-                    }
-                }catch (Exception $e){}
-*/
+                    if (isset($last_project)){ ?>
+                        <h4>Последний проект</h4>
+                        <a href="/works/<?=$last_project->id ?>">
+                            <?php if ($last_project->image != "") { ?>
+                                <img alt="<?= $last_project->name ?>" src="/img/projects/miniatures/<?= $last_project->image ?>" class="img-responsive img-thumbnail">
+                            <?php } else { ?>
+                                <img class="img-responsive" src="/img/holder.png" alt="нет изображения">
+                            <?php } ?>
+                        </a>
+                        <p class="h3 color-white strong mt-lg text-center"><?= $last_project->name ?></p>
+                  <?php  }
                 ?>
             </div>
             <div class="col-md-4 col-md-offset-1">
@@ -144,12 +135,7 @@
             </div>
             <div class="col-md-4">
                 <h4>Мы в соцсетях</h4>
-                <script type="text/javascript" src="//vk.com/js/api/openapi.js?117"></script>
-                <!-- VK Widget -->
                 <div id="vk_groups"></div>
-                <script type="text/javascript">
-                    VK.Widgets.Group("vk_groups", {mode: 0, width: "280", height: "120", color1: 'FFFFFF', color2: '2B587A', color3: '5B7FA6'}, 46612705);
-                </script>
             </div>
         </div>
     </div>
@@ -167,7 +153,7 @@
                 <div class="col-md-4">
                     <nav id="sub-menu">
                         <ul>
-                            <li><a href="/sitemap.html">Карта сайта</a></li>
+                            <li><a href="/sitemap">Карта сайта</a></li>
                             <li><a href="/contacts">Контакты</a></li>
                         </ul>
                     </nav>

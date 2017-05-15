@@ -13,6 +13,16 @@ $('#slider').slick({
 });
 
 
+$('#slider_2').slick({
+    arrows: true,
+    dots: true,
+    autoplay: true,
+    prevArrow: "<img style='height:110px;width: 50px; left: -34px;' class='a-left control-c next slick-prev img-responsive hidden-xs' src='/img/left.png'>",
+    nextArrow: "<img style='height:110px;width: 50px; right: -35px;' class='a-right control-c next slick-next img-responsive hidden-xs' src='/img/right.png'>"
+
+});
+
+
 $(document).ready(function () {
 
     $('[data-target="#callbackModalTable"]').click(function(){

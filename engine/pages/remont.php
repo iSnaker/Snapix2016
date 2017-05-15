@@ -82,14 +82,13 @@ function generate_testimonials($testimonials){
         div.main { margin-top: 85px}
         #head-block {
             margin: 0;
-            padding: 4em 0 2em 0;
-            background-image: url('/img/services/support.png');
+            padding: 2em 0 2em 0;
             background-size: 380px;
             background-position: center 30%;
             background-repeat: no-repeat;
             background-attachment: fixed;
         }
-        #head-block .h1 { font-size: 3em; font-weight: bold; color: #fff; background: #5088e1;padding: 0.18em 0.5em}
+        #head-block .h1 { font-size: 3em; font-weight: bold; padding: 0.18em 0.5em}
 
         #head-block .h4 span {background: #4d5fbc; padding: 0.4em 0.8em}
         #head-block p {
@@ -120,61 +119,18 @@ function generate_testimonials($testimonials){
             <div class="container">
                 <div class="row">
                     <div class="col-md-12">
-                        <h1 class="heading h1 bg text-center appear-animation" data-appear-animation="fadeInUp">Ремонт компьютеров в Коломне с выездом на дом</h1>
+                        <h1 class="heading h1 mb-none bg text-center appear-animation" data-appear-animation="fadeInUp">Ремонт компьютеров в Коломне с выездом на дом</h1>
                     </div>
                 </div>
             </div>
-        </section>
-        <div class="container mt-xlg mb-xlg">
-            <div content="row">
-                <div class="col-md-6">
-                    <img class="img-responsive img-thumbnail" src="/img/remont-wallpaper540x360.jpg" alt="Ремонт компьютеров в Коломне. Компьютерная помощь. С выездом на дом.">
-                </div>
-                <div class="col-md-6">
-                    <div class="alert alert-success hidden" id="contactSuccess">
-                        <strong>Успех!</strong> Ваше сообщение было отправлено!
-                    </div>
-
-                    <div class="alert alert-danger hidden" id="contactError">
-                        <strong>Ошибка!</strong> Что-то пошло не так и Ваше сообщение не отправлено
-                    </div>
-                    <h2 class="short push-top">Оставьте заявку на <strong>БЕСПЛАТНЫЙ</strong> вызов мастера прямо сейчас!</h2>
-                    <div class="form" id="remont_inline">
-                        <div class="row">
-                            <div class="form-group">
-                                <div class="col-md-5">
-                                    <label>Ваш телефон *</label>
-                                    <input type="tel" value="" data-msg-required="Пожалуйста, введите Ваш телефон." maxlength="100" class="form-control" name="phone" id="phone" required="" aria-required="true">
-                                </div>
-                                <div class="col-md-7">
-                                    <p class="h5 mt-lg mb-none"><i class="fa fa-check"></i> Мастер приедет в течение 1 часа!</p>
-                                    <p class="h5 mt-none mb-none"><i class="fa fa-check"></i> Диагностика бесплатно!</p>
-                                    <p class="h5"><i class="fa fa-check"></i> Гарантия 3 месяца!</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-6">
-                                <input type="submit" value="Вызвать мастера" class="btn mt-none btn-primary btn-lg sender" data-loading-text="Loading...">
-                                <div class="alert text-center hidden mt-md"></div>
-                            </div>
-                            <div class="col-md-6">
-                                или по телефону
-                                <p class="h3">8 (916) 416-32-64</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="container">
+                <div class="row">
+                    <h2 class="text-center short">Сломался компьютер, срочно требуется ремонт или настройка?</h2>
+                    <p class="featured lead text-center">Устраним любые возникшие проблемы с компьютерной техникой у Вас дома!</p>
+                    <div class="text-center"><strong class="alternative-font">Популярные услуги:</strong></div>
                 </div>
             </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <h2 class="text-center short">Сломался компьютер, срочно требуется ремонт или настройка?</h2>
-                <p class="featured lead text-center">Устраним любые возникшие проблемы с компьютерной техникой у Вас дома!</p>
-                <div class="text-center"><strong class="alternative-font">Популярные услуги:</strong></div>
-            </div>
-        </div>
-        <div class="container mt-xlg">
+            <div class="container mt-xlg">
                 <div class="row">
                     <div class="col-md-4">
                         <div class="feature-box secundary">
@@ -264,7 +220,53 @@ function generate_testimonials($testimonials){
                     </div>
                 </div>
             </div>
+        </section>
+
+
+        <div class="container mt-xlg mb-xlg">
+            <div content="row">
+                <div class="col-md-6">
+                    <img class="img-responsive img-thumbnail" src="/img/remont-wallpaper540x360.jpg" alt="Ремонт компьютеров в Коломне. Компьютерная помощь. С выездом на дом.">
+                </div>
+                <div class="col-md-6">
+                    <div class="alert alert-success hidden" id="contactSuccess">
+                        <strong>Успех!</strong> Ваше сообщение было отправлено!
+                    </div>
+
+                    <div class="alert alert-danger hidden" id="contactError">
+                        <strong>Ошибка!</strong> Что-то пошло не так и Ваше сообщение не отправлено
+                    </div>
+                    <h2 class="short push-top">Оставьте заявку на <strong>БЕСПЛАТНЫЙ</strong> вызов мастера прямо сейчас!</h2>
+                    <div class="form" id="remont_inline">
+                        <div class="row">
+                            <div class="form-group">
+                                <div class="col-md-5">
+                                    <label>Ваш телефон *</label>
+                                    <input type="tel" value="" data-msg-required="Пожалуйста, введите Ваш телефон." maxlength="100" class="form-control" name="phone" id="phone" required="" aria-required="true">
+                                </div>
+                                <div class="col-md-7">
+                                    <p class="h5 mt-lg mb-none"><i class="fa fa-check"></i> Мастер приедет в течение 1 часа!</p>
+                                    <p class="h5 mt-none mb-none"><i class="fa fa-check"></i> Диагностика бесплатно!</p>
+                                    <p class="h5"><i class="fa fa-check"></i> Гарантия 3 месяца!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="submit" value="Вызвать мастера" class="btn mt-none btn-primary btn-lg sender" data-loading-text="Loading...">
+                                <div class="alert text-center hidden mt-md"></div>
+                            </div>
+                            <div class="col-md-6">
+                                или по телефону
+                                <p class="h3">8 (916) 416-32-64</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+
+
     <section class="section section-default section-with-divider">
         <div class="divider divider-solid divider-style-4">
             <i class="fa fa-chevron-down"></i>

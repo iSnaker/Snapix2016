@@ -40,3 +40,7 @@
 		}]
 	}
 </script>
+<script type="text/javascript" src="//vk.com/js/api/openapi.js?117"></script>
+<script type="text/javascript">
+    VK.Widgets.Group("vk_groups", {mode: 0, width: "280", height: "120", color1: 'FFFFFF', color2: '2B587A', color3: '5B7FA6'}, 46612705);
+</script>
